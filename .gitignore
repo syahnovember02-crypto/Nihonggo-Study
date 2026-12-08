@@ -1,0 +1,70 @@
+﻿# File lokal dan konfigurasi rahasia
+.vscode/
+ai-server/
+qa-proxy.js
+qa-proxy.js.*
+**/node_modules/
+**/.env
+**/.env.*
+
+# Backup dan file sementara
+**/*.backup*
+**/*.bak
+backup-*/
+**/backup-*/
+*.log
+
+# Live2D - fitur sudah tidak digunakan
+/assets/live2d/
+/assets/live2d-runtime/
+/vendor/live2d-sdk/
+
+# Screenshot pengujian dan gambar lama
+/screen_test.png
+/screen_test_clean.png
+/screen_mobile.png
+/screen_mobile_clean.png
+/fuji-hero.png.png
+/assets/Mount Fuji Beneath Cherry Blossoms.png
+
+# Duplikat JJK
+/assets/jjk/Ubah Gambar JLPT_files/
+/assets/jjk/jjk-main-bg.png.jpe
+/assets/jjk/Gojo Beneath the Moonlit Pagoda.png
+/assets/jjk/Gojo Under the Moonlit Sakura.png
+
+# Audio N5 lama yang sudah digantikan
+/mock-test/assets/audio/Salinan jlpt-n5-2013-07.mp3
+/mock-test/assets/audio/Salinan jlpt-n5-2017-07.mp3.m4a.mp4
+/mock-test/assets/audio/Salinan jlpt-n5-2024-07 (1).pdf.mp3
+
+# Gambar N5 lama sebelum standardisasi nama
+/mock-test/assets/images/dokkai-n5-q32.png
+/mock-test/assets/images/listening-n5/
+/mock-test/assets/images/n5-paket2/dokkai-n5-p2-q28.png
+/mock-test/assets/images/n5-paket2/dokkai-n5-p2-q32-arakiya.png
+/mock-test/assets/images/n5-paket2/listening/mondai*.png
+/mock-test/assets/images/n5-paket3/dokkai-n5-p3-q32.png
+/mock-test/assets/images/n5-paket3/listening/mondai*.png
+
+# Database cadangan, draft, dan pengujian
+**/*cadangan*.json
+**/*draft*.json
+**/*gabungan-uji*.json
+
+# Laporan audit lokal
+/audit-aset-nihongo.txt
+/LAPORAN-*.txt
+/N5-VALIDATION.txt
+
+# File cadangan eksperimen dan salinan sebelum revisi
+**/*.before-*.html
+**/*.before-*.js
+**/*.before-*.css
+**/*-sebelum-*.js
+**/*-sebelum-*.css
+**/*Salin*.js
+**/*.fixed.html
+**/*.bak-*
+**/*.bak.*
+*.ps1

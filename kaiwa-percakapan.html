@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaiwa Partner - Nihongo Study</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", sans-serif;
+    background: #f4f6fb;
+    color: #202b3c;
+}
+
+.header {
+    background: #172b43;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #75d6c4;
+}
+
+.home {
+    max-width: 1050px;
+    margin: 65px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.home h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #718096;
+    margin-bottom: 45px;
+}
+
+.choices {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.choice {
+    background: white;
+    border: 1px solid #e6eaf0;
+    border-radius: 22px;
+    padding: 35px 25px;
+    text-align: left;
+    cursor: pointer;
+    transition: .2s;
+    box-shadow: 0 8px 25px #1b2b4410;
+}
+
+.choice:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 35px #1b2b4420;
+}
+
+.choice-icon {
+    font-size: 43px;
+    margin-bottom: 20px;
+}
+
+.choice h2 {
+    margin: 0 0 12px;
+    font-size: 23px;
+}
+
+.choice p {
+    color: #718096;
+    line-height: 1.7;
+    min-height: 50px;
+}
+
+.choice button {
+    margin-top: 15px;
+    border: 0;
+    border-radius: 12px;
+    padding: 13px 20px;
+    width: 100%;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    color: white;
+}
+
+.invite button {
+    background: #3478db;
+}
+
+.random button {
+    background: #159b78;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #101b2bc9;
+    z-index: 10;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 470px;
+    background: white;
+    border-radius: 22px;
+    padding: 28px;
+    position: relative;
+    animation: appear .2s ease;
+}
+
+@keyframes appear {
+    from { transform: translateY(12px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    border: 0;
+    background: #edf1f6;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 19px;
+}
+
+.modal-content h2 {
+    margin-top: 5px;
+    font-size: 25px;
+}
+
+.modal-description {
+    color: #718096;
+    line-height: 1.6;
+}
+
+.field {
+    margin-top: 20px;
+}
+
+.field label {
+    display: block;
+    font-weight: 650;
+    margin-bottom: 8px;
+}
+
+.field input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce2eb;
+    border-radius: 11px;
+    font-size: 16px;
+    outline: none;
+}
+
+.field input:focus {
+    border-color: #3478db;
+}
+
+.action {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: 0;
+    border-radius: 11px;
+    background: #3478db;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.action.green {
+    background: #159b78;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #9aa5b5;
+    margin: 23px 0;
+    font-size: 13px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    height: 1px;
+    background: #e5e9ef;
+    flex: 1;
+}
+
+.status {
+    margin-top: 17px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #f0f4f9;
+    color: #526176;
+    font-size: 14px;
+    line-height: 1.5;
+    display: none;
+}
+
+@media(max-width: 700px) {
+    .choices {
+        grid-template-columns: 1fr;
+    }
+
+    .home {
+        margin: 30px auto;
+    }
+
+    .home h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">NIHONGO <span>STUDY</span></div>
+    <div>KAIWA PARTNER</div>
+</header>
+
+<main class="home">
+    <h1>Yuk, Cari Teman Kaiwa!</h1>
+    <p class="subtitle">
+        Pilih cara kamu ingin berbicara dengan pengguna lain.
+    </p>
+
+    <div class="choices">
+
+        <div class="choice invite" onclick="openModal('inviteModal')">
+            <div class="choice-icon">&#128101;</div>
+            <h2>Undang Teman</h2>
+            <p>
+                Buat ruang telepon sendiri dan bagikan kode
+                atau link undangan kepada temanmu.
+            </p>
+            <button>Undang Teman &#8594;</button>
+        </div>
+
+        <div class="choice random" onclick="openModal('randomModal')">
+            <div class="choice-icon">&#127922;</div>
+            <h2>Cari Teman Random</h2>
+            <p>
+                Temukan pengguna lain secara acak dan
+                mulai percakapan bahasa Jepang.
+            </p>
+            <button>Cari Teman &#8594;</button>
+        </div>
+
+    </div>
+</main>
+
+<!-- JENDELA UNDANG TEMAN -->
+<div class="modal" id="inviteModal">
+    <div class="modal-content">
+        <button class="close" onclick="closeModal('inviteModal')">&times;</button>
+
+        <div class="choice-icon">&#128101;</div>
+        <h2>Undang Teman</h2>
+        <p class="modal-description">
+            Buat ruang telepon atau masukkan kode ruang
+            yang diberikan temanmu.
+        </p>
+
+        <div class="field">
+            <label>Nama kamu</label>
+            <input id="inviteName" maxlength="30"
+                   placeholder="Masukkan nama">
+        </div>
+
+        <div class="field">
+    <label>Buat ruang baru</label>
+    <button class="action" onclick="createRoom('audio')">Audio - Suara saja</button>
+    <button class="action" onclick="createRoom('video')">Video - Kamera dan suara</button>
+</div>
+
+        <div class="divider">ATAU</div>
+
+        <div class="field">
+            <label>Kode undangan</label>
+            <input id="roomCode" maxlength="6"
+                   placeholder="Contoh: ABC123"
+                   style="text-transform:uppercase">
+        </div>
+
+        <div class="field">
+    <label>Gabung dengan mode</label>
+    <button class="action green" onclick="joinRoom('audio')">Audio - Suara saja</button>
+    <button class="action green" onclick="joinRoom('video')">Video - Kamera dan suara</button>
+</div>
+
+        <div class="status" id="inviteStatus"></div>
+    </div>
+</div>
+
+<!-- JENDELA CARI RANDOM -->
+<div class="modal" id="randomModal">
+    <div class="modal-content">
+        <button class="close" onclick="closeModal('randomModal')">&times;</button>
+
+        <div class="choice-icon">&#127922;</div>
+        <h2>Cari Teman Random</h2>
+        <p class="modal-description">
+            Temukan teman ngobrol baru untuk latihan
+            bahasa Jepang melalui telepon suara.
+        </p>
+
+        <div class="field">
+            <label>Nama kamu</label>
+            <input id="randomName" maxlength="30"
+                   placeholder="Masukkan nama">
+        </div>
+
+        <button class="action green" onclick="startRandomSearch('audio')">Cari teman - Audio</button>
+<button class="action green" onclick="startRandomSearch('video')">Cari teman - Video</button>
+
+        <div class="status" id="randomStatus"></div>
+    </div>
+</div>
+
+<script>
+
+
+function openModal(id) {
+    document.getElementById(id).classList.add("show");
+}
+
+function closeModal(id) {
+    document.getElementById(id).classList.remove("show");
+}
+
+function showStatus(id, message) {
+    const element = document.getElementById(id);
+    element.style.display = "block";
+    element.textContent = message;
+}
+
+async function createRoom() {
+    showStatus("inviteStatus", "Menyiapkan ruang telepon...");
+
+    try {
+        const name = document.getElementById("inviteName").value.trim();
+
+        if (!name) {
+            showStatus("inviteStatus", "Masukkan nama kamu terlebih dahulu.");
+            return;
+        }
+
+        showStatus("inviteStatus",
+            "Koneksi ruang sedang disiapkan. Berikutnya kita hubungkan fitur telepon suara.");
+
+    } catch (error) {
+        showStatus("inviteStatus", "Terjadi kesalahan. Coba lagi.");
+    }
+}
+
+function joinRoom() {
+    const name = document.getElementById("inviteName").value.trim();
+    const code = document.getElementById("roomCode").value.trim().toUpperCase();
+
+    if (!name) {
+        showStatus("inviteStatus", "Masukkan nama kamu terlebih dahulu.");
+        return;
+    }
+
+    if (code.length !== 6) {
+        showStatus("inviteStatus", "Kode undangan harus 6 karakter.");
+        return;
+    }
+
+    showStatus("inviteStatus",
+        "Kode " + code + " sudah dimasukkan. Berikutnya kita hubungkan ke ruang telepon.");
+}
+
+function startRandomSearch() {
+    const name = document.getElementById("randomName").value.trim();
+
+    if (!name) {
+        showStatus("randomStatus", "Masukkan nama kamu terlebih dahulu.");
+        return;
+    }
+
+    showStatus("randomStatus",
+        "Tampilan pencarian sudah siap. Fitur pencarian pengguna random akan kita hubungkan berikutnya.");
+}
+</script>
+<script src="kaiwa-percakapan.js"></script>
+</body>
+</html>
+
+

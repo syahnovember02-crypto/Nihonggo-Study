@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Latihan percakapan bahasa Jepang bersama AI Sensei.">
+    <title>Kaiwa AI - Nihongo Study</title>
+    <link rel="stylesheet" href="kaiwa-ai.css">
+</head>
+<body class="kaiwa-ai-page">
+
+    <header class="ai-header">
+        <a href="kaiwa.html" class="ai-back">← Kembali ke Kaiwa</a>
+        <div class="ai-brand">日本語会話 <span>KAIWA AI</span></div>
+    </header>
+
+    <main class="ai-main">
+        <section class="ai-heading">
+            <p class="ai-eyebrow">AI CONVERSATION PARTNER</p>
+            <h1>Belajar Kaiwa Bersama AI Sensei</h1>
+            <p>Ngobrol bahasa Jepang, latihan berbicara, dan belajar tanpa takut salah!</p>
+        </section>
+
+        <section class="ai-settings">
+            <div class="ai-setting">
+                <label for="ai-level">Level JLPT</label>
+                <select id="ai-level">
+                    <option value="N5">N5 - Pemula</option>
+                    <option value="N4">N4 - Dasar</option>
+                    <option value="N3">N3 - Menengah</option>
+                </select>
+            </div>
+
+            <div class="ai-setting">
+                <label for="ai-topic">Mode latihan</label>
+                <select id="ai-topic">
+                    <option value="free">Ngobrol santai</option>
+                    <option value="daily">Kehidupan sehari-hari</option>
+                    <option value="roleplay">Roleplay situasi</option>
+                    <option value="interview">Simulasi wawancara</option>
+                </select>
+            </div>
+
+            <div class="ai-setting ai-voice-setting">
+                <label>Pilih suara partner</label>
+                <div class="ai-voice-options">
+                    <label class="ai-voice-card selected">
+                        <input type="radio" name="ai-voice" value="female" checked>
+                        <span class="ai-voice-icon">👩🏻</span>
+                        <span class="ai-voice-name">Sakura</span>
+                        <span class="ai-voice-desc">Perempuan · Imut & lembut</span>
+                    </label>
+                    <label class="ai-voice-card">
+                        <input type="radio" name="ai-voice" value="male">
+                        <span class="ai-voice-icon">👨🏻</span>
+                        <span class="ai-voice-name">Ren</span>
+                        <span class="ai-voice-desc">Laki-laki · Dalam & tegas</span>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <section class="ai-learning-room">
+            <div class="ai-character-panel">
+                <div class="ai-character-placeholder">
+                    <span>🤖</span>
+                </div>
+                <h2>AI Sensei</h2>
+                <p>Partner belajar bahasa Jepang kamu</p>
+                <div class="ai-status">
+                    <span></span> Persiapan koneksi AI
+                </div>
+                <p class="ai-character-note">
+                    Karakter, suara, dan ekspresi interaktif akan diaktifkan
+                    pada tahap integrasi AI.
+                </p>
+            </div>
+
+            <div class="ai-conversation-panel">
+                <div class="ai-conversation-heading">
+                    <div>
+                        <h2>Ruang Percakapan</h2>
+                        <p>日本語で話しましょう！</p>
+                    </div>
+                    <span class="ai-level-badge">N5</span>
+                </div>
+
+                <div class="ai-messages">
+                    <div class="ai-message">
+                        <span class="ai-message-name">AI Sensei</span>
+                        <p>こんにちは！一緒に日本語を勉強しましょう！</p>
+                        <span class="ai-translation">
+                            Halo! Ayo belajar bahasa Jepang bersama!
+                        </span>
+                    </div>
+                </div>
+
+                <div class="ai-connect-notice">
+                    Fitur mikrofon, mendengarkan, dan balasan suara
+                    akan dihubungkan pada tahap berikutnya.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="ai-footer">
+        Nihongo Study · Belajar Jepang dengan menyenangkan
+    </footer>
+
+    <script src="kaiwa-ai.js"></script>
+</body>
+</html>

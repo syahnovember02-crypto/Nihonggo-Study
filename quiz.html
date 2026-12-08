@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,108 +14,85 @@
 
 <body>
 
-    
-<!-- HEADER -->
-<header class="header" id="beranda">
 
-    <!-- TOMBOL HAMBURGER -->
-    <button
-        class="menu-toggle"
-        id="menuToggle"
-        type="button"
-        aria-label="Buka menu navigasi"
-        aria-controls="navigasi-utama"
-        aria-expanded="false"
-        onclick="toggleNavigasiUtama()">
+    <!-- HEADER -->
+    <header class="header" id="beranda">
 
-        <span></span>
-        <span></span>
-        <span></span>
+        <!-- TOMBOL HAMBURGER -->
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi"
+            aria-controls="navigasi-utama" aria-expanded="false" onclick="toggleNavigasiUtama()">
 
-    </button>
+            <span></span>
+            <span></span>
+            <span></span>
 
-    <!-- LOGO -->
-    <div class="logo">
-        <div class="logo-icon">⛩️</div>
-        <div class="logo-text">
-            <h1>Nihongo Study</h1>
-            <p>日本語を学ぼう</p>
+        </button>
+
+        <!-- LOGO -->
+        <div class="logo">
+            <div class="logo-icon">⛩️</div>
+            <div class="logo-text">
+                <h1>Nihongo Study</h1>
+                <p>日本語を学ぼう</p>
+            </div>
         </div>
-    </div>
 
-    <!-- NAVIGASI -->
-<nav id="navigasi-utama"
-     aria-label="Menu navigasi"
-     onclick="tutupNavigasiUtama()">
+        <!-- NAVIGASI -->
+        <nav id="navigasi-utama" aria-label="Menu navigasi" onclick="tutupNavigasiUtama()">
 
-    <a href="index.html">
-        ⌂ Beranda
-    </a>
+            <a href="index.html">
+                ⌂ Beranda
+            </a>
 
-    <a href="hiragana-katakana.html">
-        あ Hiragana & Katakana
-    </a>
+            <a href="hiragana-katakana.html">
+                あ Hiragana & Katakana
+            </a>
 
-    <a href="kanji.html">
-        漢 Kanji
-    </a>
+            <a href="kanji.html">
+                漢 Kanji
+            </a>
 
-    <a href="flashcard.html">
-        🗂️ Flashcard
-    </a>
+            <a href="kosakata.html">
+                📚 Kosakata
+            </a>
 
-    <a href="kosakata.html">
-        📚 Kosakata
-    </a>
+            <a href="bunpou.html">
+                文 Bunpou
+            </a>
 
-    <a href="bunpou.html">
-        文 Bunpou
-    </a>
+            <a href="quiz.html">
+                📝 Quiz
+            </a>
 
-    <a href="quiz.html">
-        📝 Quiz
-    </a>
+            <a href="dokkai.html">
+                📖 Dokkai
+            </a>
 
-    <a href="dokkai.html">
-        📖 Dokkai
-    </a>
+            <a href="kaiwa.html">
+                💬 Kaiwa
+            </a>
 
-    <a href="kaiwa.html">
-        💬 Kaiwa
-    </a>
+            <a href="jlpt.html">
+                🎓 Latihan JLPT
+            </a>
 
-    <a href="jlpt.html">
-        🎓 Latihan JLPT
-    </a>
+        </nav>
 
-</nav>
+        <!-- PROFIL -->
+        <button class="profile-button" type="button" aria-label="Profil pengguna" onclick="bukaProfil()">
+            👤
+        </button>
 
-    <!-- PROFIL -->
-    <button class="profile-button"
-            type="button"
-            aria-label="Profil pengguna"
-            onclick="bukaProfil()">
-        👤
-    </button>
-
-</header>
+    </header>
 
 
     <!-- PANEL PROFIL -->
-    <div class="profile-overlay"
-         id="profile-overlay"
-         onclick="tutupProfil()">
+    <div class="profile-overlay" id="profile-overlay" onclick="tutupProfil()">
 
-        <div class="profile-panel"
-             role="dialog"
-             aria-modal="true"
-             aria-labelledby="profile-title"
-             onclick="event.stopPropagation()">
+        <div class="profile-panel" role="dialog" aria-modal="true" aria-labelledby="profile-title"
+            onclick="event.stopPropagation()">
 
-            <button class="profile-close"
-                    type="button"
-                    aria-label="Tutup profil"
-                    onclick="tutupProfil()">
+            <button class="profile-close" type="button" aria-label="Tutup profil" onclick="tutupProfil()">
                 ✕
             </button>
 
@@ -151,54 +128,63 @@
         </div>
     </div>
 
-<main>
+    <main>
 
-    <!-- TOMBOL KEMBALI -->
-    <a href="index.html" class="tombol-kembali-beranda">
-        ← Kembali ke Beranda
-    </a>
+        <!-- TOMBOL KEMBALI -->
+        <a href="index.html" class="tombol-kembali-beranda">
+            ← Kembali ke Beranda
+        </a>
 
-    <!-- HALAMAN QUIZ -->
-    <section class="content-section aktif" id="halaman-quiz">
+        <!-- HALAMAN QUIZ -->
+        <section class="content-section aktif" id="halaman-quiz">
 
-        <div class="kanji-header">
-            <p class="kanji-subtitle">🌸 NIHONGO STUDY</p>
+            <div class="kanji-header">
+                <p class="kanji-subtitle">🌸 NIHONGO STUDY</p>
 
-            <h2>📝 Quiz Bahasa Jepang</h2>
+                <h2>📝 Quiz Bahasa Jepang</h2>
 
-            <p>
-                Uji pemahaman Kanji, kosakata, dan tata bahasa.
-            </p>
-        </div>
-
-        <!-- PILIH LEVEL JLPT -->
-        <div class="level-container">
-            <h3>Pilih Level JLPT</h3>
-
-            <div class="level-menu">
-                <button type="button"
-                    onclick="pilihLevelQuiz('N5')">
-                    N5
-                </button>
-
-                <button type="button"
-                    onclick="pilihLevelQuiz('N4')">
-                    N4
-                </button>
-
-                <button type="button"
-                    onclick="pilihLevelQuiz('N3')">
-                    N3
-                </button>
+                <p>
+                    Uji pemahaman Kanji, kosakata, dan tata bahasa.
+                </p>
             </div>
-        </div>
 
-        <!-- TEMPAT SOAL QUIZ -->
-        <div id="materi-quiz" hidden></div>
+            <!-- PILIH LEVEL JLPT -->
+            <div class="level-container">
+                <h3>Pilih Level JLPT</h3>
 
-    </section>
+                <div class="level-menu">
+                    <button type="button" onclick="pilihLevelQuiz('N5')">
+                        N5
+                    </button>
 
-</main>
+                    <button type="button" onclick="pilihLevelQuiz('N4')">
+                        N4
+                    </button>
+
+                    <button type="button" onclick="pilihLevelQuiz('N3')">
+                        N3
+                    </button>
+                </div>
+            </div>
+
+            <!-- TEMPAT SOAL QUIZ -->
+            <!-- JENDELA MATERI QUIZ -->
+            <div id="quiz-level-window" class="quiz-level-window" hidden>
+
+                <div class="quiz-window-topbar">
+                    <button type="button" class="quiz-window-back"
+                        onclick="kembaliKePilihanLevelQuiz()">
+                        ← Pilih Level Lain
+                    </button>
+                </div>
+
+                <div id="materi-quiz" hidden></div>
+
+            </div>
+
+        </section>
+
+    </main>
 
     <!-- FOOTER -->
     <footer class="footer">
@@ -220,4 +206,5 @@
     <script src="script.js"></script>
 
 </body>
+
 </html>

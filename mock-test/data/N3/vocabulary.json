@@ -1,0 +1,2255 @@
+{
+  "level": "N3",
+  "title": "文字・語彙",
+  "schemaVersion": 2,
+  "packages": [
+    {
+      "id": 1,
+      "exam": "2017年12月",
+      "source": {
+        "pdf": "Đề N3 12-2017.pdf",
+        "answerKeyPdf": "Đáp án-Script N3 12-2017.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "answerKeyPages": [
+          1
+        ],
+        "reviewNotes": [
+          "Vocabulary Q11: choices 2 and 4 are both printed as 坂道 in the supplied question PDF; answer key lists option 4.",
+          "Vocabulary Q12: supplied answer key lists option 4, but the visible choices indicate option 1 (違います) is the semantically matching form. Key-table value was retained and flagged for review."
+        ]
+      },
+      "questionCount": {
+        "vocabulary": 35
+      },
+      "sections": [
+        {
+          "id": "vocabulary",
+          "title": "文字・語彙",
+          "questionGroups": [
+            {
+              "id": "vocabulary-1",
+              "name": "問題1",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿のことばの読み方として最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 1,
+                  "type": "multiple_choice",
+                  "prompt": "中村部長と直接話した。",
+                  "choices": {
+                    "1": "ちょくぜつ",
+                    "2": "ちょうせつ",
+                    "3": "ちょくせつ",
+                    "4": "ちょうぜつ"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 2,
+                  "type": "multiple_choice",
+                  "prompt": "これはすぐには燃えません。",
+                  "choices": {
+                    "1": "にえません",
+                    "2": "ひえません",
+                    "3": "きえません",
+                    "4": "もえません"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 3,
+                  "type": "multiple_choice",
+                  "prompt": "この位置に車を止めてください。",
+                  "choices": {
+                    "1": "とじ",
+                    "2": "いじ",
+                    "3": "とち",
+                    "4": "いち"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 4,
+                  "type": "multiple_choice",
+                  "prompt": "計算ができたので見てください。",
+                  "choices": {
+                    "1": "けいかく",
+                    "2": "けいざん",
+                    "3": "けいさん",
+                    "4": "けいがく"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 5,
+                  "type": "multiple_choice",
+                  "prompt": "ずっとパソコンを使っていて疲れたので、腕を回してみた。",
+                  "choices": {
+                    "1": "まわして",
+                    "2": "おして",
+                    "3": "おろして",
+                    "4": "のばして"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 6,
+                  "type": "multiple_choice",
+                  "prompt": "ここは禁煙です。",
+                  "choices": {
+                    "1": "きねん",
+                    "2": "きえん",
+                    "3": "きんねん",
+                    "4": "きんえん"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 7,
+                  "type": "multiple_choice",
+                  "prompt": "きれいに結んでください。",
+                  "choices": {
+                    "1": "たたんで",
+                    "2": "むすんで",
+                    "3": "つつんで",
+                    "4": "ならんで"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 8,
+                  "type": "multiple_choice",
+                  "prompt": "手術をしなくても治りますから、大丈夫ですよ。",
+                  "choices": {
+                    "1": "しゅじゅつ",
+                    "2": "てじゅつ",
+                    "3": "しゅしゅつ",
+                    "4": "てしゅつ"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 1
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-2",
+              "name": "問題2",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿のことばを漢字で書くとき、最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 9,
+                  "type": "multiple_choice",
+                  "prompt": "次の目標は10びょうです。",
+                  "choices": {
+                    "1": "培",
+                    "2": "抄",
+                    "3": "倍",
+                    "4": "秒"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 10,
+                  "type": "multiple_choice",
+                  "prompt": "ボールが遠くまでとんだ。",
+                  "choices": {
+                    "1": "投んだ",
+                    "2": "打んだ",
+                    "3": "飛んだ",
+                    "4": "転んだ"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 11,
+                  "type": "multiple_choice",
+                  "prompt": "ここは、さかみちが多いですね。",
+                  "choices": {
+                    "1": "岩道",
+                    "2": "坂道",
+                    "3": "石道",
+                    "4": "坂道"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 12,
+                  "type": "multiple_choice",
+                  "prompt": "この皿だけ色がちがいます。",
+                  "choices": {
+                    "1": "違います",
+                    "2": "遠います",
+                    "3": "遅います",
+                    "4": "達います"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 13,
+                  "type": "multiple_choice",
+                  "prompt": "あの会社とは、いいかんけいをつくりたい。",
+                  "choices": {
+                    "1": "関系",
+                    "2": "関係",
+                    "3": "間係",
+                    "4": "間系"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 14,
+                  "type": "multiple_choice",
+                  "prompt": "父はきょうしをしています。",
+                  "choices": {
+                    "1": "教仕",
+                    "2": "教助",
+                    "3": "教師",
+                    "4": "教任"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-3",
+              "name": "問題3",
+              "type": "multiple_choice",
+              "instruction": "（　）に入れるのに最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 15,
+                  "type": "multiple_choice",
+                  "prompt": "今から行うインタビューの（　）は、授業に対する希望を聞くことです。",
+                  "choices": {
+                    "1": "影響",
+                    "2": "目的",
+                    "3": "様子",
+                    "4": "原因"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 16,
+                  "type": "multiple_choice",
+                  "prompt": "食事中、コップを（　）に落として割ってしまった。",
+                  "choices": {
+                    "1": "床",
+                    "2": "天井",
+                    "3": "屋根",
+                    "4": "壁"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 17,
+                  "type": "multiple_choice",
+                  "prompt": "駅前に建設中の立派なマンションが、来月ついに（　）するらしい。",
+                  "choices": {
+                    "1": "開場",
+                    "2": "完成",
+                    "3": "発展",
+                    "4": "進行"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 18,
+                  "type": "multiple_choice",
+                  "prompt": "この店の料理は安くておいしいので、店の前にはいつも長い（　）ができている。",
+                  "choices": {
+                    "1": "線",
+                    "2": "列",
+                    "3": "帯",
+                    "4": "波"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 19,
+                  "type": "multiple_choice",
+                  "prompt": "最近太ったので、ズボンがきつくて、はくとすぐに（　）なってしまう。",
+                  "choices": {
+                    "1": "くるしく",
+                    "2": "まぶしく",
+                    "3": "きびしく",
+                    "4": "あやしく"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 20,
+                  "type": "multiple_choice",
+                  "prompt": "この小説の中に（　）する人たちは、皆大きな夢を持っている。",
+                  "choices": {
+                    "1": "滞在",
+                    "2": "登場",
+                    "3": "発生",
+                    "4": "同席"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 21,
+                  "type": "multiple_choice",
+                  "prompt": "薬を飲んでゆっくり休んだら（　）良くなったので、明日は会社に行けそうです。",
+                  "choices": {
+                    "1": "かならず",
+                    "2": "なるべく",
+                    "3": "ずいぶん",
+                    "4": "いつでも"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 22,
+                  "type": "multiple_choice",
+                  "prompt": "山口さんは、どんなときでも慌てないで（　）行動できる人だ。",
+                  "choices": {
+                    "1": "間に合って",
+                    "2": "引き受けて",
+                    "3": "気になって",
+                    "4": "落ちついて"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 23,
+                  "type": "multiple_choice",
+                  "prompt": "パスポートを（　）するため、必要な書類を持って窓口へ行った。",
+                  "choices": {
+                    "1": "応募",
+                    "2": "申請",
+                    "3": "注文",
+                    "4": "期待"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 24,
+                  "type": "multiple_choice",
+                  "prompt": "服にコーヒーがついて（　）になってしまい、何回も洗ったがきれいにならない。",
+                  "choices": {
+                    "1": "しみ",
+                    "2": "傷",
+                    "3": "かび",
+                    "4": "泡"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 25,
+                  "type": "multiple_choice",
+                  "prompt": "あの兄弟は双子みたいに顔が（　）で、区別できないね。",
+                  "choices": {
+                    "1": "はっきり",
+                    "2": "うっかり",
+                    "3": "そっくり",
+                    "4": "すっかり"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-4",
+              "name": "問題4",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿に意味が最も近いものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 26,
+                  "type": "multiple_choice",
+                  "prompt": "前田さんも協力してください。",
+                  "choices": {
+                    "1": "急いで",
+                    "2": "決めて",
+                    "3": "手伝って",
+                    "4": "がんばって"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 27,
+                  "type": "multiple_choice",
+                  "prompt": "この仕事のスケジュールを教えてください。",
+                  "choices": {
+                    "1": "規則",
+                    "2": "やり方",
+                    "3": "結果",
+                    "4": "予定"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 28,
+                  "type": "multiple_choice",
+                  "prompt": "食事代は約1万円でした。",
+                  "choices": {
+                    "1": "だいたい1万円",
+                    "2": "ちょうど1万円",
+                    "3": "1万円以上",
+                    "4": "1万円以下"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 29,
+                  "type": "multiple_choice",
+                  "prompt": "高橋さんにどなられた。",
+                  "choices": {
+                    "1": "大声で怒られた",
+                    "2": "小声で怒られた",
+                    "3": "大声で笑われた",
+                    "4": "小声で笑われた"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 30,
+                  "type": "multiple_choice",
+                  "prompt": "中島さんはあらゆる質問に丁寧に答えた。",
+                  "choices": {
+                    "1": "一つの",
+                    "2": "全部の",
+                    "3": "難しい",
+                    "4": "簡単な"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-5",
+              "name": "問題5",
+              "type": "multiple_choice",
+              "instruction": "つぎのことばの使い方として最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 31,
+                  "type": "multiple_choice",
+                  "prompt": "減少",
+                  "choices": {
+                    "1": "わたしが勤めている高校では、図書室の利用者がかなり減少している。",
+                    "2": "セールで値段が減少したので、欲しかった服を数枚買った。",
+                    "3": "今学期は熱心に勉強したのに、前の学期より成績が減少してしまった。",
+                    "4": "この図は大きすぎるので、半分に減少してコピーしてください。"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 32,
+                  "type": "multiple_choice",
+                  "prompt": "身につける",
+                  "choices": {
+                    "1": "山下さんはたくさんの友人を身につけている。",
+                    "2": "今回の留学では多くの知識を身につけることができたと思う。",
+                    "3": "わたしは栄養を身につけているので、とても健康だ。",
+                    "4": "毎朝、犬を身につけてこの公園を散歩している。"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 33,
+                  "type": "multiple_choice",
+                  "prompt": "中古",
+                  "choices": {
+                    "1": "この会社では、働きはじめて3年目の社員は十分に中古として頼られている。",
+                    "2": "この情報はもう中古なので、最新のニュースが知りたい。",
+                    "3": "新しい冷蔵庫は高いので先輩から中古をもらったが、問題なく使えそうだ。",
+                    "4": "高校を卒業して10年もたち、同級生たちとの友情も中古になってしまった。"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 34,
+                  "type": "multiple_choice",
+                  "prompt": "断る",
+                  "choices": {
+                    "1": "みんなに反対されたが、わたしは自分の夢を断らなかった。",
+                    "2": "誰もそのうわさを断らないので、本当のことなのかもしれない。",
+                    "3": "わたしは40歳のとき、勤めていた会社を断って、農業を始めた。",
+                    "4": "友人に映画に行こうと言われたが、用事があるので誘いを断った。"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 35,
+                  "type": "multiple_choice",
+                  "prompt": "受取る",
+                  "choices": {
+                    "1": "父親は走ってきた子どもを両手で受取った。",
+                    "2": "わたしの家では毎年ホームステイの学生を受取っています。",
+                    "3": "送ってくださった資料は、本日確かに受取りました。",
+                    "4": "隣にいた人が倒れそうになったので、腕を受取ってあげた。"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "answerKeyVerified": true,
+      "answerKeyVerification": {
+        "sourcePdf": "Đáp án-Script N3 12-2017.pdf",
+        "vocabulary": [
+          3,
+          4,
+          4,
+          3,
+          1,
+          4,
+          2,
+          1,
+          4,
+          3,
+          4,
+          4,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          4,
+          2,
+          1,
+          3,
+          3,
+          4,
+          1,
+          1,
+          2,
+          1,
+          2,
+          3,
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "exam": "2021年7月",
+      "source": {
+        "pdf": "N3 T7-2021 Final Version.pdf",
+        "answerKeyPdf": "Đáp án đề N3 T7-2021.pdf",
+        "questionPages": [
+          3,
+          4,
+          5
+        ],
+        "answerKeyPages": [
+          1,
+          2
+        ],
+        "reviewNotes": [
+          "Question booklet cover states 30 pages, but the supplied PDF file contains 16 pages. Visible question numbering for Vocabulary, Grammar, and Dokkai is present; original page-count completeness cannot be confirmed from this copy."
+        ]
+      },
+      "questionCount": {
+        "vocabulary": 35
+      },
+      "sections": [
+        {
+          "id": "vocabulary",
+          "title": "文字・語彙",
+          "questionGroups": [
+            {
+              "id": "vocabulary-1",
+              "name": "問題1",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿のことばの読み方として最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 1,
+                  "type": "multiple_choice",
+                  "prompt": "このビルの裏に小さなレストランがあります。",
+                  "choices": {
+                    "1": "そば",
+                    "2": "よこ",
+                    "3": "かげ",
+                    "4": "うら"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 2,
+                  "type": "multiple_choice",
+                  "prompt": "それではゆっくり呼吸をしてください。",
+                  "choices": {
+                    "1": "きゅう",
+                    "2": "こきゅう",
+                    "3": "よぎゅう",
+                    "4": "よきゅう"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 3,
+                  "type": "multiple_choice",
+                  "prompt": "あの少年の悲しそうな顔が忘れられない。",
+                  "choices": {
+                    "1": "やさしそう",
+                    "2": "かなしいそう",
+                    "3": "きびしそう",
+                    "4": "さびしそう"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 4,
+                  "type": "multiple_choice",
+                  "prompt": "このあたりに駐車しましょう。",
+                  "choices": {
+                    "1": "しゅしゃ",
+                    "2": "しゅうしゃ",
+                    "3": "ちゅしゃ",
+                    "4": "ちゅうしゃ"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 5,
+                  "type": "multiple_choice",
+                  "prompt": "もう逃げてしまったようだ。",
+                  "choices": {
+                    "1": "にげて",
+                    "2": "なげて",
+                    "3": "こげて",
+                    "4": "あげて"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 6,
+                  "type": "multiple_choice",
+                  "prompt": "努力することは大切だと思います。",
+                  "choices": {
+                    "1": "どうりょく",
+                    "2": "とうりょく",
+                    "3": "どりょく",
+                    "4": "とりょく"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 7,
+                  "type": "multiple_choice",
+                  "prompt": "それは過去のことです。",
+                  "choices": {
+                    "1": "かこ",
+                    "2": "かこう",
+                    "3": "かきょ",
+                    "4": "かきょう"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 8,
+                  "type": "multiple_choice",
+                  "prompt": "彼は話し方も動作もゆっくりしている。",
+                  "choices": {
+                    "1": "とうさ",
+                    "2": "とうさく",
+                    "3": "どうさ",
+                    "4": "どうさく"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-2",
+              "name": "問題2",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿のことばを漢字で書くとき、最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 9,
+                  "type": "multiple_choice",
+                  "prompt": "昨日、友達が家にとまりにきた。",
+                  "choices": {
+                    "1": "停まり",
+                    "2": "留まり",
+                    "3": "泊まり",
+                    "4": "止まり"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 10,
+                  "type": "multiple_choice",
+                  "prompt": "書類にはこの学校のきそくが書かれていた。",
+                  "choices": {
+                    "1": "現版",
+                    "2": "規則",
+                    "3": "規版",
+                    "4": "現則"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 11,
+                  "type": "multiple_choice",
+                  "prompt": "ここはあたたかいですね。",
+                  "choices": {
+                    "1": "明るい",
+                    "2": "暑い",
+                    "3": "暖かい",
+                    "4": "熱い"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 12,
+                  "type": "multiple_choice",
+                  "prompt": "やっきょくがなかなか見つかりません。",
+                  "choices": {
+                    "1": "薬局",
+                    "2": "薬曲",
+                    "3": "楽局",
+                    "4": "楽曲"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 13,
+                  "type": "multiple_choice",
+                  "prompt": "お皿はかさねてその棚にしまってください。",
+                  "choices": {
+                    "1": "整れて",
+                    "2": "列れて",
+                    "3": "階れて",
+                    "4": "重ねて"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 14,
+                  "type": "multiple_choice",
+                  "prompt": "机の上にでんごんのメモがあった。",
+                  "choices": {
+                    "1": "伝記",
+                    "2": "伝言",
+                    "3": "転記",
+                    "4": "転勤"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-3",
+              "name": "問題3",
+              "type": "multiple_choice",
+              "instruction": "（　）に入れるのに最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 15,
+                  "type": "multiple_choice",
+                  "prompt": "マラソン大会は台風で（　）されることになりました。",
+                  "choices": {
+                    "1": "遅刻",
+                    "2": "連休",
+                    "3": "延期",
+                    "4": "早退"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 16,
+                  "type": "multiple_choice",
+                  "prompt": "毎日水をやらないと、花が（　）しまう。",
+                  "choices": {
+                    "1": "とけて",
+                    "2": "さめて",
+                    "3": "やせて",
+                    "4": "かれて"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 17,
+                  "type": "multiple_choice",
+                  "prompt": "この犬は、子犬のころから（　）されているので、人が大勢いてもおとなしい。",
+                  "choices": {
+                    "1": "工夫",
+                    "2": "用意",
+                    "3": "訓練",
+                    "4": "計画"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 18,
+                  "type": "multiple_choice",
+                  "prompt": "明日は7時に出かけるので、目覚まし時計を6時に（　）した。",
+                  "choices": {
+                    "1": "スタート",
+                    "2": "セット",
+                    "3": "ストップ",
+                    "4": "マーク"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 19,
+                  "type": "multiple_choice",
+                  "prompt": "忙しいのに、こんなに待たされて時間が（　）。",
+                  "choices": {
+                    "1": "だらしない",
+                    "2": "しょうがない",
+                    "3": "なさけない",
+                    "4": "もったいない"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 20,
+                  "type": "multiple_choice",
+                  "prompt": "友人の家で食べたケーキがおいしかったので、（　）と作り方を教えてもらった。",
+                  "choices": {
+                    "1": "資源",
+                    "2": "材料",
+                    "3": "部品",
+                    "4": "原因"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 21,
+                  "type": "multiple_choice",
+                  "prompt": "このソファーの愛用（　）にアンケートをした。",
+                  "choices": {
+                    "1": "生",
+                    "2": "人",
+                    "3": "者",
+                    "4": "員"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 22,
+                  "type": "multiple_choice",
+                  "prompt": "工事のせいで道路が（　）していて、車がなかなか前に進まない。",
+                  "choices": {
+                    "1": "渋滞",
+                    "2": "故障",
+                    "3": "増加",
+                    "4": "集合"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 23,
+                  "type": "multiple_choice",
+                  "prompt": "くすりの（　）が出て、少し具合がよくなりました。",
+                  "choices": {
+                    "1": "成績",
+                    "2": "効果",
+                    "3": "応援",
+                    "4": "価値"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 24,
+                  "type": "multiple_choice",
+                  "prompt": "彼は日本にまだ一年しか住んでいないのに、日本語が（　）だ。",
+                  "choices": {
+                    "1": "さらさら",
+                    "2": "ばらばら",
+                    "3": "ふらふら",
+                    "4": "ぺらぺら"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 25,
+                  "type": "multiple_choice",
+                  "prompt": "この学校で一生懸命に勉強して、知識や技術を（　）と思っている。",
+                  "choices": {
+                    "1": "身につけたい",
+                    "2": "気に入りたい",
+                    "3": "押し込みたい",
+                    "4": "取りあげたい"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-4",
+              "name": "問題4",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿に意味が最も近いものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 26,
+                  "type": "multiple_choice",
+                  "prompt": "今日の会議ではさまざまな意見が出た。",
+                  "choices": {
+                    "1": "とくべつな",
+                    "2": "すばらしい",
+                    "3": "いろいろな",
+                    "4": "あたらしい"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 27,
+                  "type": "multiple_choice",
+                  "prompt": "できるだけ早めに報告してください。",
+                  "choices": {
+                    "1": "頼んで",
+                    "2": "知らせて",
+                    "3": "尋ねて",
+                    "4": "探して"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 28,
+                  "type": "multiple_choice",
+                  "prompt": "山田さんは絶対に来ると思います。",
+                  "choices": {
+                    "1": "あとで",
+                    "2": "すぐに",
+                    "3": "たぶん",
+                    "4": "かならず"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 29,
+                  "type": "multiple_choice",
+                  "prompt": "この話はおしまいです。",
+                  "choices": {
+                    "1": "おわり",
+                    "2": "すごい",
+                    "3": "はじめて",
+                    "4": "おもしろい"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 30,
+                  "type": "multiple_choice",
+                  "prompt": "先週、学校をサボってしまった。",
+                  "choices": {
+                    "1": "病気になって学校をやめてしまった",
+                    "2": "病気になって学校を休んでしまった",
+                    "3": "あそびたくて学校をやめてしまった",
+                    "4": "あそびたくて学校を休んでしまった"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-5",
+              "name": "問題5",
+              "type": "multiple_choice",
+              "instruction": "つぎのことばの使い方として最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 31,
+                  "type": "multiple_choice",
+                  "prompt": "オーバー",
+                  "choices": {
+                    "1": "飛行機の出発時間がオーバーになった。",
+                    "2": "安いのがなくて、1万円もオーバーしてしまった。",
+                    "3": "考えすぎて、頭がオーバーになった。",
+                    "4": "料理がオーバーして、もう食べられない。"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 32,
+                  "type": "multiple_choice",
+                  "prompt": "欠点",
+                  "choices": {
+                    "1": "ここは景色のいい場所だが、駅から遠いという欠点がある。",
+                    "2": "栄養に欠点が出ないように、食事のメニューを考えている。",
+                    "3": "カートレールにぶつけて、車に欠点がついてしまった。",
+                    "4": "メールを送る前に、メールアドレスに欠点がないか確認した。"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 33,
+                  "type": "multiple_choice",
+                  "prompt": "親しい",
+                  "choices": {
+                    "1": "私は学生のころ、数学より理科の方が親しかった。",
+                    "2": "彼女はとても親しい道を教えてくれた。",
+                    "3": "久しぶりに友達と会って、親しかった。",
+                    "4": "引っ越してきたばかりで、近くにまだ親しい人はいない。"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 34,
+                  "type": "multiple_choice",
+                  "prompt": "詰める",
+                  "choices": {
+                    "1": "明日帰国するので、かばんに洋服やお土産を詰めた。",
+                    "2": "テーブルに食器を2枚詰めて、朝食の準備をした。",
+                    "3": "忘れないように、大切なことをノートに詰めた。",
+                    "4": "ジャケットのポケットに手を詰めて、切符を出した。"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 35,
+                  "type": "multiple_choice",
+                  "prompt": "支給",
+                  "choices": {
+                    "1": "母の誕生日に、何かプレゼントを支給しようと思う。",
+                    "2": "これから先生にレポートを支給しに行くつもりだ。",
+                    "3": "この会社は、家から会社までの交通費を支給してくれる。",
+                    "4": "買い物のとき、お釣りを支給してもらうのを忘れた。"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "answerKeyVerified": true,
+      "answerKeyVerification": {
+        "sourcePdf": "Đáp án đề N3 T7-2021.pdf",
+        "vocabulary": [
+          4,
+          2,
+          2,
+          4,
+          1,
+          3,
+          1,
+          3,
+          3,
+          2,
+          3,
+          1,
+          4,
+          2,
+          3,
+          4,
+          3,
+          2,
+          4,
+          2,
+          3,
+          1,
+          2,
+          4,
+          1,
+          3,
+          2,
+          4,
+          1,
+          4,
+          2,
+          1,
+          4,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "exam": "2022年7月",
+      "source": {
+        "pdf": "Soal N3 T7-2022 Final Version.pdf",
+        "answerKeyPdf": "Jawaban N3 T7-2022.pdf",
+        "questionPages": [
+          1,
+          2,
+          3
+        ],
+        "answerKeyPages": [
+          1
+        ],
+        "reviewNotes": []
+      },
+      "questionCount": {
+        "vocabulary": 34
+      },
+      "sections": [
+        {
+          "id": "vocabulary",
+          "title": "文字・語彙",
+          "questionGroups": [
+            {
+              "id": "vocabulary-1",
+              "name": "問題1",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿の言葉の読み方として最もよいものを、1・2・3・4から一つ選びなさい。",
+              "questions": [
+                {
+                  "number": 1,
+                  "type": "multiple_choice",
+                  "prompt": "その会社の情報は、インターネットで見ました。",
+                  "choices": {
+                    "1": "じょうほう",
+                    "2": "ちょうほう",
+                    "3": "じょうぼう",
+                    "4": "ちょうぼう"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 2,
+                  "type": "multiple_choice",
+                  "prompt": "兄は、現在は海外で働いています。",
+                  "choices": {
+                    "1": "けんさい",
+                    "2": "げんさい",
+                    "3": "けんざい",
+                    "4": "げんざい"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 3,
+                  "type": "multiple_choice",
+                  "prompt": "小さくて丸いいすがほしい。",
+                  "choices": {
+                    "1": "くろい",
+                    "2": "まるい",
+                    "3": "あおい",
+                    "4": "かるい"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 4,
+                  "type": "multiple_choice",
+                  "prompt": "その歌は日本でも有名です。",
+                  "choices": {
+                    "1": "ゆめ",
+                    "2": "ゆめい",
+                    "3": "ゆうめ",
+                    "4": "ゆうめい"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 5,
+                  "type": "multiple_choice",
+                  "prompt": "そこの通りの角に、コンビニができるそうです。",
+                  "choices": {
+                    "1": "かど",
+                    "2": "そば",
+                    "3": "はし",
+                    "4": "よこ"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 6,
+                  "type": "multiple_choice",
+                  "prompt": "大切な物なので、丁寧に包んでください。",
+                  "choices": {
+                    "1": "たたんで",
+                    "2": "はこんで",
+                    "3": "すすんで",
+                    "4": "つつんで"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 7,
+                  "type": "multiple_choice",
+                  "prompt": "それは、もう計算しました。",
+                  "choices": {
+                    "1": "けいけん",
+                    "2": "けけん",
+                    "3": "けいさん",
+                    "4": "けさん"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-2",
+              "name": "問題2",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿のことばを漢字で書くとき、最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 8,
+                  "type": "multiple_choice",
+                  "prompt": "私は毎日、どのくらい歩いたかきろくしている。",
+                  "choices": {
+                    "1": "基緑",
+                    "2": "記緑",
+                    "3": "基録",
+                    "4": "記録"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 9,
+                  "type": "multiple_choice",
+                  "prompt": "駅で新しいこうこくを見ました。",
+                  "choices": {
+                    "1": "校菅",
+                    "2": "校告",
+                    "3": "広営",
+                    "4": "広告"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 10,
+                  "type": "multiple_choice",
+                  "prompt": "体がすっかりひえてしまいました。",
+                  "choices": {
+                    "1": "冷えて",
+                    "2": "寒えて",
+                    "3": "氷えて",
+                    "4": "低えて"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 11,
+                  "type": "multiple_choice",
+                  "prompt": "けんさはしたが何も問題はなかった。",
+                  "choices": {
+                    "1": "健査",
+                    "2": "検査",
+                    "3": "検察",
+                    "4": "健察"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 12,
+                  "type": "multiple_choice",
+                  "prompt": "その話はたしかですか。",
+                  "choices": {
+                    "1": "定か",
+                    "2": "確か",
+                    "3": "必か",
+                    "4": "常か"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 13,
+                  "type": "multiple_choice",
+                  "prompt": "私の祖父は、日本のかいがをたくさん持っている。",
+                  "choices": {
+                    "1": "絵面",
+                    "2": "図面",
+                    "3": "絵画",
+                    "4": "図面"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-3",
+              "name": "問題3",
+              "type": "multiple_choice",
+              "instruction": "（　）に入れるのに最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 14,
+                  "type": "multiple_choice",
+                  "prompt": "たまねぎとにんじんは皮を（　）から料理に使ってください。",
+                  "choices": {
+                    "1": "むいて",
+                    "2": "ほって",
+                    "3": "破って",
+                    "4": "離して"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 15,
+                  "type": "multiple_choice",
+                  "prompt": "この国には石油やガスなどの（　）があまりありません。",
+                  "choices": {
+                    "1": "栄養",
+                    "2": "資源",
+                    "3": "内容",
+                    "4": "部品"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 16,
+                  "type": "multiple_choice",
+                  "prompt": "一生懸命頑張ったのに、試合に負けてしまって、とても（　）です。",
+                  "choices": {
+                    "1": "まずしかった",
+                    "2": "あやしかった",
+                    "3": "くやしかった",
+                    "4": "ずるかった"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 17,
+                  "type": "multiple_choice",
+                  "prompt": "旅行に行けなくなったので、ホテルの予約を（　）した。",
+                  "choices": {
+                    "1": "ビックアップ",
+                    "2": "キャンセル",
+                    "3": "ディスカウント",
+                    "4": "チェックアウト"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 18,
+                  "type": "multiple_choice",
+                  "prompt": "コーヒーをこぼして、白いズボンに（　）ができてしまった。",
+                  "choices": {
+                    "1": "穴",
+                    "2": "影",
+                    "3": "こぶ",
+                    "4": "しみ"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 19,
+                  "type": "multiple_choice",
+                  "prompt": "兄を起こすために、部屋の外からドアを強く（　）。",
+                  "choices": {
+                    "1": "たたいた",
+                    "2": "さわった",
+                    "3": "つかまえた",
+                    "4": "なでた"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 20,
+                  "type": "multiple_choice",
+                  "prompt": "交通事故を（　）ために、ここに横断歩道を作るそうです。",
+                  "choices": {
+                    "1": "直す",
+                    "2": "逃す",
+                    "3": "防ぐ",
+                    "4": "守る"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 21,
+                  "type": "multiple_choice",
+                  "prompt": "のどが（　）ので、何か飲みたいです。",
+                  "choices": {
+                    "1": "へった",
+                    "2": "すいた",
+                    "3": "かわいた",
+                    "4": "やせた"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 22,
+                  "type": "multiple_choice",
+                  "prompt": "行きは佐藤さんと2人で来たが、帰りは（　）だった。",
+                  "choices": {
+                    "1": "様々",
+                    "2": "半々",
+                    "3": "別々",
+                    "4": "色々"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 23,
+                  "type": "multiple_choice",
+                  "prompt": "留学については、両親とよく（　）、決めるつもりだ。",
+                  "choices": {
+                    "1": "取り込んで",
+                    "2": "言い返して",
+                    "3": "受け取って",
+                    "4": "話し合って"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 24,
+                  "type": "multiple_choice",
+                  "prompt": "昨日の夜から歯が痛くて、（　）します。",
+                  "choices": {
+                    "1": "とんとん",
+                    "2": "ざあざあ",
+                    "3": "ずきずき",
+                    "4": "からから"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-4",
+              "name": "問題4",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿に意味が最も近いものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 25,
+                  "type": "multiple_choice",
+                  "prompt": "ふだんと同じようにやってください。",
+                  "choices": {
+                    "1": "みんな",
+                    "2": "昔",
+                    "3": "いつも",
+                    "4": "例"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 26,
+                  "type": "multiple_choice",
+                  "prompt": "あの人は短気だ。",
+                  "choices": {
+                    "1": "すぐ怒る",
+                    "2": "すぐ謝る",
+                    "3": "すぐ驚く",
+                    "4": "すぐ喜ぶ"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 27,
+                  "type": "multiple_choice",
+                  "prompt": "12時にグラウンドに来てください。",
+                  "choices": {
+                    "1": "屋上",
+                    "2": "体育館",
+                    "3": "公園",
+                    "4": "運動場"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 28,
+                  "type": "multiple_choice",
+                  "prompt": "私のおいは東京に住んでいます。",
+                  "choices": {
+                    "1": "姉の息子",
+                    "2": "姉の娘",
+                    "3": "父の弟",
+                    "4": "父の妹"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 29,
+                  "type": "multiple_choice",
+                  "prompt": "もっとくわしく説明してください。",
+                  "choices": {
+                    "1": "早く",
+                    "2": "細かく",
+                    "3": "簡単に",
+                    "4": "熱心に"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-5",
+              "name": "問題5",
+              "type": "multiple_choice",
+              "instruction": "つぎのことばの使い方として最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 30,
+                  "type": "multiple_choice",
+                  "prompt": "諦める",
+                  "choices": {
+                    "1": "今日は天気がいいから、傘を諦めてよさそうだ。",
+                    "2": "台風が来そうなので、あしたの登山を諦めることにした。",
+                    "3": "家を出てすぐに、鍵をかけるのを諦めたことに気づいた。",
+                    "4": "悲しい小説だったので、泣くのを諦められなかった。"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 31,
+                  "type": "multiple_choice",
+                  "prompt": "参加",
+                  "choices": {
+                    "1": "赤ちゃんが家族に参加したので、生活が変わった。",
+                    "2": "山川さんが事故に参加して、足をけがしたそうだ。",
+                    "3": "あしたは息子と一緒にパーティーに参加するつもりだ。",
+                    "4": "父は貿易会社に参加しているので、出張は海外が多い。"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 32,
+                  "type": "multiple_choice",
+                  "prompt": "盛ん",
+                  "choices": {
+                    "1": "あしたは試合なので、今日は練習時間が盛んだった。",
+                    "2": "今日は荷物が盛んなので、大きなかばんが必要だ。",
+                    "3": "このレストランは、魚も野菜も盛んでおいしい。",
+                    "4": "この町は以前から外国人との交流が盛んだ。"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 33,
+                  "type": "multiple_choice",
+                  "prompt": "整理",
+                  "choices": {
+                    "1": "机の引き出しを整理して、いらない物を捨てました。",
+                    "2": "家の廊下が汚れていたので、ぞうきんで整理しました。",
+                    "3": "長い間使っていない部屋の窓を開けて、空気を整理した。",
+                    "4": "虫歯になると困るので、毎回、食事の後で歯を整理している。"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 34,
+                  "type": "multiple_choice",
+                  "prompt": "通り過ぎる",
+                  "choices": {
+                    "1": "さっき店の前を自転車で通り過ぎたのは、木村さんだと思う。",
+                    "2": "バスが遅れて、待ち合わせの時間を通り過ぎてしまった。",
+                    "3": "今日はご飯の量を通り過ぎて、おなかがいっぱいだ。",
+                    "4": "締め切りを通り過ぎないように、書類は早めに出したほうがいい。"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "answerKeyVerified": true,
+      "answerKeyVerification": {
+        "sourcePdf": "Jawaban N3 T7-2022.pdf",
+        "vocabulary": [
+          1,
+          4,
+          2,
+          4,
+          1,
+          4,
+          3,
+          4,
+          4,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          3,
+          2,
+          4,
+          1,
+          3,
+          3,
+          3,
+          4,
+          3,
+          3,
+          1,
+          4,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "exam": "2022年12月",
+      "source": {
+        "pdf": "Soal T12-2022 Final Version.pdf",
+        "answerKeyPdf": "Jawaban N3 T12-2022.pdf",
+        "questionPages": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "answerKeyPages": [
+          1
+        ],
+        "reviewNotes": []
+      },
+      "questionCount": {
+        "vocabulary": 35
+      },
+      "sections": [
+        {
+          "id": "vocabulary",
+          "title": "文字・語彙",
+          "questionGroups": [
+            {
+              "id": "vocabulary-1",
+              "name": "問題1",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿の言葉の読み方として最もよいものを、1・2・3・4から一つ選びなさい。",
+              "questions": [
+                {
+                  "number": 1,
+                  "type": "multiple_choice",
+                  "prompt": "この店では、いろいろな容器を売っています。",
+                  "choices": {
+                    "1": "ようぎ",
+                    "2": "ようき",
+                    "3": "どうぐ",
+                    "4": "どうく"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 2,
+                  "type": "multiple_choice",
+                  "prompt": "山本さんは何と何を比べたんですか。",
+                  "choices": {
+                    "1": "くらべた",
+                    "2": "ならべた",
+                    "3": "しらべた",
+                    "4": "えらべた"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 3,
+                  "type": "multiple_choice",
+                  "prompt": "書類が複数あるので、間違えないでください。",
+                  "choices": {
+                    "1": "ふくす",
+                    "2": "ふうすう",
+                    "3": "ふくすう",
+                    "4": "ふうす"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 4,
+                  "type": "multiple_choice",
+                  "prompt": "昨日病院で血圧を計りました。",
+                  "choices": {
+                    "1": "けつあつ",
+                    "2": "けつやつ",
+                    "3": "ちあつ",
+                    "4": "ちやつ"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 5,
+                  "type": "multiple_choice",
+                  "prompt": "ここから見る夕日はきれいだ。",
+                  "choices": {
+                    "1": "ゆび",
+                    "2": "ゆひ",
+                    "3": "ゆうび",
+                    "4": "ゆうひ"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 6,
+                  "type": "multiple_choice",
+                  "prompt": "そこに一人で行くのは難しいと思います。",
+                  "choices": {
+                    "1": "きびしい",
+                    "2": "めずらしい",
+                    "3": "さびしい",
+                    "4": "むずかしい"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 7,
+                  "type": "multiple_choice",
+                  "prompt": "中村さんから出張の件でお電話がありました。",
+                  "choices": {
+                    "1": "けい",
+                    "2": "よう",
+                    "3": "けん",
+                    "4": "よん"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 8,
+                  "type": "multiple_choice",
+                  "prompt": "ここを横断するときは気をつけてください。",
+                  "choices": {
+                    "1": "おうざん",
+                    "2": "おうだん",
+                    "3": "きだん",
+                    "4": "きざん"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-2",
+              "name": "問題2",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿のことばを漢字で書くとき、最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 9,
+                  "type": "multiple_choice",
+                  "prompt": "車から出て、外の空気をすった。",
+                  "choices": {
+                    "1": "吹った",
+                    "2": "呼った",
+                    "3": "吸った",
+                    "4": "叫った"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 10,
+                  "type": "multiple_choice",
+                  "prompt": "あしたのアルバイトは、いつもより時間がみじかい。",
+                  "choices": {
+                    "1": "早い",
+                    "2": "長い",
+                    "3": "短い",
+                    "4": "遅い"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 11,
+                  "type": "multiple_choice",
+                  "prompt": "今日は少し、いの調子がよくない。",
+                  "choices": {
+                    "1": "肩",
+                    "2": "胃",
+                    "3": "腰",
+                    "4": "肌"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 12,
+                  "type": "multiple_choice",
+                  "prompt": "その話を聞いて、みんながえがおになった。",
+                  "choices": {
+                    "1": "楽顔",
+                    "2": "悲顔",
+                    "3": "泣顔",
+                    "4": "笑顔"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 1
+                },
+                {
+                  "number": 13,
+                  "type": "multiple_choice",
+                  "prompt": "こくばんを見てください。",
+                  "choices": {
+                    "1": "黒板",
+                    "2": "黒坂",
+                    "3": "告板",
+                    "4": "告坂"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 14,
+                  "type": "multiple_choice",
+                  "prompt": "それはいっぱんてきなことだと思う。",
+                  "choices": {
+                    "1": "一段的",
+                    "2": "一般的",
+                    "3": "一役的",
+                    "4": "一設的"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-3",
+              "name": "問題3",
+              "type": "multiple_choice",
+              "instruction": "（　）に入れるのに最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 15,
+                  "type": "multiple_choice",
+                  "prompt": "田中さんは私のめいと結婚したので、私たちは（　）になりました。",
+                  "choices": {
+                    "1": "夫婦",
+                    "2": "家内",
+                    "3": "親戚",
+                    "4": "兄弟"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 16,
+                  "type": "multiple_choice",
+                  "prompt": "昨日は駅で、学生時代の友達に（　）会って、びっくりした。",
+                  "choices": {
+                    "1": "ついでに",
+                    "2": "当然",
+                    "3": "たまに",
+                    "4": "偶然"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 17,
+                  "type": "multiple_choice",
+                  "prompt": "洗剤は種類が多いので、どれを買おうか（　）しまう。",
+                  "choices": {
+                    "1": "迷って",
+                    "2": "騒いで",
+                    "3": "疑って",
+                    "4": "飽きて"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 18,
+                  "type": "multiple_choice",
+                  "prompt": "足に（　）合う靴がなかなか見つからない。",
+                  "choices": {
+                    "1": "はっきり",
+                    "2": "ぴったり",
+                    "3": "うっかり",
+                    "4": "がっかり"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 19,
+                  "type": "multiple_choice",
+                  "prompt": "天気がいいので、庭に洗濯物を（　）。",
+                  "choices": {
+                    "1": "混ぜた",
+                    "2": "揚げた",
+                    "3": "干した",
+                    "4": "こぼした"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 20,
+                  "type": "multiple_choice",
+                  "prompt": "今日の晩ご飯は、森さんが教えてくれた日本料理の（　）を見て作りました。",
+                  "choices": {
+                    "1": "メッセージ",
+                    "2": "レシピ",
+                    "3": "サイン",
+                    "4": "アナウンス"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 21,
+                  "type": "multiple_choice",
+                  "prompt": "映画の中に（　）する男性が、父にそっくりだった。",
+                  "choices": {
+                    "1": "発生",
+                    "2": "支出",
+                    "3": "掲示",
+                    "4": "登場"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 22,
+                  "type": "multiple_choice",
+                  "prompt": "大勢の前で歌うのは初めてだったので、（　）した。",
+                  "choices": {
+                    "1": "どきどき",
+                    "2": "だぶだぶ",
+                    "3": "ぐうぐう",
+                    "4": "ざあざあ"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 23,
+                  "type": "multiple_choice",
+                  "prompt": "ホテルで海側の部屋を（　）したが、空いていなかった。",
+                  "choices": {
+                    "1": "納得",
+                    "2": "承知",
+                    "3": "希望",
+                    "4": "準備"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 24,
+                  "type": "multiple_choice",
+                  "prompt": "夜になると、隣の家の犬が（　）ので、うるさくてなかなか眠れない。",
+                  "choices": {
+                    "1": "ほえる",
+                    "2": "ひびく",
+                    "3": "しゃべる",
+                    "4": "どなる"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 2
+                },
+                {
+                  "number": 25,
+                  "type": "multiple_choice",
+                  "prompt": "この道は狭いので、前の車を（　）のは危険ですよ。",
+                  "choices": {
+                    "1": "飛び出す",
+                    "2": "追い越す",
+                    "3": "押し込む",
+                    "4": "取り替える"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 2
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-4",
+              "name": "問題4",
+              "type": "multiple_choice",
+              "instruction": "＿＿＿に意味が最も近いものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 26,
+                  "type": "multiple_choice",
+                  "prompt": "もう少し時間をあたえようと思う。",
+                  "choices": {
+                    "1": "あげよう",
+                    "2": "もらおう",
+                    "3": "作ろう",
+                    "4": "使おう"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 27,
+                  "type": "multiple_choice",
+                  "prompt": "ここは車がずいぶん多いですね。",
+                  "choices": {
+                    "1": "最も",
+                    "2": "非常に",
+                    "3": "まあまあ",
+                    "4": "やっぱり"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 28,
+                  "type": "multiple_choice",
+                  "prompt": "荷物は、指定の場所に置いてください。",
+                  "choices": {
+                    "1": "決められた",
+                    "2": "空いている",
+                    "3": "近くの",
+                    "4": "ほかの"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 29,
+                  "type": "multiple_choice",
+                  "prompt": "山田さんの話を聞くまでは不安だった。",
+                  "choices": {
+                    "1": "賛成",
+                    "2": "大変",
+                    "3": "心配",
+                    "4": "反対"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 30,
+                  "type": "multiple_choice",
+                  "prompt": "スケジュールは川井さんに聞いてください。",
+                  "choices": {
+                    "1": "行き方",
+                    "2": "理由",
+                    "3": "やり方",
+                    "4": "予定"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 3
+                }
+              ]
+            },
+            {
+              "id": "vocabulary-5",
+              "name": "問題5",
+              "type": "multiple_choice",
+              "instruction": "つぎのことばの使い方として最もよいものを、1・2・3・4から一つえらびなさい。",
+              "questions": [
+                {
+                  "number": 31,
+                  "type": "multiple_choice",
+                  "prompt": "発展",
+                  "choices": {
+                    "1": "毎朝ジョギングを続けたら、健康が発展するだろう。",
+                    "2": "テレビで紹介されてから、この店は客の数が発展した。",
+                    "3": "林さんは中学校のとき、成績が急に発展したそうだ。",
+                    "4": "この町は歴史的な建物が多く、観光地として発展してきた。"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 3
+                },
+                {
+                  "number": 32,
+                  "type": "multiple_choice",
+                  "prompt": "だく",
+                  "choices": {
+                    "1": "朝作ったお弁当を大きめのハンカチでだいてかばんに入れた。",
+                    "2": "生まれた子を初めてだいたとき、とても小さくて軽いと感じた。",
+                    "3": "けがをしないように、包丁をしっかりだいて魚を切った。",
+                    "4": "引っ越しのとき運びやすいように、本や雑誌をひもでだいた。"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 4
+                },
+                {
+                  "number": 33,
+                  "type": "multiple_choice",
+                  "prompt": "原料",
+                  "choices": {
+                    "1": "ここから見える景色を原料にして、抽象的な絵をかくつもりだ。",
+                    "2": "大学を卒業したら、留学の経験を原料にして仕事がしたい。",
+                    "3": "このドラマは、海外の小説を原料にしたそうです。",
+                    "4": "牛乳を原料にして、チーズやバターが作られます。"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 4
+                },
+                {
+                  "number": 34,
+                  "type": "multiple_choice",
+                  "prompt": "異常",
+                  "choices": {
+                    "1": "今年の夏は異常な暑さで、エアコンがよく売れたそうだ。",
+                    "2": "その色は見えにくいので、赤などの異常な色を使ってください。",
+                    "3": "妹の作文は上手に書けていたが、異常な漢字が一つあった。",
+                    "4": "姉の靴は、私とは異常なサイズなので、借りることができない。"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 4
+                },
+                {
+                  "number": 35,
+                  "type": "multiple_choice",
+                  "prompt": "重なる",
+                  "choices": {
+                    "1": "A銀行とB銀行が重なって、新しい銀行ができました。",
+                    "2": "私たちの研究会に、来月から新しい仲間が重なります。",
+                    "3": "子どもの運動会が大切な会議と重なった、見に行けない。",
+                    "4": "貯金がたくさん重なったら、車を買おうと思っている。"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 4
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "answerKeyVerified": true,
+      "answerKeyVerification": {
+        "sourcePdf": "Jawaban N3 T12-2022.pdf",
+        "vocabulary": [
+          2,
+          1,
+          3,
+          1,
+          4,
+          4,
+          3,
+          2,
+          3,
+          3,
+          2,
+          4,
+          1,
+          2,
+          3,
+          4,
+          1,
+          2,
+          3,
+          2,
+          4,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          4,
+          4,
+          2,
+          4,
+          1,
+          3
+        ]
+      }
+    }
+  ]
+}

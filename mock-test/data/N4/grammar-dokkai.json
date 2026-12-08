@@ -1,0 +1,2661 @@
+{
+  "level": "N4",
+  "title": "文法・読解",
+  "schemaVersion": 2,
+  "packages": [
+    {
+      "id": 1,
+      "source": {
+        "pdf": "N4-2018年.pdf",
+        "questionPages": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "answerKeyPage": 14,
+        "notes": "Paket 1 ditetapkan dari PDF berjudul 2018年 日本語能力試験 N4. Nomor Grammar 1–25 dan 読解 26–35. Sumber jawaban adalah tabel 参考答案 pada halaman fisik 14."
+      },
+      "questionCount": {
+        "grammar": 25,
+        "dokkai": 10
+      },
+      "sections": [
+        {
+          "id": "grammar",
+          "title": "文法",
+          "questionGroups": [
+            {
+              "id": "grammar-1",
+              "name": "問題1",
+              "type": "multiple_choice",
+              "instruction": "（　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "questions": [
+                {
+                  "number": 1,
+                  "type": "multiple_choice",
+                  "prompt": "きのうの しゅくだいは 少なかったので、（　）終わりました。",
+                  "choices": {
+                    "1": "20分",
+                    "2": "20分しか",
+                    "3": "20分で",
+                    "4": "20分を"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 2,
+                  "type": "multiple_choice",
+                  "prompt": "この ロボットは 人（　）会話することが できます。",
+                  "choices": {
+                    "1": "や",
+                    "2": "を",
+                    "3": "へ",
+                    "4": "と"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 3,
+                  "type": "multiple_choice",
+                  "prompt": "弟は 小さいとき よく けがを して、両親（　）心配させました。",
+                  "choices": {
+                    "1": "で",
+                    "2": "を",
+                    "3": "の",
+                    "4": "や"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 4,
+                  "type": "multiple_choice",
+                  "prompt": "ホテルの 朝ご飯の パンが とても おいしかったので、八つ（　）食べました。",
+                  "choices": {
+                    "1": "も",
+                    "2": "に",
+                    "3": "が",
+                    "4": "で"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 5,
+                  "type": "multiple_choice",
+                  "prompt": "この 日本語の じしょは、150年前に 外国人（　）作られました。",
+                  "choices": {
+                    "1": "から",
+                    "2": "を",
+                    "3": "について",
+                    "4": "によって"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 6,
+                  "type": "multiple_choice",
+                  "prompt": "A市の 運動場は（　）使えますが、予約が ひつようです。",
+                  "choices": {
+                    "1": "だれでも",
+                    "2": "だれを",
+                    "3": "だれに",
+                    "4": "だれが"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 7,
+                  "type": "multiple_choice",
+                  "prompt": "前田「リーさん、いつも（　）国の かぞくに れんらくしますか。」\nリー「メールを 書くことが 多いです。」",
+                  "choices": {
+                    "1": "どのぐらい",
+                    "2": "どの",
+                    "3": "どうやって",
+                    "4": "どういう"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 8,
+                  "type": "multiple_choice",
+                  "prompt": "娘は 先月 高校を 卒業しました。（　）大学の 入学式です。",
+                  "choices": {
+                    "1": "だんだん",
+                    "2": "あまり",
+                    "3": "だいたい",
+                    "4": "もうすぐ"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 9,
+                  "type": "multiple_choice",
+                  "prompt": "今朝は 駅に 行く バスが（　）来なかったので、タクシーで 行きました。",
+                  "choices": {
+                    "1": "やっと",
+                    "2": "なかなか",
+                    "3": "きっと",
+                    "4": "いつか"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 10,
+                  "type": "multiple_choice",
+                  "prompt": "山下「南さん、あしたか あさって、カラオケに 行かない？」\n南「あ、いいね。あしたは 都合が 悪いけど、あさって（　）だいじょうぶだよ。」",
+                  "choices": {
+                    "1": "なのに",
+                    "2": "だから",
+                    "3": "でも",
+                    "4": "なら"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 11,
+                  "type": "multiple_choice",
+                  "prompt": "私は（　）間、スーパーで アルバイトを していました。",
+                  "choices": {
+                    "1": "夏休みに",
+                    "2": "夏休みで",
+                    "3": "夏休みの",
+                    "4": "夏休み"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 12,
+                  "type": "multiple_choice",
+                  "prompt": "先週 庭の 木の えだを 切りました。ぜんぶ（　）2時間 かかりました。",
+                  "choices": {
+                    "1": "切ったり",
+                    "2": "切るのに",
+                    "3": "切りに",
+                    "4": "切るか どうか"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 13,
+                  "type": "multiple_choice",
+                  "prompt": "木村「山田さん、あしたの 午後、サッカーの 練習に 行きますか。」\n山田「ええ、行きます。でも、午前中に 用事が あるので、（　）。」",
+                  "choices": {
+                    "1": "遅れないで ください",
+                    "2": "遅れないほうが いいです",
+                    "3": "遅れるかもしれません",
+                    "4": "遅れては いけません"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 14,
+                  "type": "multiple_choice",
+                  "prompt": "（食堂で）\n森「空いている 席が ありませんね。」\n田中「ええ。あ、でも、あそこの 席が（　）よ。」\n森「本当ですね。空くまで、少し 待ちましょう。」",
+                  "choices": {
+                    "1": "空きそうです",
+                    "2": "空きました",
+                    "3": "空いて います",
+                    "4": "空いたようです"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 15,
+                  "type": "multiple_choice",
+                  "prompt": "（会議室で）\n林「上田さん、会議の じゅんびは 終わりましたか。てつだいましょうか。」\n上田「ありがとうございます。じゃあ、いすが 一つ 足りないので、となりの 会議室から（　）。」\n林「はい、わかりました。」",
+                  "choices": {
+                    "1": "持って こなくても いいですか",
+                    "2": "持って きて もらえますか",
+                    "3": "持って こないと いけませんか",
+                    "4": "持って きて いませんか"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 6
+                }
+              ]
+            },
+            {
+              "id": "grammar-2",
+              "name": "問題2",
+              "type": "sentence_order",
+              "instruction": "★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "questions": [
+                {
+                  "number": 16,
+                  "type": "sentence_order",
+                  "prompt": "先月まで 花屋が あった ____ ____ ★ ____、おいしいです。",
+                  "choices": {
+                    "1": "できた",
+                    "2": "りんごの ケーキが",
+                    "3": "きっさてんは",
+                    "4": "場所に"
+                  },
+                  "correctAnswer": 3,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 17,
+                  "type": "sentence_order",
+                  "prompt": "きのうの 夜 家に 帰ってから、かぎを ____ ____ ★ ____ 覚えて いません。",
+                  "choices": {
+                    "1": "どこ",
+                    "2": "置いた",
+                    "3": "に",
+                    "4": "か"
+                  },
+                  "correctAnswer": 2,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 18,
+                  "type": "sentence_order",
+                  "prompt": "私は ピアノを ____ ____ ★ ____ 時間が ありません。",
+                  "choices": {
+                    "1": "ひくのが",
+                    "2": "ひく",
+                    "3": "最近 いそがしくて",
+                    "4": "好きですが"
+                  },
+                  "correctAnswer": 3,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 19,
+                  "type": "sentence_order",
+                  "prompt": "私は 20さいの たんじょうびに そふが ____ ____ ★ ____ います。",
+                  "choices": {
+                    "1": "大切に",
+                    "2": "くれた",
+                    "3": "使って",
+                    "4": "カメラを"
+                  },
+                  "correctAnswer": 1,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 20,
+                  "type": "sentence_order",
+                  "prompt": "林「来週、野球の 試合を 見に 行こうと 思って いるんですが、リーさんも いっしょに どうですか。」\nリー「えっ、野球の 試合ですか。いいですね。____ ____ ★ ____ です。」",
+                  "choices": {
+                    "1": "ぜひ 行きたい",
+                    "2": "ことが ない",
+                    "3": "見に行った",
+                    "4": "ので"
+                  },
+                  "correctAnswer": 4,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                }
+              ]
+            },
+            {
+              "id": "grammar-3",
+              "name": "問題3",
+              "type": "passage_blank",
+              "instruction": "21から25に 何を 入れますか。文章の 意味を 考えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "intro": "下の 文章は、留学生の 作文です。",
+              "passages": [
+                {
+                  "id": "swimming-essay",
+                  "label": "水泳（チン メイキ）",
+                  "text": "私の しゅみは 水泳です。毎週 プールで 泳いで います。21、半年前までは 泳ぐことが できませんでした。日本に 来る 前に 住んでいた 所には 海も プールも なかったのです。\n\n半年前、夏休みに 日本人の ともだちと 海に 行きました。ともだちは 遠くまで 泳いで いきました。けれども、私22泳げませんでした。ともだちが かっこよかったので、私も 泳いで みたいと 思いました。\n\n次の 週から 町の プールで 泳ぐ 練習を 始めました。水泳の 上手な ともだちに 泳ぎ方を 23。難しかったですが、毎週 ともだちと 練習しました。それで 少しずつ 24。今は 一人で 練習して います。\n\n泳ぐのは とても 楽しいです。次に 海に 行くまでに たくさん 25。"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 21,
+                  "type": "passage_blank",
+                  "passageId": "swimming-essay",
+                  "prompt": "21",
+                  "choices": {
+                    "1": "しかし",
+                    "2": "だから",
+                    "3": "たとえば",
+                    "4": "それに"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 22,
+                  "type": "passage_blank",
+                  "passageId": "swimming-essay",
+                  "prompt": "22",
+                  "choices": {
+                    "1": "なら",
+                    "2": "は",
+                    "3": "より",
+                    "4": "でも"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 23,
+                  "type": "passage_blank",
+                  "passageId": "swimming-essay",
+                  "prompt": "23",
+                  "choices": {
+                    "1": "教えて いました",
+                    "2": "教えて くれました",
+                    "3": "教えて あげました",
+                    "4": "教えて もらいました"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 24,
+                  "type": "passage_blank",
+                  "passageId": "swimming-essay",
+                  "prompt": "24",
+                  "choices": {
+                    "1": "泳いで おきました",
+                    "2": "泳いで しまいました",
+                    "3": "泳げる ことに なりました",
+                    "4": "泳げる ように なりました"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 25,
+                  "type": "passage_blank",
+                  "passageId": "swimming-essay",
+                  "prompt": "25",
+                  "choices": {
+                    "1": "練習したいです",
+                    "2": "練習するためです",
+                    "3": "練習したようです",
+                    "4": "練習するそうです"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dokkai",
+          "title": "読解",
+          "questionGroups": [
+            {
+              "id": "dokkai-4",
+              "name": "問題4",
+              "type": "reading_comprehension",
+              "instruction": "つぎの（1）から（4）の 文章を 読んで、質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "lost-property-notice",
+                  "label": "（1）忘れ物がありました",
+                  "text": "この お知らせが 日本語学校の 教室に あります。\n\n忘れ物が ありました\n忘れた人は、先生たちの 部屋へ 取りに 来てください。\n\n① 辞書（103教室に ありました）\n② 帽子（食堂に ありました）\n\n12月5日（月）から7日（水）までは、試験中ですから、先生たちの 部屋には 入れません。教室で クラスの 先生に 言ってください。\n\n2016年12月1日（木） 大西日本語学校",
+                  "image": "assets/images/n4-paket1/dokkai/p1-dokkai-q26.png"
+                },
+                {
+                  "id": "icecream-essay",
+                  "label": "（2）",
+                  "text": "アイスクリームは、夏に 食べると とても おいしいですが、私は 寒い 冬でも 時々 食べます。夏は 毎日 食べるので 安いものしか 買いませんが、冬は 高いものを 買います。暖かい 部屋で いい アイスクリームを 食べるのが、私の 楽しみなのです。"
+                },
+                {
+                  "id": "factory-visit-memo",
+                  "label": "（3）",
+                  "text": "（日本語学校で）高田先生の 机の 上に、この メモが あります。\n\n高田先生\n\nみそ工場の 林さんから 電話が ありました。\n1月に 工場見学が できるのは、19日（木）10時、11時と26日（木）14時、15時だそうです。\n見学の 日と 時間が 決まったら、電話が ほしいと 言っていました。行く人の 数も 教えて もらいたいそうです。\n\n12月1日 10:20 ヒマル",
+                  "image": "assets/images/n4-paket1/dokkai/p1-dokkai-q28.png"
+                },
+                {
+                  "id": "black-eraser-essay",
+                  "label": "（4）",
+                  "text": "昨日 初めて 黒い 消しゴムを 買いました。レジの 人が「白いのは、使うと 消しゴムが 黒く 汚れて 嫌だと 言う人が 多いから、黒いのを 作ったそうですよ。」と 教えて くれました。私は 色が かっこいいから 買ったので、理由を 聞いて 面白いなと 思いました。"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 26,
+                  "type": "reading_comprehension",
+                  "readingTextId": "lost-property-notice",
+                  "prompt": "試験中の 日間に 忘れ物を 取りに 行きたい人は、どうしなければ なりませんか。",
+                  "choices": {
+                    "1": "忘れ物が あった 場所へ 取りに 行きます。",
+                    "2": "教室で、自分の クラスの 先生に 話します。",
+                    "3": "試験が 終わるまで 待ちます。",
+                    "4": "先生たちの 部屋へ 取りに 行きます。"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 27,
+                  "type": "reading_comprehension",
+                  "readingTextId": "icecream-essay",
+                  "prompt": "私の 楽しみは 何ですか。",
+                  "choices": {
+                    "1": "夏に アイスクリームを 食べること",
+                    "2": "夏に 毎日 アイスクリームを 食べること",
+                    "3": "冬に 暖かい 部屋で 毎日 アイスクリームを 食べること",
+                    "4": "冬に 暖かい 部屋で 高い アイスクリームを 食べること"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 28,
+                  "type": "reading_comprehension",
+                  "readingTextId": "factory-visit-memo",
+                  "prompt": "この メモを 読んで、高田先生は 林さんに 何を 知らせなければ なりませんか。",
+                  "choices": {
+                    "1": "工場見学に 行く日と 時間が、いつごろ 決まるか",
+                    "2": "工場見学に 行く日と 時間と、行く人の 数",
+                    "3": "工場見学に 行く日と 時間だけ",
+                    "4": "工場見学に 行く人の 数だけ"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 29,
+                  "type": "reading_comprehension",
+                  "readingTextId": "black-eraser-essay",
+                  "prompt": "「私」は どうして 黒い 消しゴムを 買いましたか。",
+                  "choices": {
+                    "1": "黒い 消しゴムは、色が かっこいいと 思ったから",
+                    "2": "黒い 消しゴムは、使った後で 消しゴムが 黒く 汚れないから",
+                    "3": "黒い 消しゴムの ほうが 字を きれいに 消せるから",
+                    "4": "黒い 消しゴムを 買う人が 多いと 店の人に 聞いたから"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 8
+                }
+              ]
+            },
+            {
+              "id": "dokkai-5",
+              "name": "問題5",
+              "type": "reading_comprehension",
+              "instruction": "つぎの 文章を 読んで、質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "tokyo-station-essay",
+                  "label": "東京駅で会った人",
+                  "text": "これは ケイティさんが 書いた 作文です。\n\n東京駅で 会った人\nケイティ ワン\n\n先週、私は 友達の 家に 遊びに 行きました。行くときに、東京駅で 電車を 乗り換えなければならなかったのですが、東京駅は 広すぎて、乗り換える 電車の 場所が わかりませんでした。それで、メモを 持って 駅の 中を 行ったり来たりして いました。\n\n①「どうしよう。」と 思って 困って いたとき、山田さんという 女の人が 声を かけて くれました。山田さんは 駅の 中に ある 喫茶店で お茶を 飲みながら、私が 行ったり来たりして いるのを 見て いたそうです。「どうしたんですか。」と 聞かれたので、「電車の 場所が わからないんです。」と 答えました。山田さんは 私が 乗る 電車の ところまで 一緒に 行って くれました。\n\n山田さんは 仕事で 東京に 来ていて、今から 京都に 帰ると 言いました。私は「時間は 大丈夫ですか。」と 聞きました。\n\n山田さんは「京都に 行く 新幹線は たくさん あるから、次のでも 大丈夫です。私も、外国に 住んで いたとき、いろいろな 人に 親切に して もらいましたから。」と 言いました。私は「本当に ありがとうございます。」と②お礼を 言いました。\n\n電車に 乗って、一人に なった私は、山田さんの 言葉を 思い出して、心が 温かく なりました。そして、私も 山田さんみたいに（　）と 思いました。"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 30,
+                  "type": "reading_comprehension",
+                  "readingTextId": "tokyo-station-essay",
+                  "prompt": "なぜ ①「どうしよう。」と 思いましたか。",
+                  "choices": {
+                    "1": "知らない 女の人に 声を かけられたから",
+                    "2": "間違えて 東京駅で 電車を 降りて しまったから",
+                    "3": "友達が 見つからないから",
+                    "4": "乗りたい 電車の 場所が わからないから"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 31,
+                  "type": "reading_comprehension",
+                  "readingTextId": "tokyo-station-essay",
+                  "prompt": "なぜ 山田さんは「私」に 声を かけましたか。",
+                  "choices": {
+                    "1": "「私」が 落とした メモを 拾ったから",
+                    "2": "「私」が 行ったり来たりして いるのを 見たから",
+                    "3": "「私」を 山田さんの 友達と 間違えたから",
+                    "4": "「私」と 一緒に お茶を 飲みたいと 思ったから"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 32,
+                  "type": "reading_comprehension",
+                  "readingTextId": "tokyo-station-essay",
+                  "prompt": "なぜ ②お礼を 言いましたか。",
+                  "choices": {
+                    "1": "山田さんが、京都に 行く 新幹線が たくさん あると「私」に 教えて くれたから",
+                    "2": "山田さんが、帰りが 遅くなるかもしれないのに、「私」を 案内して くれたから",
+                    "3": "山田さんが、「私」の 国の いろいろな 人に 親切に して くれたと 聞いたから",
+                    "4": "山田さんが、「私」が 乗る 予定の 電車の 時間の ことを 心配して くれたから"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 33,
+                  "type": "reading_comprehension",
+                  "readingTextId": "tokyo-station-essay",
+                  "prompt": "（　）に 入れるのに、いちばん いい 文は どれですか。",
+                  "choices": {
+                    "1": "困っている 人に 親切に しよう",
+                    "2": "外国に 住んで みたい",
+                    "3": "仕事を 頑張ろう",
+                    "4": "東京駅の ことを よく 知りたい"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 9
+                }
+              ]
+            },
+            {
+              "id": "dokkai-6",
+              "name": "問題6",
+              "type": "visual_reading_comprehension",
+              "instruction": "右の ページを 見て、下の 質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "aono-spring-events",
+                  "label": "青野市ニュース「春を楽しもう」",
+                  "text": "青野市ニュース「春を楽しもう」\n青野市では、毎月、食事会や音楽会などを 開いて います。\n\n3月と4月の予定\n① 食事会（500円）青野市の 有名な 料理を 一緒に 作って、食べます。日付：3/5（日）。場所：花村小学校。時間：11時〜14時。集まる時間：11時。\n② 音楽会（800円）お茶と お菓子を 楽しみながら、音楽を 聞きます。日付：3/11（土）。場所：さくら寺。時間：14時〜16時。集まる時間：13時50分。\n③ 音楽会（950円）ピアノや バイオリンの コンサートです。日付：4/8（土）。場所：市民体育館。時間：17時〜19時。集まる時間：16時50分。\n④ バス旅行（800円）バスで 東川海岸に 行って、海を 見ながら お弁当を 食べます。日付：4/15（土）。場所：東川海岸。時間：8時〜14時。集まる時間：市民体育館に 8時。\n⑤ お祭り（お金は かかりません）毎年 行われて いる お祭りです。歌や 踊りを 楽しみましょう。日付：4/23（日）。場所：東公園。時間：17時〜21時。集まる時間：17時より後の 好きな とき。\n⑥ 音楽会（1,200円）レストランで 食事を しながら、ピアノを 楽しみましょう。日付：4/29（土）。場所：レストラン「黒川」。時間：12時〜14時。集まる時間：11時50分。",
+                  "image": "assets/images/n4-paket1/dokkai/p1-dokkai-q34-35.png"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 34,
+                  "type": "visual_reading_comprehension",
+                  "readingTextId": "aono-spring-events",
+                  "prompt": "ハメスさんと マリアさんは、「春を 楽しもう」に 行きたいと 思って います。4月に 行われるもので、お店の 中で 音楽を 聞きながら、お昼に 食事が できるものが いいです。ハメスさんたちが 選べるのは、どれですか。",
+                  "choices": {
+                    "1": "②",
+                    "2": "③",
+                    "3": "⑤",
+                    "4": "⑥"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 9
+                },
+                {
+                  "number": 35,
+                  "type": "visual_reading_comprehension",
+                  "readingTextId": "aono-spring-events",
+                  "prompt": "ジーナさんは、「春を 楽しもう」に 行こうと 思って います。土曜日に 行きたいですが、集まる 時間が 13時より 早いものには 行けません。料金は 1,000円 以下が いいです。ジーナさんが 選べるのは、どれですか。",
+                  "choices": {
+                    "1": "②と③",
+                    "2": "②と③と④",
+                    "3": "②と③と⑤",
+                    "4": "③と⑤"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 9
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "answerKeyVerified": true,
+      "answerKeyVerification": {
+        "answerKeyPage": 14,
+        "grammarAnswerKey": {
+          "mondai1": [
+            3,
+            4,
+            2,
+            1,
+            4,
+            1,
+            3,
+            4,
+            2,
+            4,
+            3,
+            2,
+            3,
+            1,
+            2
+          ],
+          "mondai2": [
+            3,
+            2,
+            3,
+            1,
+            4
+          ],
+          "mondai3": [
+            1,
+            2,
+            4,
+            4,
+            1
+          ]
+        },
+        "dokkaiAnswerKey": {
+          "mondai4": [
+            2,
+            4,
+            2,
+            1
+          ],
+          "mondai5": [
+            4,
+            2,
+            2,
+            1
+          ],
+          "mondai6": [
+            4,
+            1
+          ]
+        },
+        "note": "Kunci dicocokkan dengan tabel 参考答案 pada halaman fisik 14."
+      }
+    },
+    {
+      "id": 2,
+      "source": {
+        "pdf": "N4-2010-2011年.pdf",
+        "questionPages": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "answerKeyPage": 13,
+        "detailedExplanationPages": [
+          17,
+          18,
+          19
+        ],
+        "notes": "Paket 2 ditetapkan dari PDF berjudul 2010-2011年 日本語能力試験 N4. Grammar bernomor 1–25 dan 読解 bernomor 26–35. Kunci diambil dari tabel 参考答案 pada halaman fisik 13 dan dicocokkan dengan pembahasan halaman fisik 17–19."
+      },
+      "questionCount": {
+        "grammar": 25,
+        "dokkai": 10
+      },
+      "sections": [
+        {
+          "id": "grammar",
+          "title": "文法",
+          "questionGroups": [
+            {
+              "id": "grammar-1",
+              "name": "問題1",
+              "type": "multiple_choice",
+              "instruction": "（　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "questions": [
+                {
+                  "number": 1,
+                  "type": "multiple_choice",
+                  "prompt": "チーズは ぎゅうにゅう（　）作られます。",
+                  "choices": {
+                    "1": "から",
+                    "2": "が",
+                    "3": "に",
+                    "4": "まで"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 2,
+                  "type": "multiple_choice",
+                  "prompt": "この 料理は 電子レンジを 使えば（　）できます。",
+                  "choices": {
+                    "1": "5、6分",
+                    "2": "5、6分で",
+                    "3": "5、6分に",
+                    "4": "5、6分も"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 3,
+                  "type": "multiple_choice",
+                  "prompt": "「駅は どこですか。」と 外国人（　）聞かれたので、駅まで いっしょに 行きました。",
+                  "choices": {
+                    "1": "を",
+                    "2": "へ",
+                    "3": "に",
+                    "4": "か"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 4,
+                  "type": "multiple_choice",
+                  "prompt": "わたしの 兄は パソコンの ことなら（　）わかります。",
+                  "choices": {
+                    "1": "なんで",
+                    "2": "なにで",
+                    "3": "なんでも",
+                    "4": "なにも"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 5,
+                  "type": "multiple_choice",
+                  "prompt": "A「2時から 会議だから、（　）行きましょうか。」\nB「そうですね。」",
+                  "choices": {
+                    "1": "そろそろ",
+                    "2": "だいたい",
+                    "3": "だんだん",
+                    "4": "なかなか"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 6,
+                  "type": "multiple_choice",
+                  "prompt": "A「草色 というのは どんな色ですか。」\nB「今 わたしが 着ている シャツの ような、（　）色です。」",
+                  "choices": {
+                    "1": "あんな",
+                    "2": "こんな",
+                    "3": "どの",
+                    "4": "その"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 7,
+                  "type": "multiple_choice",
+                  "prompt": "今日の じゅぎょうは 休みだと だれかが（　）を 聞きました。",
+                  "choices": {
+                    "1": "言っている",
+                    "2": "言っているの",
+                    "3": "言っていること",
+                    "4": "言っているもの"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 8,
+                  "type": "multiple_choice",
+                  "prompt": "その 日の 天気を 見て、ぼうしを かぶるか（　）決めています。",
+                  "choices": {
+                    "1": "かぶらない",
+                    "2": "かぶらなくて",
+                    "3": "かぶらないか",
+                    "4": "かぶらないが"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 9,
+                  "type": "multiple_choice",
+                  "prompt": "教室に 試験の 時間割が はって（　）。",
+                  "choices": {
+                    "1": "あります",
+                    "2": "います",
+                    "3": "おきます",
+                    "4": "みます"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 10,
+                  "type": "multiple_choice",
+                  "prompt": "最近、いろんな しゅるいの ガムが スーパーマーケットで（　）。",
+                  "choices": {
+                    "1": "売ります",
+                    "2": "売って いきます",
+                    "3": "売らせます",
+                    "4": "売られて います"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 11,
+                  "type": "multiple_choice",
+                  "prompt": "学生「先生、作文で 間違えた ところを なおしました。」\n先生「はい。では、見せて ください。」\n学生「お願いします……。（　）。」\n先生「ええ。よく なりましたね。」",
+                  "choices": {
+                    "1": "どうしますか",
+                    "2": "どうしましょうか",
+                    "3": "どうでしょうか",
+                    "4": "どうしましたか"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 12,
+                  "type": "multiple_choice",
+                  "prompt": "A「何回も 電話（　）、どうして 出て くれなかったんですか。」\nB「すみません。」",
+                  "choices": {
+                    "1": "すれば",
+                    "2": "したら",
+                    "3": "したので",
+                    "4": "したのに"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 13,
+                  "type": "multiple_choice",
+                  "prompt": "田中「山川さん、今日の 夕食は 何に するんですか。」\n山川「これから 買い物に 行って、カレーを（　）と 思います。」",
+                  "choices": {
+                    "1": "作ろう",
+                    "2": "作ります",
+                    "3": "作って います",
+                    "4": "作った"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 14,
+                  "type": "multiple_choice",
+                  "prompt": "わたしの ジュースを 弟に ぜんぶ（　）。",
+                  "choices": {
+                    "1": "飲みそうです",
+                    "2": "飲むでしょう",
+                    "3": "飲まれて しまいました",
+                    "4": "飲んで みました"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 15,
+                  "type": "multiple_choice",
+                  "prompt": "A「すみません。この ファクスの 使い方を 教えて ください。」\nB「ええと、ちょっと 今 いそがしいので、ほかの 人に（　）。」\nA「分かりました。では、そうします。」",
+                  "choices": {
+                    "1": "聞いて みたのですが",
+                    "2": "聞きたいんですが",
+                    "3": "聞こうと 思いますが",
+                    "4": "聞いて もらえますか"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 6
+                }
+              ]
+            },
+            {
+              "id": "grammar-2",
+              "name": "問題2",
+              "type": "sentence_order",
+              "instruction": "★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "questions": [
+                {
+                  "number": 16,
+                  "type": "sentence_order",
+                  "prompt": "この パーティーは ____ ____ ★ ____ 入れません。",
+                  "choices": {
+                    "1": "を",
+                    "2": "しか",
+                    "3": "チケット",
+                    "4": "買った人"
+                  },
+                  "correctAnswer": 4,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 17,
+                  "type": "sentence_order",
+                  "prompt": "あしたは 会議が あるので ____ ____ ★ ____ に 行きます。",
+                  "choices": {
+                    "1": "早く",
+                    "2": "いつも",
+                    "3": "会社",
+                    "4": "より"
+                  },
+                  "correctAnswer": 1,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 18,
+                  "type": "sentence_order",
+                  "prompt": "A「すみません。日曜日は 図書館は 何時まで ____ ____ ★ ____。」\nB「日曜日は 5時までです。」",
+                  "choices": {
+                    "1": "開いて",
+                    "2": "教えて",
+                    "3": "くださいませんか",
+                    "4": "いるか"
+                  },
+                  "correctAnswer": 2,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 19,
+                  "type": "sentence_order",
+                  "prompt": "（ろうかで）\n学生「さようなら。」\n先生「さようなら。教室には、もう ____ ____ ★ ____。」\n学生「いいえ。田中さんが べんきょうして います。」",
+                  "choices": {
+                    "1": "も",
+                    "2": "か",
+                    "3": "いません",
+                    "4": "だれ"
+                  },
+                  "correctAnswer": 3,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 20,
+                  "type": "sentence_order",
+                  "prompt": "わたしは この 音楽 ____ ____ ★ ____ ねむく なります。",
+                  "choices": {
+                    "1": "かならず",
+                    "2": "を",
+                    "3": "聞く",
+                    "4": "と"
+                  },
+                  "correctAnswer": 4,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                }
+              ]
+            },
+            {
+              "id": "grammar-3",
+              "name": "問題3",
+              "type": "passage_blank",
+              "instruction": "21から25に 何を 入れますか。文章の 意味を 考えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "intro": "これは「料理とわたし」についての 作文です。",
+              "passages": [
+                {
+                  "id": "cooking-essay",
+                  "label": "料理とわたし",
+                  "text": "私は 料理を するのが 好きです。しかし、日本に 来る 前は、あまり 料理を しませんでした。国に いる 母（21）いつも 作って くれたからです。日本に 来てから、料理を（22）。最近は、いろいろな 料理を 作っています。自分の 国の 料理を 作る ときは 母に メールで 聞いたり、電話で 聞いたり します。日本の 料理は まだ よく わからないので、ときどき 日本人の 友だちに（23）。\n\n日本の 料理は、わたしの 国の 料理と 味が ぜんぜん ちがいます。（24）、最初は びっくりして おいしくないと 思いました。しかし、今は とても おいしいと 思います。国に 帰ったら、家族に 日本の 料理を 作って あげようと（25）。"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 21,
+                  "type": "passage_blank",
+                  "passageId": "cooking-essay",
+                  "prompt": "21",
+                  "choices": {
+                    "1": "は",
+                    "2": "が",
+                    "3": "に",
+                    "4": "と"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 22,
+                  "type": "passage_blank",
+                  "passageId": "cooking-essay",
+                  "prompt": "22",
+                  "choices": {
+                    "1": "しなく なります",
+                    "2": "しなく なりました",
+                    "3": "するように なります",
+                    "4": "するように なりました"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 23,
+                  "type": "passage_blank",
+                  "passageId": "cooking-essay",
+                  "prompt": "23",
+                  "choices": {
+                    "1": "教えて もらいます",
+                    "2": "教えて くれます",
+                    "3": "習って もらいます",
+                    "4": "習って くれます"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 24,
+                  "type": "passage_blank",
+                  "passageId": "cooking-essay",
+                  "prompt": "24",
+                  "choices": {
+                    "1": "でも",
+                    "2": "それでは",
+                    "3": "ですから",
+                    "4": "すると"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 25,
+                  "type": "passage_blank",
+                  "passageId": "cooking-essay",
+                  "prompt": "25",
+                  "choices": {
+                    "1": "思うようです",
+                    "2": "思っています",
+                    "3": "思ったそうです",
+                    "4": "思っていました"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dokkai",
+          "title": "読解",
+          "questionGroups": [
+            {
+              "id": "dokkai-4",
+              "name": "問題4",
+              "type": "reading_comprehension",
+              "instruction": "つぎの（1）から（3）の 文章を 読んで、質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "fax-callback-note",
+                  "label": "（1）会社での 手紙",
+                  "text": "会社の 山川さんの 机の 上に、この 手紙が あります。\n\n山川さん\n\nさくらデパートの ヨウさんから 電話が ありました。\n山川さんが 送った ファックスについて、質問が あるそうです。\nヨウさんに 電話を して ください（01-3333-2323）。\n2時までは 会議なので、電話に 出られないそうです。\n\n田中\n8月24日 12:50",
+                  "image": "assets/images/n4-paket2/dokkai/p2-dokkai-q26.png"
+                },
+                {
+                  "id": "john-email",
+                  "label": "（2）アリさんに 届いた メール",
+                  "text": "これは、大学の 友だちから アリさんに 届いた メールです。\n\nアリさん\n\nこんばんは。\n風邪を ひいて しまったようで、熱が あります。\n明日の 朝、病院に 行ってから 大学に 行くので、午前中の 授業は 休みます。\nすみませんが、先生に 伝えて ください。それから、あとで 授業の ノートを 貸して くれませんか。\nよろしく お願いします。\n\nジョン",
+                  "image": "assets/images/n4-paket2/dokkai/p2-dokkai-q27.png"
+                },
+                {
+                  "id": "morning-walk-story",
+                  "label": "（3）朝の 散歩",
+                  "text": "今朝は 早く 起きたので、一人で 散歩に 出かけました。時々 座って 休みながら、川の 近くを 1時間ぐらい 歩きました。犬と 散歩して いる 人や ジョギングを して いる 人に、たくさん 会いました。\n\n家に 帰ってから、朝ご飯を 食べました。朝ご飯は、散歩の 途中で 買った パンと、家に あった 牛乳と ヨーグルトです。昨日 友達から もらった りんごも 食べました。おなかが すいて いたので、とても おいしかったです。\n\n朝、散歩すると、とても 気持ちが いいです。"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 26,
+                  "type": "reading_comprehension",
+                  "readingTextId": "fax-callback-note",
+                  "prompt": "これを 読んで、山川さんが 何を しなければ ならないか。",
+                  "choices": {
+                    "1": "2時までに ヨウさんに 電話を します。",
+                    "2": "2時までに ヨウさんに ファックスを 送ります。",
+                    "3": "2時すぎに ヨウさんに 電話を します。",
+                    "4": "2時すぎに ヨウさんに ファックスを 送ります。"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 27,
+                  "type": "reading_comprehension",
+                  "readingTextId": "john-email",
+                  "prompt": "ジョンさんは アリさんに 何を 頼みましたか。",
+                  "choices": {
+                    "1": "病気に なったので、家に 来て ほしい。",
+                    "2": "明日の 朝、いっしょに 病院に 行って ほしい。",
+                    "3": "先生に 午前の 授業に 遅れると 伝えて ほしい。",
+                    "4": "明日の 授業の ノートを 貸して ほしい。"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 28,
+                  "type": "reading_comprehension",
+                  "readingTextId": "morning-walk-story",
+                  "prompt": "今朝、何を しましたか。",
+                  "choices": {
+                    "1": "川の 近くを 一人で 歩きました。",
+                    "2": "川の 近くで 1時間 座って いました。",
+                    "3": "川の 近くを 犬と ジョギングしました。",
+                    "4": "川の 近くで 朝ご飯を 食べました。"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 29,
+                  "type": "reading_comprehension",
+                  "readingTextId": "morning-walk-story",
+                  "prompt": "次の 中で、朝ご飯の 時に 飲んだり、食べたり した ものは、どれですか。",
+                  "choices": {
+                    "1": "昨日 もらった りんご",
+                    "2": "自分で 作った パン",
+                    "3": "今朝 買った ヨーグルト",
+                    "4": "散歩の 時に 買った 牛乳"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 8
+                }
+              ]
+            },
+            {
+              "id": "dokkai-5",
+              "name": "問題5",
+              "type": "reading_comprehension",
+              "instruction": "つぎの 文章を 読んで、質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "summer-bookstore-job",
+                  "label": "休みの アルバイト（ヤン ミン）",
+                  "text": "これは、休みの アルバイトの 経験を 書いた ヤンさんの 作文です。\n\n休みの アルバイト\nヤン ミン\n\nわたしは 夏休みに、一週間に 三日、本屋で アルバイトを しました。とても 広い 店で お客さんも おおぜい 来ました。初めの ころは 本の 場所を 覚えたり、並べ方を 教えて もらったり、することが たくさん あって 大変でしたから、①一日が とても 短いと 思いました。\n\nだんだん 慣れましたが、失敗も ありました。お客さんに「袋に 入れましょうか。」と 聞くと、②「いいです。」と 言われました。わたしは「入れた ほうが いいです。」という 意味だと 思って、本を 袋に 入れましたが、違いました。\n\nまた、ペットの 本を さがして いる お客さんを、③家具の 本の ところへ 案内して しまったことも ありました。ペットが ベッドと 聞こえたのです。\n\nアルバイトを 始めて 一か月に なるころ、店の みんなに「よく がんばって いますね。」と 言って もらって、とても うれしかったです。お客さんへの サービスの しかたも 知ることが できました。学校では 勉強できない、よい 経験が できました。いちばん うれしかったのは、自分で 働いて お金を もらったことです。アルバイトを して、働くことの 大変さ、お金の 大切さを 知りました。"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 30,
+                  "type": "reading_comprehension",
+                  "readingTextId": "summer-bookstore-job",
+                  "prompt": "①「一日が とても 短いと 思いました」と ありますが、どうしてですか。",
+                  "choices": {
+                    "1": "夏休みに 一週間 アルバイトを したから",
+                    "2": "お客さんを 接待するのは 大変だったから",
+                    "3": "まだ 仕事に 慣れなかったから",
+                    "4": "一日中、ずっと 本や 雑誌を 並べて いたから"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 31,
+                  "type": "reading_comprehension",
+                  "readingTextId": "summer-bookstore-job",
+                  "prompt": "お客さんの ②「いいです。」は、どんな 意味でしたか。",
+                  "choices": {
+                    "1": "「袋が 要ります」と お客さんが 言いました。",
+                    "2": "「袋が 要りません」と お客さんが 言いました。",
+                    "3": "「袋に 入れて ください」と お客さんが 言いました。",
+                    "4": "「自分で 袋に 入れます」と お客さんが 言いました。"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 32,
+                  "type": "reading_comprehension",
+                  "readingTextId": "summer-bookstore-job",
+                  "prompt": "③家具の 本の ところへ 案内して しまったと ありますが、どうしてですか。",
+                  "choices": {
+                    "1": "まだ お店の 中が よく わからなかったから",
+                    "2": "ペットの 本は 家具の 本の 隣に あったから",
+                    "3": "お客さんに 家具の 本の 場所を 聞かれたから",
+                    "4": "お客さんの 言った 言葉を 間違えて 聞いたから"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 33,
+                  "type": "reading_comprehension",
+                  "readingTextId": "summer-bookstore-job",
+                  "prompt": "ヤンさんが アルバイトを して、特に うれしかったことは 何ですか。",
+                  "choices": {
+                    "1": "店の みんなに ほめて もらったこと",
+                    "2": "自分の 力で お金を 手に 入れたこと",
+                    "3": "学校では 習えない 日本語を 知ったこと",
+                    "4": "サービスの しかたについて 勉強できたこと"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 8
+                }
+              ]
+            },
+            {
+              "id": "dokkai-6",
+              "name": "問題6",
+              "type": "visual_reading_comprehension",
+              "instruction": "右の ページの 日本文化教室の 案内を 見て、下の 質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "japanese-culture-classes",
+                  "label": "留学生のための 日本文化教室",
+                  "text": "やさしい 日本語で 教えます！\n\nいけばな：初めての 人でも 安心！日本の 伝統的な 美しい 花を やってみませんか。曜日・時間：月曜／木曜 19:00～20:00。費用：800円。\n\n日本料理の マナー：日本料理の 正しい 食べ方を 教えます！おいしい 料理を 食べながら 日本文化を 勉強しませんか。曜日・時間：金曜 18:30～20:30。費用：2,500円。\n\n着物の 着付け：浴衣を 使って、かんたんな 着物の 着方を 教えます。曜日・時間：火曜／水曜 18:30～20:30、土曜 16:00～18:00。費用：無料。\n\nすし作り：ひとりでも かんたんに 作れる 巻き寿司の 作り方を 教えます。曜日・時間：日曜 10:00～12:00。費用：2,000円。\n\n天ぷら作り：野菜と 魚の 天ぷらを 作ってみましょう。曜日・時間：月曜／水曜 18:00～19:00。費用：700円。",
+                  "image": "assets/images/n4-paket2/dokkai/p2-dokkai-q34-35.png"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 34,
+                  "type": "visual_reading_comprehension",
+                  "readingTextId": "japanese-culture-classes",
+                  "prompt": "日本語学校に 通って いる マリアさんは、学校が 休みの 日に 日本の 文化を 習いたいと 思って います。学校は 土曜日と 日曜日が 休みです。少しでも 安い ほうが いいです。どの 教室が いちばん いいですか。",
+                  "choices": {
+                    "1": "いけばな",
+                    "2": "日本料理の マナー",
+                    "3": "着物の 着付け",
+                    "4": "すし作り"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 9,
+                  "supportingPage": 9
+                },
+                {
+                  "number": 35,
+                  "type": "visual_reading_comprehension",
+                  "readingTextId": "japanese-culture-classes",
+                  "prompt": "日本の 大学で 勉強して いる アレンさんは、平日の 夕方、大学の 帰りに 何か 習いたいと 思って います。大学の 授業は 平日 5時までです。アレンさんの 趣味は 料理で、日本の 料理を 作れるように なりたいと 思って います。どの 教室が いちばん いいですか。",
+                  "choices": {
+                    "1": "いけばな",
+                    "2": "日本料理の マナー",
+                    "3": "すし作り",
+                    "4": "天ぷら作り"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 9,
+                  "supportingPage": 9
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "answerKeyVerified": true,
+      "validation": {
+        "questionCount": {
+          "grammar": 25,
+          "dokkai": 10
+        },
+        "answerKey": {
+          "grammarMondai1": [
+            1,
+            2,
+            3,
+            3,
+            1,
+            2,
+            2,
+            3,
+            1,
+            4,
+            3,
+            4,
+            1,
+            3,
+            4
+          ],
+          "grammarMondai2": [
+            4,
+            1,
+            2,
+            3,
+            4
+          ],
+          "grammarMondai3": [
+            2,
+            4,
+            1,
+            3,
+            2
+          ],
+          "dokkaiMondai4": [
+            3,
+            4,
+            1,
+            1
+          ],
+          "dokkaiMondai5": [
+            4,
+            2,
+            4,
+            2
+          ],
+          "dokkaiMondai6": [
+            3,
+            4
+          ]
+        },
+        "note": "Jumlah dan kunci dicocokkan dengan tabel 参考答案 halaman fisik 13. Teks soal dan bacaan diambil dari halaman fisik 5–9."
+      }
+    },
+    {
+      "id": 3,
+      "source": {
+        "pdf": "N4-2013年12月.pdf",
+        "questionPages": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "answerKeyPage": 14,
+        "detailedExplanationPages": [
+          15,
+          16,
+          17
+        ],
+        "notes": "Paket 3 berasal dari PDF berjudul 2013年12月 日本語能力試験 N4. Grammar bernomor 1–25 dan 読解 26–35. Kunci dicocokkan dengan tabel 参考答案 halaman fisik 14 serta halaman pembahasan 15–17. Soal dan bacaan diambil dari halaman fisik 4–9."
+      },
+      "questionCount": {
+        "grammar": 25,
+        "dokkai": 10
+      },
+      "sections": [
+        {
+          "id": "grammar",
+          "title": "文法",
+          "questionGroups": [
+            {
+              "id": "grammar-1",
+              "name": "問題1",
+              "type": "multiple_choice",
+              "instruction": "（　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "questions": [
+                {
+                  "number": 1,
+                  "type": "multiple_choice",
+                  "prompt": "ここから 駅まで、車なら 10分（　）行けます。",
+                  "choices": {
+                    "1": "が",
+                    "2": "に",
+                    "3": "で",
+                    "4": "を"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 4
+                },
+                {
+                  "number": 2,
+                  "type": "multiple_choice",
+                  "prompt": "（電話で）「では、また 後で 電話する（　）伝えてください。」",
+                  "choices": {
+                    "1": "と",
+                    "2": "は",
+                    "3": "を",
+                    "4": "に"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 4
+                },
+                {
+                  "number": 3,
+                  "type": "multiple_choice",
+                  "prompt": "私は、さとう（　）ミルク（　）入れないで コーヒーを 飲みます。",
+                  "choices": {
+                    "1": "は／は",
+                    "2": "に／に",
+                    "3": "で／で",
+                    "4": "も／も"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 4,
+                  "type": "multiple_choice",
+                  "prompt": "A「今から サッカーを しませんか。」\nB「すみません、ともだち（　）待たせて いるので、また 今度 さそって ください。」",
+                  "choices": {
+                    "1": "を",
+                    "2": "の",
+                    "3": "へ",
+                    "4": "で"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 5,
+                  "type": "multiple_choice",
+                  "prompt": "A「アルバイトは、毎日 していますか。」\nB「いいえ、月曜日（　）です。」",
+                  "choices": {
+                    "1": "も",
+                    "2": "しか",
+                    "3": "の",
+                    "4": "だけ"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 6,
+                  "type": "multiple_choice",
+                  "prompt": "大阪に 来た（　）今日は 初めてです。",
+                  "choices": {
+                    "1": "を",
+                    "2": "は",
+                    "3": "のを",
+                    "4": "のは"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 7,
+                  "type": "multiple_choice",
+                  "prompt": "レポートは、今週（　）出して ください。",
+                  "choices": {
+                    "1": "の間",
+                    "2": "中に",
+                    "3": "とき",
+                    "4": "の前に"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 8,
+                  "type": "multiple_choice",
+                  "prompt": "今、じゅぎょうで 町の れきし（　）調べて います。",
+                  "choices": {
+                    "1": "のことが",
+                    "2": "によって",
+                    "3": "のほうが",
+                    "4": "について"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 9,
+                  "type": "multiple_choice",
+                  "prompt": "A「きのうは どうして 来なかったんですか。（　）待って いたんですよ。」\nB「すみません。」",
+                  "choices": {
+                    "1": "よく",
+                    "2": "ずっと",
+                    "3": "いつか",
+                    "4": "かならず"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 10,
+                  "type": "multiple_choice",
+                  "prompt": "A「先週 いっしょに 行った レストランに 今夜 行きませんか。」\nB「駅前の（　）店ですか。いいですね。」",
+                  "choices": {
+                    "1": "こんな",
+                    "2": "あの",
+                    "3": "そんな",
+                    "4": "どの"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 11,
+                  "type": "multiple_choice",
+                  "prompt": "私は、ピアノと ギターを（　）が できる。",
+                  "choices": {
+                    "1": "ひく",
+                    "2": "ひける",
+                    "3": "ひくこと",
+                    "4": "ひけること"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 12,
+                  "type": "multiple_choice",
+                  "prompt": "A「地下鉄の 駅は ここから 遠いですか。」\nB「いいえ、近いですよ。だいたい 5分（　）。」",
+                  "choices": {
+                    "1": "ごろです",
+                    "2": "ぐらいです",
+                    "3": "遠いです",
+                    "4": "着きます"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 13,
+                  "type": "multiple_choice",
+                  "prompt": "妻「こどもの 名前は、女の子が（　）『えり』で、男の子が（　）『けん』は どう？」\n夫「いいね。ぼくは 女の子が いいなあ。」",
+                  "choices": {
+                    "1": "生まれたら／生まれたら",
+                    "2": "生まれても／生まれても",
+                    "3": "生まれるけど／生まれるけど",
+                    "4": "生まれたから／生まれたから"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 14,
+                  "type": "multiple_choice",
+                  "prompt": "（タクシーで）「新幹線の 出発まで もう 時間（　）。運転手さん、急いで ください。」",
+                  "choices": {
+                    "1": "が あります",
+                    "2": "に なります",
+                    "3": "が ありません",
+                    "4": "に なりません"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 15,
+                  "type": "multiple_choice",
+                  "prompt": "この ページには 何も（　）。",
+                  "choices": {
+                    "1": "書いては いけません",
+                    "2": "書いたほうが いいです",
+                    "3": "書かなければ なりません",
+                    "4": "書いて ください"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 5
+                }
+              ]
+            },
+            {
+              "id": "grammar-2",
+              "name": "問題2",
+              "type": "sentence_order",
+              "instruction": "★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "questions": [
+                {
+                  "number": 16,
+                  "type": "sentence_order",
+                  "prompt": "ABC大学の 図書館と ____ ____ ★ ____ できます。",
+                  "choices": {
+                    "1": "食堂は",
+                    "2": "でも",
+                    "3": "利用",
+                    "4": "どなた"
+                  },
+                  "correctAnswer": 2,
+                  "starPosition": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 17,
+                  "type": "sentence_order",
+                  "prompt": "田中「ケンさん、日本に 来て 1か月ですね。」\nケン「はい。やっと 日本の ____ ____ ★ ____ です。」",
+                  "choices": {
+                    "1": "なれた",
+                    "2": "ところ",
+                    "3": "に",
+                    "4": "生活"
+                  },
+                  "correctAnswer": 1,
+                  "starPosition": 3,
+                  "sourcePage": 5
+                },
+                {
+                  "number": 18,
+                  "type": "sentence_order",
+                  "prompt": "（学校で）\nA「あ、しゅくだいが ない。」\nB「え、忘れたんですか。」\nA「はい、がんばって しゅくだいを ____ ____ ★ ____ きて しまいました。」",
+                  "choices": {
+                    "1": "のに",
+                    "2": "忘れて",
+                    "3": "家に",
+                    "4": "やった"
+                  },
+                  "correctAnswer": 3,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 19,
+                  "type": "sentence_order",
+                  "prompt": "この 道は、雨の 日は すべり ____ ____ ★ ____ ください。",
+                  "choices": {
+                    "1": "通って",
+                    "2": "やすくて",
+                    "3": "気を つけて",
+                    "4": "あぶないから"
+                  },
+                  "correctAnswer": 3,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 20,
+                  "type": "sentence_order",
+                  "prompt": "今日は、一年で ____ ★ ____ です。",
+                  "choices": {
+                    "1": "日",
+                    "2": "が",
+                    "3": "夜",
+                    "4": "最も 長い"
+                  },
+                  "correctAnswer": 4,
+                  "starPosition": 3,
+                  "sourcePage": 6
+                }
+              ]
+            },
+            {
+              "id": "grammar-3",
+              "name": "問題3",
+              "type": "passage_blank",
+              "instruction": "21から25に 何を 入れますか。文章の 意味を 考えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "intro": "これは「私の 写真」についての メールです。",
+              "passages": [
+                {
+                  "id": "photo-exhibition-emails",
+                  "label": "トムさんと 森さんの メール",
+                  "text": "（1）留学生の トムさんが ともだちの 森さんに 送った メール\n森さん\n\nこんにちは。もうすぐ 5月ですね。\n来週の 休みは 何か 予定が ありますか。\n5月3日 金曜日から 三日間、Gデパートに 私の 写真が 21。冬に とった 空の 写真です。\n毎年 5月、Gデパートには 私が 入って いる 写真クラブの 写真が 何枚か かざられるのですが、今年は 私のが 選ばれたのです。\n22、森さんにも ぜひ 見て もらいたいのですが、ご都合は いかがですか。\nお返事を 待って います。\nトム\n\n（2）森さんが トムさんに 送った 返事の メール\nトムさん\n\nメールを ありがとう ございます。\nトムさんの 写真が 23。すごいですね。おめでとう ございます。\nトムさん 24 とった 写真は まだ 見たことが ないので、見て みたいです。\n5月4日の 午後、Gデパートに 見に 25。\n楽しみに して います。\n森"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 21,
+                  "type": "passage_blank",
+                  "passageId": "photo-exhibition-emails",
+                  "prompt": "21",
+                  "choices": {
+                    "1": "かざられました",
+                    "2": "かざられたでしょう",
+                    "3": "かざられることでした",
+                    "4": "かざられることに なりました"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 22,
+                  "type": "passage_blank",
+                  "passageId": "photo-exhibition-emails",
+                  "prompt": "22",
+                  "choices": {
+                    "1": "それで",
+                    "2": "しかし",
+                    "3": "それから",
+                    "4": "たとえば"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 23,
+                  "type": "passage_blank",
+                  "passageId": "photo-exhibition-emails",
+                  "prompt": "23",
+                  "choices": {
+                    "1": "選ばれたんですか",
+                    "2": "選ばれたからですか",
+                    "3": "選ばれたそうですよ",
+                    "4": "選ばれたようですよ"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 24,
+                  "type": "passage_blank",
+                  "passageId": "photo-exhibition-emails",
+                  "prompt": "24",
+                  "choices": {
+                    "1": "に",
+                    "2": "を",
+                    "3": "が",
+                    "4": "は"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 25,
+                  "type": "passage_blank",
+                  "passageId": "photo-exhibition-emails",
+                  "prompt": "25",
+                  "choices": {
+                    "1": "行って ください",
+                    "2": "行こうと 思います",
+                    "3": "来て ください",
+                    "4": "来ようと 思います"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dokkai",
+          "title": "読解",
+          "questionGroups": [
+            {
+              "id": "dokkai-4",
+              "name": "問題4",
+              "type": "reading_comprehension",
+              "instruction": "つぎの（1）から（3）の 文章を 読んで、質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "meeting-room-notice",
+                  "label": "（1）会議室を使う皆様へ",
+                  "text": "会議室を使う皆様へ\n\n1 予約時間が終わる 3分前までに部屋を出てください。\n2 使った机といすは、最初に並べられていた所に置いてください。\n3 ごみは置いたままにしないで、持って帰ってください。\n4 エアコンと電気を消してください。\n5 鍵をかけて、受付に鍵を返してください。\n\nさっきビル",
+                  "image": "assets/images/n4-paket3/dokkai/p3-dokkai-q26.png"
+                },
+                {
+                  "id": "commute-escalator-story",
+                  "label": "（2）",
+                  "text": "わたしは毎朝電車で学校へ行きます。7時に駅に着いて、7時5分の電車に乗ります。でも、昨日は電車に乗るまでにいつもより時間がかかって、7時15分の電車に乗ったので、遅刻してしまいました。\n\n駅の南口にはエスカレーターがありません。昨日から南口の階段の右側にエスカレーターを作る工事が始まって、階段が狭くなっていました。朝は電車に乗る人で階段が込んでいて、時間がかかってしまったのです。\n\nでも、今日は早く家を出て、6時55分に駅に着いたので、いつもの電車に乗れました。"
+                },
+                {
+                  "id": "lost-planner-email",
+                  "label": "（3）忘れ物についてのメール",
+                  "text": "これは市民文化教室の林さんからマウアーさんに届いたメールです。\n\nジョン・マウアーさん\n\n昨日お電話をもらった市民文化教室の林です。マウアーさんの手帳が見つかりました。\nこちらまで取りに来ることができますか。それとも、送ったほうがいいでしょうか（こちらから送るときは、必要な料金を払ってもらわなければなりません）。\nお返事、よろしくお願いします。\n\n市民文化教室 忘れ物係 林",
+                  "image": "assets/images/n4-paket3/dokkai/p3-dokkai-q29.png"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 26,
+                  "type": "reading_comprehension",
+                  "readingTextId": "meeting-room-notice",
+                  "prompt": "会議室を使う人は、使った後に どうしなければ なりませんか。",
+                  "choices": {
+                    "1": "予約の終わりの時間になったら、3分以内に部屋を出ます。",
+                    "2": "使った机といすを初めにあった場所に並べます。",
+                    "3": "ごみを集めて、部屋に置いてあるごみ箱に捨てます。",
+                    "4": "受付に行って、部屋の鍵をかけてもらいます。"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 27,
+                  "type": "reading_comprehension",
+                  "readingTextId": "commute-escalator-story",
+                  "prompt": "「いつもより時間が かかって」と ありますが、どうしてですか。",
+                  "choices": {
+                    "1": "昨日から階段が狭くなっていたから",
+                    "2": "南口にはエスカレーターがないから",
+                    "3": "エスカレーターを使う人が多かったから",
+                    "4": "いつも乗る電車に乗れなかったから"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 28,
+                  "type": "reading_comprehension",
+                  "readingTextId": "commute-escalator-story",
+                  "prompt": "「わたし」は、今日、何時の電車に乗りましたか。",
+                  "choices": {
+                    "1": "6時55分",
+                    "2": "7時",
+                    "3": "7時5分",
+                    "4": "7時15分"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 29,
+                  "type": "reading_comprehension",
+                  "readingTextId": "lost-planner-email",
+                  "prompt": "このメールで、林さんが言いたいことは何ですか。",
+                  "choices": {
+                    "1": "手帳が見つかりました。手帳を取りに来てください。",
+                    "2": "手帳が見つかりました。手帳を送ります。",
+                    "3": "手帳が見つかりました。手帳を送るので、料金を払ってください。",
+                    "4": "手帳が見つかりました。手帳をどうするか返事をください。"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 8
+                }
+              ]
+            },
+            {
+              "id": "dokkai-5",
+              "name": "問題5",
+              "type": "reading_comprehension",
+              "instruction": "つぎの 文章を 読んで、質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "akiyama-letter",
+                  "label": "秋山さんから南小学校の子どもたちへの手紙",
+                  "text": "これは秋山さんが南小学校の子どもたちに書いた手紙です。\n\n南小学校6年の みなさんへ\n\n先週の金曜日は家に来てくれて、ありがとうございました。\n南小学校では、75歳以上の人が一人で住んでいる家を訪ねて、話をしたり、掃除をしたりすることを、もう5年も続けているそうですね。私は、①お知らせのお手紙をもらってから、みなさんが来るのを一か月間ずっと楽しみにしていました。\n私の家には、若い人たちが来ることがあまりありません。ですから、用意したお菓子や料理を、みなさんが食べてくれるかどうか、ちょっと②心配でした。でも、喜んでたくさん食べてくれましたね。\n楽しい話もいろいろ聞けました。A君が犬にお菓子を取られた話は、思い出すと、今でも笑ってしまいます。\n大きい声を出して笑ったことは、最近ほとんどありませんでした。それから、掃除もしてくれました。高い所の窓は、汚れたままになっていたのですが、山下さんたちがいすに上がってきれいにしてくれたので、とても明るくなりました。\n私には娘がいて、娘には男の子が二人いますが、今は外国に住んでいるので、あまり会えません。みなさんが帰るときは、泣きそうになってしまってごめんなさいね。でも、本当に③うれしかったのです。\nまた、いつか遊びに来てください。\n\n2013年10月23日 秋山静子",
+                  "image": "assets/images/n4-paket3/dokkai/p3-dokkai-q30-33.png"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 30,
+                  "type": "reading_comprehension",
+                  "readingTextId": "akiyama-letter",
+                  "prompt": "①「お知らせのお手紙」には、どんなことが 書いて ありましたか。",
+                  "choices": {
+                    "1": "南小学校の子どもたちが、秋山さんの家を一か月前に訪ねたこと",
+                    "2": "南小学校の子どもたちが、秋山さんの家を一か月後に訪ねること",
+                    "3": "75歳以上の人が南小学校を訪ねることが、一か月前に決まったこと",
+                    "4": "75歳以上の人が、南小学校を一か月後に訪ねることが決まったこと"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 31,
+                  "type": "reading_comprehension",
+                  "readingTextId": "akiyama-letter",
+                  "prompt": "②「心配でした」と ありますが、心配だったのは どんなことですか。",
+                  "choices": {
+                    "1": "自分が用意したお菓子や料理を小学生が喜んでくれるかどうか",
+                    "2": "若い人たちが用意したお菓子や料理を小学生が食べてくれるかどうか",
+                    "3": "子どもの好きなお菓子や料理を自分が食べられるかどうか",
+                    "4": "お菓子や料理を自分がたくさん用意できるかどうか"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 32,
+                  "type": "reading_comprehension",
+                  "readingTextId": "akiyama-letter",
+                  "prompt": "③「うれしかったのです」と ありますが、うれしかったのは どんなことですか。",
+                  "choices": {
+                    "1": "子どもたちと料理を作ったり、子どもたちから楽しい話を聞いたりしたこと",
+                    "2": "子どもたちと話ができたり、子どもたちが掃除をしてくれたりしたこと",
+                    "3": "外国に住んでいる娘と二人の男の子が、家に遊びに来てくれたこと",
+                    "4": "子どもたちが帰るとき、泣かないで「さようなら。」と言えたこと"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 33,
+                  "type": "reading_comprehension",
+                  "readingTextId": "akiyama-letter",
+                  "prompt": "秋山さんがこの手紙で一番言いたいことは 何ですか。",
+                  "choices": {
+                    "1": "みんなが帰るとき、泣きそうになってしまってごめんなさい。",
+                    "2": "家族が近くにいないので、ぜひまた手伝いに来てください。",
+                    "3": "ぜひ一度、みんなで私の家へ遊びに来てみてください。",
+                    "4": "家に来てくれて、本当にありがとうございました。"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 9
+                }
+              ]
+            },
+            {
+              "id": "dokkai-6",
+              "name": "問題6",
+              "type": "visual_reading_comprehension",
+              "instruction": "右の ページの「山の森ホテルの案内」を 見て、下の 質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "yamanomori-hotel-guide",
+                  "label": "山の森ホテルの案内",
+                  "text": "山の森ホテル\n土田市前田町 1-23（前田駅から歩いて2分）\n電話：012-345-6789 FAX：012-345-6790\nホームページ：http://www.yamanomori-hotel.com/\n\nインターネットで予約するとき\nシングル：日曜日～木曜日 8,000円／金曜日～土曜日 10,000円\nツイン：日曜日～木曜日 14,000円／金曜日～土曜日 16,000円\n\n電話で予約するとき\nシングル：日曜日～木曜日 8,500円／金曜日～土曜日 10,500円\nツイン：日曜日～木曜日 14,500円／金曜日～土曜日 16,500円\n\n・ツインの部屋にもう1台ベッドを入れて、3人で泊まれます。ベッド1台の料金は1晩3,000円です。\n・ホテルの食堂で朝ご飯が食べられます。1人1,000円で、和食と洋食が選べます。\n・全部の部屋で、インターネットをただで利用できます。パソコンは受付で借りられます。12時間1,000円です。\n・ホテルにはプールがあります。ホテルに泊まっている人は、ただで利用できます。泊まっていない人も1日2,000円で利用できます。",
+                  "image": "assets/images/n4-paket3/dokkai/p3-dokkai-q34-35.png"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 34,
+                  "type": "visual_reading_comprehension",
+                  "readingTextId": "yamanomori-hotel-guide",
+                  "prompt": "マイさんは今週の金曜日に、山の森ホテルに一人で泊まろうと思います。インターネットでシングルの部屋を予約したら、いくらですか。",
+                  "choices": {
+                    "1": "8,000円",
+                    "2": "8,500円",
+                    "3": "10,000円",
+                    "4": "10,500円"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 9,
+                  "supportingPage": 9
+                },
+                {
+                  "number": 35,
+                  "type": "visual_reading_comprehension",
+                  "readingTextId": "yamanomori-hotel-guide",
+                  "prompt": "山の森ホテルに泊まる人が、お金を払わないでできることは、どれですか。",
+                  "choices": {
+                    "1": "ツインの部屋でもう一つベッドを借りること",
+                    "2": "ホテルの食堂で朝ご飯を食べること",
+                    "3": "ホテルでパソコンを借りること",
+                    "4": "ホテルのプールで泳ぐこと"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 9,
+                  "supportingPage": 9
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "answerKeyVerified": true,
+      "validation": {
+        "questionCount": {
+          "grammar": 25,
+          "dokkai": 10
+        },
+        "answerKey": {
+          "grammarMondai1": [
+            3,
+            1,
+            4,
+            1,
+            4,
+            4,
+            2,
+            4,
+            2,
+            2,
+            3,
+            2,
+            1,
+            3,
+            1
+          ],
+          "grammarMondai2": [
+            2,
+            1,
+            3,
+            3,
+            4
+          ],
+          "grammarMondai3": [
+            4,
+            1,
+            1,
+            3,
+            2
+          ],
+          "dokkaiMondai4": [
+            2,
+            1,
+            3,
+            4
+          ],
+          "dokkaiMondai5": [
+            2,
+            1,
+            2,
+            4
+          ],
+          "dokkaiMondai6": [
+            3,
+            4
+          ]
+        },
+        "note": "Jumlah, nomor, pilihan, dan kunci dicocokkan dengan tabel 参考答案 pada halaman fisik 14. Kunci Grammar dan Dokkai dicatat per kelompok soal."
+      }
+    },
+    {
+      "id": 4,
+      "source": {
+        "pdf": "N4-2014年7月.pdf",
+        "questionPages": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "supportingPages": [
+          11
+        ],
+        "answerKeyPages": [
+          18,
+          19,
+          20
+        ],
+        "detailedExplanationPages": [
+          18,
+          19,
+          20
+        ],
+        "notes": "Paket 4 berasal dari PDF berjudul 2014年7月 日本語能力試験 N4. Grammar bernomor 1–25 dan 読解 26–35. Kunci Grammar dicocokkan dengan angka jawaban dan pembahasan halaman fisik 18–19; kunci Dokkai dicocokkan dengan pembahasan halaman fisik 20. Soal dan bacaan diambil dari halaman fisik 6–10. Informasi menu untuk soal 34–35 ditranskripsikan dari tabel pendukung halaman fisik 11."
+      },
+      "questionCount": {
+        "grammar": 25,
+        "dokkai": 10
+      },
+      "sections": [
+        {
+          "id": "grammar",
+          "title": "文法",
+          "questionGroups": [
+            {
+              "id": "grammar-1",
+              "name": "問題1",
+              "type": "multiple_choice",
+              "instruction": "（　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "questions": [
+                {
+                  "number": 1,
+                  "type": "multiple_choice",
+                  "prompt": "この レストランでは、料理（　）使う野菜を 庭で 育てています。",
+                  "choices": {
+                    "1": "は",
+                    "2": "に",
+                    "3": "や",
+                    "4": "の"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 2,
+                  "type": "multiple_choice",
+                  "prompt": "（ケーキ屋で）\n客「すみません。いちごの ケーキと、チョコレートの ケーキを 二つ（　）ください。」",
+                  "choices": {
+                    "1": "と",
+                    "2": "が",
+                    "3": "ずつ",
+                    "4": "など"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 3,
+                  "type": "multiple_choice",
+                  "prompt": "きのう（　）違って、今日は いい天気です。",
+                  "choices": {
+                    "1": "と",
+                    "2": "の",
+                    "3": "に",
+                    "4": "まで"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 4,
+                  "type": "multiple_choice",
+                  "prompt": "A「この カレーは からいですね。」\nB「えっ？そうですか。私（　）からくないですよ。」",
+                  "choices": {
+                    "1": "では",
+                    "2": "には",
+                    "3": "と",
+                    "4": "へ"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 5,
+                  "type": "multiple_choice",
+                  "prompt": "A「台所から いいにおい（　）しますね。」\nB「クッキーを 焼いているんです。」",
+                  "choices": {
+                    "1": "で",
+                    "2": "に",
+                    "3": "を",
+                    "4": "が"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 6,
+                  "type": "multiple_choice",
+                  "prompt": "インターネットを 使えば、（　）買い物が できて、便利です。",
+                  "choices": {
+                    "1": "いつでも",
+                    "2": "いつまで",
+                    "3": "どこから",
+                    "4": "どこにも"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 7,
+                  "type": "multiple_choice",
+                  "prompt": "明日から 三日間 京都へ 行く 予定だが、泊まる ホテルが（　）決まって いない。",
+                  "choices": {
+                    "1": "もう",
+                    "2": "まだ",
+                    "3": "そろそろ",
+                    "4": "もうすぐ"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 8,
+                  "type": "multiple_choice",
+                  "prompt": "田中「森さん、先週は かぜで お休みでしたね。具合は どうですか。」\n森「はい、（　）元気に なりました。」",
+                  "choices": {
+                    "1": "よく",
+                    "2": "あまり",
+                    "3": "すっかり",
+                    "4": "かならず"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 9,
+                  "type": "multiple_choice",
+                  "prompt": "この 神社の 祭りは、長い 間 村の 人たち（　）続けられている。",
+                  "choices": {
+                    "1": "から",
+                    "2": "より",
+                    "3": "によって",
+                    "4": "について"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 10,
+                  "type": "multiple_choice",
+                  "prompt": "入学式の 間、子どもたちは 先生の 話を（　）聞いて いました。",
+                  "choices": {
+                    "1": "熱心",
+                    "2": "熱心な",
+                    "3": "熱心で",
+                    "4": "熱心に"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 11,
+                  "type": "multiple_choice",
+                  "prompt": "私は 来年の 夏、富士山に（　）つもりです。",
+                  "choices": {
+                    "1": "のぼる",
+                    "2": "のぼった",
+                    "3": "のぼろう",
+                    "4": "のぼりたい"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 12,
+                  "type": "multiple_choice",
+                  "prompt": "（駅で）\n客「あのう、この さいふが 落ちて（　）。」\n駅員「ありがとうございます。どこに ありましたか。」\n客「トイレの 前です。」",
+                  "choices": {
+                    "1": "いました",
+                    "2": "しました",
+                    "3": "みました",
+                    "4": "おきました"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 13,
+                  "type": "multiple_choice",
+                  "prompt": "朝、私は いつも バナナしか（　）。",
+                  "choices": {
+                    "1": "食べます",
+                    "2": "食べません",
+                    "3": "食べることが できます",
+                    "4": "食べるかも しれません"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 6
+                },
+                {
+                  "number": 14,
+                  "type": "multiple_choice",
+                  "prompt": "山下「森さんの たんじょうびに 何を あげましょうか。」\n田中「花は どうですか。」\n山下「いいですね。森さんは 花が 好きだから、きっと（　）。」",
+                  "choices": {
+                    "1": "よろこぶそうです",
+                    "2": "よろこんだんです",
+                    "3": "よろこぶでしょう",
+                    "4": "よろこんだようです"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 15,
+                  "type": "multiple_choice",
+                  "prompt": "（駅で）\nA「飲み物が ほしいので、急いで 買ってきますね。」\nB「わかりました。出発まで 時間は ありますから、（　）よ。」",
+                  "choices": {
+                    "1": "急がなくなります",
+                    "2": "急がなければ なりません",
+                    "3": "急いだほうが いいです",
+                    "4": "急がなくても いいです"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 7
+                }
+              ]
+            },
+            {
+              "id": "grammar-2",
+              "name": "問題2",
+              "type": "sentence_order",
+              "instruction": "★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "questions": [
+                {
+                  "number": 16,
+                  "type": "sentence_order",
+                  "prompt": "山下「いいえ、わかりません。____ ____ ★ ____ に 聞きましょう。」",
+                  "choices": {
+                    "1": "で",
+                    "2": "だれ",
+                    "3": "駅",
+                    "4": "か"
+                  },
+                  "correctAnswer": 2,
+                  "starPosition": 3,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 17,
+                  "type": "sentence_order",
+                  "prompt": "最近、仕事が いそがしくて、____ ____ ★ ____ 日が 多い。",
+                  "choices": {
+                    "1": "帰る",
+                    "2": "なる",
+                    "3": "遅く",
+                    "4": "のが"
+                  },
+                  "correctAnswer": 3,
+                  "starPosition": 3,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 18,
+                  "type": "sentence_order",
+                  "prompt": "両親と いっしょに ____ ____ ★ ____ 貯金しています。",
+                  "choices": {
+                    "1": "ために",
+                    "2": "家を",
+                    "3": "住める",
+                    "4": "建てる"
+                  },
+                  "correctAnswer": 4,
+                  "starPosition": 3,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 19,
+                  "type": "sentence_order",
+                  "prompt": "明日は 朝早く 出かけない ____ ____ ★ ____ かどうか 心配です。",
+                  "choices": {
+                    "1": "が",
+                    "2": "と",
+                    "3": "早起きできる",
+                    "4": "いけないのです"
+                  },
+                  "correctAnswer": 1,
+                  "starPosition": 3,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 20,
+                  "type": "sentence_order",
+                  "prompt": "きのう パーティーで 丸い ____ ____ ★ ____ くだものを 食べました。",
+                  "choices": {
+                    "1": "あまい",
+                    "2": "の",
+                    "3": "赤くて",
+                    "4": "形"
+                  },
+                  "correctAnswer": 3,
+                  "starPosition": 3,
+                  "sourcePage": 7
+                }
+              ]
+            },
+            {
+              "id": "grammar-3",
+              "name": "問題3",
+              "type": "passage_blank",
+              "instruction": "21から25に 何を 入れますか。文章の 意味を 考えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "intro": "下の 文章は インさんが 田中さんに 書いた 手紙です。",
+              "passages": [
+                {
+                  "id": "in-letter-tanaka",
+                  "label": "インさんから田中さんへの手紙",
+                  "text": "下の 文章は インさんが 田中さんに 書いた 手紙です。田中さんは インさんの 大学の 留学生でした。今は 日本の 大学で 勉強しています。\n\n田中さん\n\nお元気ですか。もう 7月ですね。田中さんが 日本に 帰って、3か月です。たんじょうびに 田中さんが 21 日本の カードは とても きれいですね。ありがとうございました。\n\n私 22 先月 大学を 卒業して、今は 貿易会社に 勤めています。私は ずっと 貿易の 仕事が したいと 思って いました。それで、貿易会社に 23。仕事は いそがしいですが、楽しいです。\n\n田中さんは もうすぐ 夏休みですね。私は 日本に いる ともだちの けっこんしきが あるので、8月27日から 東京に 行きます。31日まで 東京に いるのですが、会えませんか。24 田中さんに 会いたいです。\n\n手紙と いっしょに お茶を 送ります。私は 会社で お茶の 輸出の 仕事を しています。25。おいしいですよ。\n\nそれでは、また。\n\n2014年7月3日\nイン レイケン"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 21,
+                  "type": "passage_blank",
+                  "passageId": "in-letter-tanaka",
+                  "prompt": "21",
+                  "choices": {
+                    "1": "送ってあげた",
+                    "2": "送ってくれた",
+                    "3": "送ってやった",
+                    "4": "送ってもらった"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 22,
+                  "type": "passage_blank",
+                  "passageId": "in-letter-tanaka",
+                  "prompt": "22",
+                  "choices": {
+                    "1": "なら",
+                    "2": "と",
+                    "3": "が",
+                    "4": "は"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 23,
+                  "type": "passage_blank",
+                  "passageId": "in-letter-tanaka",
+                  "prompt": "23",
+                  "choices": {
+                    "1": "入りそうです",
+                    "2": "入るところです",
+                    "3": "入りました",
+                    "4": "入ったことが あります"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 24,
+                  "type": "passage_blank",
+                  "passageId": "in-letter-tanaka",
+                  "prompt": "24",
+                  "choices": {
+                    "1": "ぜひ",
+                    "2": "では",
+                    "3": "例えば",
+                    "4": "そして"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 7
+                },
+                {
+                  "number": 25,
+                  "type": "passage_blank",
+                  "passageId": "in-letter-tanaka",
+                  "prompt": "25",
+                  "choices": {
+                    "1": "飲んでみても いいですか",
+                    "2": "飲んでみて ください",
+                    "3": "飲んでみましょうか",
+                    "4": "飲んでみようと 思います"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dokkai",
+          "title": "読解",
+          "questionGroups": [
+            {
+              "id": "dokkai-4",
+              "name": "問題4",
+              "type": "reading_comprehension",
+              "instruction": "つぎの（1）から（3）の 文章を 読んで、質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "elevator-maintenance-notice",
+                  "label": "（1）エレベーターのお知らせ",
+                  "text": "この お知らせが エレベーターに はって あります。\n\nお知らせ\n7月8日（火）、安全チェックのため、エレベーターが 止まります。\n\n北側エレベーター：14時から 15時15分まで\n南側エレベーター：14時45分から 16時まで\n\n＊14時45分から 15時15分までは、両方の エレベーターが 止まりますので、注意して ください。\n\nよろしくお願いします。\n第一ビルディング",
+                  "image": "assets/images/n4-paket4/dokkai/p4-dokkai-q26.png"
+                },
+                {
+                  "id": "genki-tamago-egg-shop",
+                  "label": "（2）「元気たまご」の店",
+                  "text": "私の 家の そばに「元気たまご」という 店が あります。卵だけを 売る 店です。日本の スーパーでは 大きすぎたり 小さすぎたりする 卵は 売られて いません。しかし、「元気たまご」では 売っています。大きすぎたり 小さすぎたりするので、どれでも 1個 10円で、スーパーより 安いです。客は 店で 売っている 紙の 箱に 卵を 入れて、レジに 持っていきます。箱は 10円ですが、丈夫で 何回も 使えます。新しくて 味も いいので、「元気たまご」の 卵は 人気が あります。全部 売れたら、店は 閉まります。"
+                },
+                {
+                  "id": "yamaguchi-meeting-memo",
+                  "label": "（3）山口さんへのメモ",
+                  "text": "（会社で）山口さんの 机の 上に この メモが あります。\n\n山口さん\n\n東山さんから 電話が ありました。\n電車が 止まって しまったそうです。30分ぐらい 遅れますが、予定の 時間に なったら、会議を 始めて くださいと 言って いました。\nそれから、東山さんの 作った 会議の 資料を 持っていって、みなさんに 渡して おいて もらいたいそうです。\n\nルイス\n\n6月28日 10:32",
+                  "image": "assets/images/n4-paket4/dokkai/p4-dokkai-q29.png"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 26,
+                  "type": "reading_comprehension",
+                  "readingTextId": "elevator-maintenance-notice",
+                  "prompt": "7月8日の 15時半に 荷物を 運ばなければ なりません。どの エレベーターが 使えますか。",
+                  "choices": {
+                    "1": "北側エレベーターだけ",
+                    "2": "南側エレベーターだけ",
+                    "3": "南側エレベーターと 北側エレベーター",
+                    "4": "どちらも 使えない"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 27,
+                  "type": "reading_comprehension",
+                  "readingTextId": "genki-tamago-egg-shop",
+                  "prompt": "「元気たまご」で 売っている 卵について、合っている ものは どれですか。",
+                  "choices": {
+                    "1": "スーパーでは、売っていない 大きさです。",
+                    "2": "1個 10円で、どれも だいたい 同じ 大きさです。",
+                    "3": "スーパーでも 人気が あって、おいしいです。",
+                    "4": "味は あまり よくありませんが、とても 安いです。"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 8
+                },
+                {
+                  "number": 28,
+                  "type": "reading_comprehension",
+                  "readingTextId": "genki-tamago-egg-shop",
+                  "prompt": "「元気たまご」では、どうやって 卵を 買いますか。",
+                  "choices": {
+                    "1": "客が 箱に 卵を 入れて、レジに 持っていきます。",
+                    "2": "客が 卵の 入っている 箱を 選んで、レジに 持っていきます。",
+                    "3": "客が 店の 人に お金を 払って、箱に 卵を 入れて もらいます。",
+                    "4": "客が 店に 置いて ある 箱に お金を 入れて、好きな 卵を 持っていきます。"
+                  },
+                  "correctAnswer": 1,
+                  "sourcePage": 9
+                },
+                {
+                  "number": 29,
+                  "type": "reading_comprehension",
+                  "readingTextId": "yamaguchi-meeting-memo",
+                  "prompt": "この メモを 読んで、山口さんは 何を しなければ なりませんか。",
+                  "choices": {
+                    "1": "資料を 会議に 持っていって、東山さんが 来るまで 待ちます。",
+                    "2": "資料を みんなに 渡して、予定の 時間に なったら 会議を 始めます。",
+                    "3": "会議を 30分 遅く 始めることを みんなに 伝えて、資料を 渡します。",
+                    "4": "30分 待って 東山さんが 来なかったら、資料を 持っていって、会議を 始めます。"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 9
+                }
+              ]
+            },
+            {
+              "id": "dokkai-5",
+              "name": "問題5",
+              "type": "reading_comprehension",
+              "instruction": "つぎの 文章を 読んで、質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "read-100-books-project",
+                  "label": "「読んでみよう。4年で100冊！」",
+                  "text": "大学1年の 冬休みに 大学の 本売り場で、「読んでみよう。4年で 100冊！」と 書いて ある ポスターを 見ました。①本を 読んで、決められた 紙に 本の 紹介文を 書いて 出すと、本売り場で 使える チケットが もらえるのだそうです。ポスターの 周りには、学生が 書いた 紹介文も たくさん はって ありました。\n\n学生は まず、レジで カードを 作ります。そして、本を 1冊 読んで 紹介文を 1枚 出すと、売り場の 人が カードに はんこを 1個 押して くれます。本は、雑誌と マンガと 授業の テキスト以外なら 何でも よくて、大学の 本売り場で 買った 本で なくても いいそうです。そして、はんこを 10個 集めたら 500円の チケットが 1枚 もらえます。学生に いろいろな 本を 読んで もらうために 考えた アイデアだそうですが、面白そうなので、私も やってみることに しました。\n\n私は あまり 本を 読まない 学生だったので、初めは、10冊の 本を 読むのに 半年も かかったし、紹介文を 書くのも 大変でした。でも、だんだん 速く 読めるように なって、今では いつも 本を 持って 歩くように なりました。もらった チケットで 新しい 本を 買うことも できましたし、とても ②いい やり方だと 思いました。始めたのは おととしの 冬で スタートは 遅れましたが、まだ 卒業まで 2年 ありますから、頑張れば ③できると 思っています。"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 30,
+                  "type": "reading_comprehension",
+                  "readingTextId": "read-100-books-project",
+                  "prompt": "①「本を 読んで」と ありますが、どんな 本を 読みますか。",
+                  "choices": {
+                    "1": "大学の 本売り場で 買った 本なら、何でも いい",
+                    "2": "大学の 本売り場で 売られている、決められた 本",
+                    "3": "雑誌と マンガと 授業の テキスト以外の、決められた 本",
+                    "4": "雑誌、マンガ、授業の テキスト以外の 本なら、何でも いい"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 10
+                },
+                {
+                  "number": 31,
+                  "type": "reading_comprehension",
+                  "readingTextId": "read-100-books-project",
+                  "prompt": "500円の チケットを 1枚 もらうために、読まなければ ならない 本は 何冊で、出さなければ ならない 紹介文は 何枚ですか。",
+                  "choices": {
+                    "1": "1冊、1枚",
+                    "2": "10冊、1枚",
+                    "3": "10冊、10枚",
+                    "4": "100冊、10枚"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 10
+                },
+                {
+                  "number": 32,
+                  "type": "reading_comprehension",
+                  "readingTextId": "read-100-books-project",
+                  "prompt": "②「いい やり方だと 思いました」と ありますが、どうしてですか。",
+                  "choices": {
+                    "1": "本を よく 読むように なったし、いろいろな プレゼントが もらえたから",
+                    "2": "本を よく 読むように なったし、本売り場で 使える チケットも もらえたから",
+                    "3": "本が 速く 読めるように なったし、文章を 書くのも 上手に なったから",
+                    "4": "本が 速く 読めるように なったし、本売り場に 紹介文を はって もらえたから"
+                  },
+                  "correctAnswer": 2,
+                  "sourcePage": 10
+                },
+                {
+                  "number": 33,
+                  "type": "reading_comprehension",
+                  "readingTextId": "read-100-books-project",
+                  "prompt": "③「できる」と ありますが、何が できますか。",
+                  "choices": {
+                    "1": "上手な 紹介文が 書けるように なること",
+                    "2": "もらった チケットを 全部 使うこと",
+                    "3": "本が 速く 読めるように なること",
+                    "4": "100冊の 本を 読むこと"
+                  },
+                  "correctAnswer": 4,
+                  "sourcePage": 10
+                }
+              ]
+            },
+            {
+              "id": "dokkai-6",
+              "name": "問題6",
+              "type": "visual_reading_comprehension",
+              "instruction": "右の ページを 見て、下の 質問に 答えて ください。答えは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+              "readingTexts": [
+                {
+                  "id": "todays-curry-menu",
+                  "label": "今日のカレー（カレーや「デリー」）",
+                  "text": "今日の カレー\nメニューは、A・B・C・Dの 4種類から 選べます。カレーの 種類は 下の ①、②の グループから 選べます。\n\nAメニュー：850円\nカレー＋サラダ か 飲み物\n（カレーは、①グループから 選んで ください。）\n\nBメニュー：950円\nカレー＋サラダ＋飲み物\n（カレーは、②グループから 選んで ください。）\n\nCメニュー：1,100円\nカレー＋スープ＋サラダ＋飲み物\n（カレーは、①グループと ②グループの どちらからでも 選べます。）\n\nDメニュー：1,300円\nカレー＋スープ＋サラダ＋飲み物＋アイスクリーム\n（カレーは、①グループと ②グループの どちらからでも 選べます。）\n\nカレーの 種類\n①グループ：たまごカレー、野菜カレー、チキンカレー\n②グループ：ハンバーグカレー、えびカレー\n\n飲み物の 種類：コーヒー、紅茶、オレンジジュース\n（コーヒーと 紅茶は、温かい ものと 冷たい ものが 用意できます。）",
+                  "image": "assets/images/n4-paket4/dokkai/p4-dokkai-q34-35.png"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 34,
+                  "type": "visual_reading_comprehension",
+                  "readingTextId": "todays-curry-menu",
+                  "prompt": "エレナさんは カレーと いっしょに サラダを 食べて、あとで コーヒーを 飲みたいと 思っています。エレナさんが 選ぶことのできる メニューは どれですか。",
+                  "choices": {
+                    "1": "AとBとCとD",
+                    "2": "AとBとC",
+                    "3": "CとD",
+                    "4": "Cだけ"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 10,
+                  "supportingPage": 11
+                },
+                {
+                  "number": 35,
+                  "type": "visual_reading_comprehension",
+                  "readingTextId": "todays-curry-menu",
+                  "prompt": "チキンカレーを 食べたい 人が 選ぶことのできる メニューは いくつ ありますか。",
+                  "choices": {
+                    "1": "1つ",
+                    "2": "2つ",
+                    "3": "3つ",
+                    "4": "4つ"
+                  },
+                  "correctAnswer": 3,
+                  "sourcePage": 10,
+                  "supportingPage": 11
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "answerKeyVerified": true,
+      "validation": {
+        "questionCount": {
+          "grammar": 25,
+          "dokkai": 10
+        },
+        "answerKey": {
+          "grammarMondai1": [
+            2,
+            3,
+            1,
+            2,
+            4,
+            1,
+            2,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "grammarMondai2": [
+            2,
+            3,
+            4,
+            1,
+            3
+          ],
+          "grammarMondai3": [
+            2,
+            4,
+            3,
+            1,
+            2
+          ],
+          "dokkaiMondai4": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "dokkaiMondai5": [
+            4,
+            3,
+            2,
+            4
+          ],
+          "dokkaiMondai6": [
+            3,
+            3
+          ]
+        },
+        "note": "Jumlah soal, pilihan, dan kunci Grammar dicocokkan dengan pembahasan halaman fisik 18–19. Kunci Dokkai dicocokkan dengan pembahasan halaman fisik 20. Informasi tabel menu pada soal 34–35 ditranskripsikan dari halaman fisik 11."
+      }
+    }
+  ]
+}

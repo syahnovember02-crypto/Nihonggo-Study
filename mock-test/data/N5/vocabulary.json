@@ -1,0 +1,1819 @@
+{
+  "level": "N5",
+  "session": "vocabulary",
+  "title": "文字・語彙",
+  "schemaVersion": 2,
+  "packages": [
+    {
+      "id": 1,
+      "source": {
+        "pdf": "2026-11-29 10-56-14.pdf",
+        "questionPages": [
+          1,
+          2,
+          3
+        ],
+        "answerKeyPage": 13,
+        "verificationStatus": "previously_verified"
+      },
+      "questionCount": 35,
+      "questions": [
+        {
+          "id": 1,
+          "category": "kanji-reading",
+          "question": "あしたは 雨ですか。",
+          "target": "雨",
+          "options": {
+            "1": "ゆき",
+            "2": "あめ",
+            "3": "くもり",
+            "4": "はれ"
+          },
+          "correctAnswer": 2
+        },
+        {
+          "id": 2,
+          "category": "kanji-reading",
+          "question": "きょうしつで 書いてください。",
+          "target": "書いて",
+          "options": {
+            "1": "はいて",
+            "2": "きいて",
+            "3": "かいて",
+            "4": "ひいて"
+          },
+          "correctAnswer": 3
+        },
+        {
+          "id": 3,
+          "category": "kanji-reading",
+          "question": "しゃしんは はこの 中に あります。",
+          "target": "中",
+          "options": {
+            "1": "よこ",
+            "2": "なか",
+            "3": "そと",
+            "4": "そば"
+          },
+          "correctAnswer": 2
+        },
+        {
+          "id": 4,
+          "category": "kanji-reading",
+          "question": "この いすは 小さいです。",
+          "target": "小さい",
+          "options": {
+            "1": "ひくい",
+            "2": "しさい",
+            "3": "ちいさい",
+            "4": "ちさい"
+          },
+          "correctAnswer": 3
+        },
+        {
+          "id": 5,
+          "category": "kanji-reading",
+          "question": "あしたは 火よう日です。",
+          "target": "火よう日",
+          "options": {
+            "1": "かようび",
+            "2": "どようび",
+            "3": "すいようび",
+            "4": "にちようび"
+          },
+          "correctAnswer": 1
+        },
+        {
+          "id": 6,
+          "category": "kanji-reading",
+          "question": "きれいな 空ですね。",
+          "target": "空",
+          "options": {
+            "1": "にわ",
+            "2": "うみ",
+            "3": "そら",
+            "4": "いえ"
+          },
+          "correctAnswer": 3
+        },
+        {
+          "id": 7,
+          "category": "kanji-reading",
+          "question": "せいとは 百人 います。",
+          "target": "百人",
+          "options": {
+            "1": "びゃくじん",
+            "2": "びゃくにん",
+            "3": "ひゃくじん",
+            "4": "ひゃくにん"
+          },
+          "correctAnswer": 4
+        },
+        {
+          "id": 8,
+          "category": "kanji-reading",
+          "question": "魚が たくさん いますよ。",
+          "target": "魚",
+          "options": {
+            "1": "さかな",
+            "2": "いぬ",
+            "3": "とり",
+            "4": "ねこ"
+          },
+          "correctAnswer": 1
+        },
+        {
+          "id": 9,
+          "category": "kanji-reading",
+          "question": "パンを 半分 ともだちに あげました。",
+          "target": "半分",
+          "options": {
+            "1": "ほんぶん",
+            "2": "ほんぶん",
+            "3": "はんふん",
+            "4": "はんぶん"
+          },
+          "correctAnswer": 4
+        },
+        {
+          "id": 10,
+          "category": "kanji-reading",
+          "question": "ぎんこうと スーパーの 間に ほそい みちが あります。",
+          "target": "間",
+          "options": {
+            "1": "あいた",
+            "2": "あいだ",
+            "3": "どなり",
+            "4": "となり"
+          },
+          "correctAnswer": 2
+        },
+        {
+          "id": 11,
+          "category": "kanji-reading",
+          "question": "たまごを 三つ とってください。",
+          "target": "三つ",
+          "options": {
+            "1": "みっつ",
+            "2": "いつつ",
+            "3": "さんつ",
+            "4": "ごつ"
+          },
+          "correctAnswer": 1
+        },
+        {
+          "id": 12,
+          "category": "kanji-reading",
+          "question": "きょうは 天気が いいですね。",
+          "target": "天気",
+          "options": {
+            "1": "げんき",
+            "2": "けんき",
+            "3": "でんき",
+            "4": "てんき"
+          },
+          "correctAnswer": 4
+        },
+        {
+          "id": 13,
+          "category": "kanji-spelling",
+          "question": "この わいしゃつを ください。",
+          "target": "わいしゃつ",
+          "options": {
+            "1": "ワイシャン",
+            "2": "ワイシャツ",
+            "3": "ウイシャン",
+            "4": "ウイシャツ"
+          },
+          "correctAnswer": 2
+        },
+        {
+          "id": 14,
+          "category": "kanji-spelling",
+          "question": "わたしの くには かわが おおいです。",
+          "target": "かわ",
+          "options": {
+            "1": "川",
+            "2": "木",
+            "3": "山",
+            "4": "花"
+          },
+          "correctAnswer": 1
+        },
+        {
+          "id": 15,
+          "category": "kanji-spelling",
+          "question": "ヤンさんの がっこうは どこですか。",
+          "target": "がっこう",
+          "options": {
+            "1": "宇校",
+            "2": "学枚",
+            "3": "宇枚",
+            "4": "学校"
+          },
+          "correctAnswer": 4
+        },
+        {
+          "id": 16,
+          "category": "kanji-spelling",
+          "question": "この ざっしを みてください。",
+          "target": "みて",
+          "options": {
+            "1": "見て",
+            "2": "買て",
+            "3": "目て",
+            "4": "貝て"
+          },
+          "correctAnswer": 1
+        },
+        {
+          "id": 17,
+          "category": "kanji-spelling",
+          "question": "この カメラは たかいですね。",
+          "target": "たかい",
+          "options": {
+            "1": "古い",
+            "2": "新しい",
+            "3": "高い",
+            "4": "安い"
+          },
+          "correctAnswer": 3
+        },
+        {
+          "id": 18,
+          "category": "kanji-spelling",
+          "question": "きのうは かいしゃを やすみました。",
+          "target": "かいしゃ",
+          "options": {
+            "1": "公仕",
+            "2": "会仕",
+            "3": "公社",
+            "4": "会社"
+          },
+          "correctAnswer": 4
+        },
+        {
+          "id": 19,
+          "category": "kanji-spelling",
+          "question": "まだ いわないでください。",
+          "target": "いわないで",
+          "options": {
+            "1": "立わないで",
+            "2": "行わないで",
+            "3": "言わないで",
+            "4": "食わないで"
+          },
+          "correctAnswer": 3
+        },
+        {
+          "id": 20,
+          "category": "kanji-spelling",
+          "question": "らいげつ けっこんします。",
+          "target": "らいげつ",
+          "options": {
+            "1": "今月",
+            "2": "来月",
+            "3": "今週",
+            "4": "来週"
+          },
+          "correctAnswer": 2
+        },
+        {
+          "id": 21,
+          "category": "vocabulary-usage",
+          "question": "わたしの へやは この アパートの 2（　）です。",
+          "target": "2（　）",
+          "options": {
+            "1": "ほん",
+            "2": "だい",
+            "3": "さつ",
+            "4": "かい"
+          },
+          "correctAnswer": 4
+        },
+        {
+          "id": 22,
+          "category": "vocabulary-usage",
+          "question": "その ナイフで りんごを（　）ください。",
+          "target": "（　）",
+          "options": {
+            "1": "しめて",
+            "2": "おきて",
+            "3": "きって",
+            "4": "つけて"
+          },
+          "correctAnswer": 3
+        },
+        {
+          "id": 23,
+          "category": "vocabulary-usage",
+          "question": "（　）を わすれましたから、じかんが わかりません。",
+          "target": "（　）",
+          "options": {
+            "1": "じしょ",
+            "2": "とけい",
+            "3": "ちず",
+            "4": "さいふ"
+          },
+          "correctAnswer": 2
+        },
+        {
+          "id": 24,
+          "category": "vocabulary-usage",
+          "question": "わたしの うちは えきに ちかいですから、（　）です。",
+          "target": "（　）",
+          "options": {
+            "1": "じょうぶ",
+            "2": "へた",
+            "3": "いっぱい",
+            "4": "べんり"
+          },
+          "correctAnswer": 4
+        },
+        {
+          "id": 25,
+          "category": "vocabulary-usage",
+          "question": "なつやすみは まいにち（　）で およぎました。",
+          "target": "（　）",
+          "options": {
+            "1": "プール",
+            "2": "レストラン",
+            "3": "ビル",
+            "4": "エレベーター"
+          },
+          "correctAnswer": 1
+        },
+        {
+          "id": 26,
+          "category": "vocabulary-usage",
+          "question": "しらない ことばが ありましたから、せんせいに（　）しました。",
+          "target": "（　）",
+          "options": {
+            "1": "しつもん",
+            "2": "じゅぎょう",
+            "3": "べんきょう",
+            "4": "れんしゅう"
+          },
+          "correctAnswer": 1
+        },
+        {
+          "id": 27,
+          "category": "vocabulary-usage",
+          "question": "この へやは あついですから、（　）を あけましょう。",
+          "target": "（　）",
+          "options": {
+            "1": "おふろ",
+            "2": "まど",
+            "3": "エアコン",
+            "4": "テーブル"
+          },
+          "correctAnswer": 2
+        },
+        {
+          "id": 28,
+          "category": "vocabulary-usage",
+          "question": "きのうは がっこうで たくさん かんじを（　）。",
+          "target": "（　）",
+          "options": {
+            "1": "おぼえました",
+            "2": "こまりました",
+            "3": "もちました",
+            "4": "うりました"
+          },
+          "correctAnswer": 1
+        },
+        {
+          "id": 29,
+          "category": "vocabulary-usage",
+          "question": "この コーヒーは、さとうを たくさん いれましたから、（　）です。",
+          "target": "（　）",
+          "options": {
+            "1": "からい",
+            "2": "あまい",
+            "3": "まるい",
+            "4": "わかい"
+          },
+          "correctAnswer": 2
+        },
+        {
+          "id": 30,
+          "category": "vocabulary-usage",
+          "question": "つよい かぜが（　）います。",
+          "target": "（　）",
+          "options": {
+            "1": "いそいで",
+            "2": "はしって",
+            "3": "とんで",
+            "4": "ふいて"
+          },
+          "correctAnswer": 4
+        },
+        {
+          "id": 31,
+          "category": "sentence-meaning",
+          "question": "これは りょうしんの しゃしんです。",
+          "target": "りょうしん",
+          "options": {
+            "1": "これは あねと いもうとの しゃしんです。",
+            "2": "これは あにと おとうとの しゃしんです。",
+            "3": "これは ちちと ははの しゃしんです。",
+            "4": "これは そふと そぼの しゃしんです。"
+          },
+          "correctAnswer": 3
+        },
+        {
+          "id": 32,
+          "category": "sentence-meaning",
+          "question": "この ダンスは やさしいです。",
+          "target": "やさしい",
+          "options": {
+            "1": "この ダンスは かんたんです。",
+            "2": "この ダンスは たいへんです。",
+            "3": "この ダンスは たのしいです。",
+            "4": "この ダンスは つまらないです。"
+          },
+          "correctAnswer": 1
+        },
+        {
+          "id": 33,
+          "category": "sentence-meaning",
+          "question": "ふくを せんたくしました。",
+          "target": "せんたくしました",
+          "options": {
+            "1": "ふくを きました。",
+            "2": "ふくを ぬぎました。",
+            "3": "ふくを わたしました。",
+            "4": "ふくを あらいました。"
+          },
+          "correctAnswer": 4
+        },
+        {
+          "id": 34,
+          "category": "sentence-meaning",
+          "question": "この へやは くらいですね。",
+          "target": "くらい",
+          "options": {
+            "1": "この へやは あかるいですね。",
+            "2": "この へやは あかるくないですね。",
+            "3": "この へやは しずかですね。",
+            "4": "この へやは しずかじゃないですね。"
+          },
+          "correctAnswer": 2
+        },
+        {
+          "id": 35,
+          "category": "sentence-meaning",
+          "question": "リーさんは もりさんに ペンを かしました。",
+          "target": "かしました",
+          "options": {
+            "1": "リーさんは もりさんに ペンを かりました。",
+            "2": "もりさんは リーさんに ペンを かりました。",
+            "3": "リーさんは もりさんに ペンを もらいました。",
+            "4": "もりさんは リーさんに ペンを もらいました。"
+          },
+          "correctAnswer": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "source": {
+        "pdf": "Salinan jlpt-n5-2017-07.pdf",
+        "questionPages": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "printedQuestionPages": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "answerKeyPage": 44,
+        "printedAnswerKeyPage": 52,
+        "notes": "Nomor sourcePage memakai nomor halaman PDF fisik, bukan nomor cetak di footer."
+      },
+      "questionCount": 33,
+      "questions": [
+        {
+          "id": 1,
+          "category": "kanji-reading",
+          "question": "先週 デパートに かいものに いきました。",
+          "target": "先週",
+          "options": {
+            "1": "せんしゅ",
+            "2": "せんしゅう",
+            "3": "ぜんしゅ",
+            "4": "ぜんしゅう"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 3
+        },
+        {
+          "id": 2,
+          "category": "kanji-reading",
+          "question": "ごはんの 後で さんぽします。",
+          "target": "後",
+          "options": {
+            "1": "つぎ",
+            "2": "うしろ",
+            "3": "まえ",
+            "4": "あと"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 3
+        },
+        {
+          "id": 3,
+          "category": "kanji-reading",
+          "question": "もう いちど 言って ください。",
+          "target": "言って",
+          "options": {
+            "1": "いって",
+            "2": "きって",
+            "3": "まって",
+            "4": "たって"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 3
+        },
+        {
+          "id": 4,
+          "category": "kanji-reading",
+          "question": "ちかくに 山が あります。",
+          "target": "山",
+          "options": {
+            "1": "かわ",
+            "2": "やま",
+            "3": "いけ",
+            "4": "うみ"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 3
+        },
+        {
+          "id": 5,
+          "category": "kanji-reading",
+          "question": "この ホテルは へやが 多いです。",
+          "target": "多い",
+          "options": {
+            "1": "すくない",
+            "2": "おおい",
+            "3": "せまい",
+            "4": "ひろい"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 3
+        },
+        {
+          "id": 6,
+          "category": "kanji-reading",
+          "question": "ともだちと いっしょに 学校に いきます。",
+          "target": "学校",
+          "options": {
+            "1": "がこう",
+            "2": "がこお",
+            "3": "がっこう",
+            "4": "がっこお"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 3
+        },
+        {
+          "id": 7,
+          "category": "kanji-reading",
+          "question": "えんぴつが 六本 あります。",
+          "target": "六本",
+          "options": {
+            "1": "ろくぼん",
+            "2": "ろくぽん",
+            "3": "ろっぼん",
+            "4": "ろっぽん"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 4,
+          "sourcePageImage": "assets/images/n5-paket2/vocabulary-n5-p2-source-page-4.png",
+          "verificationNote": "Pilihan tercetak sangat mirip pada hasil pindai; gunakan gambar halaman sumber untuk mempertahankan bentuk aslinya. Kunci halaman 44 menunjuk pilihan 4."
+        },
+        {
+          "id": 8,
+          "category": "kanji-reading",
+          "question": "この 新聞は いくらですか。",
+          "target": "新聞",
+          "options": {
+            "1": "しんもん",
+            "2": "しんぶん",
+            "3": "しじん",
+            "4": "しぶん"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": 9,
+          "category": "kanji-reading",
+          "question": "この カメラは 安いです。",
+          "target": "安い",
+          "options": {
+            "1": "たかい",
+            "2": "やすい",
+            "3": "おもい",
+            "4": "かるい"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": 10,
+          "category": "kanji-reading",
+          "question": "かさは 外に あります。",
+          "target": "外",
+          "options": {
+            "1": "いえ",
+            "2": "なか",
+            "3": "そと",
+            "4": "にわ"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": 11,
+          "category": "orthography",
+          "question": "けさ シャワーを あびました。",
+          "target": "シャワー",
+          "options": {
+            "1": "シャワー",
+            "2": "シャウー",
+            "3": "ツャワー",
+            "4": "ツャウー"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 5,
+          "sourcePageImage": "assets/images/n5-paket2/vocabulary-n5-p2-source-page-5.png"
+        },
+        {
+          "id": 12,
+          "category": "orthography",
+          "question": "コーヒーを のみました。",
+          "target": "のみました",
+          "options": {
+            "1": "飯みました",
+            "2": "飲みました",
+            "3": "餃みました",
+            "4": "飮みました"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 5,
+          "sourcePageImage": "assets/images/n5-paket2/vocabulary-n5-p2-source-page-5.png"
+        },
+        {
+          "id": 13,
+          "category": "orthography",
+          "question": "あたらしい くるまを かいました。",
+          "target": "くるま",
+          "options": {
+            "1": "草",
+            "2": "草",
+            "3": "車",
+            "4": "車"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 5,
+          "sourcePageImage": "assets/images/n5-paket2/vocabulary-n5-p2-source-page-5.png",
+          "verificationNote": "Beberapa karakter pilihan sangat mirip dalam hasil pindai. Gambar halaman sumber disertakan agar bentuk pilihan asli tetap dapat dilihat; jangan mengganti gambar sumber dengan tebakan teks."
+        },
+        {
+          "id": 14,
+          "category": "orthography",
+          "question": "この ぼうしは 1000えんです。",
+          "target": "1000えん",
+          "options": {
+            "1": "1000内",
+            "2": "1000用",
+            "3": "1000冊",
+            "4": "1000円"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 5,
+          "sourcePageImage": "assets/images/n5-paket2/vocabulary-n5-p2-source-page-5.png",
+          "verificationNote": "Beberapa karakter pilihan sangat mirip dalam hasil pindai. Gambar halaman sumber disertakan agar bentuk pilihan asli tetap dapat dilihat; jangan mengganti gambar sumber dengan tebakan teks."
+        },
+        {
+          "id": 15,
+          "category": "orthography",
+          "question": "しゅくだいが はんぶん おわりました。",
+          "target": "はんぶん",
+          "options": {
+            "1": "羊分",
+            "2": "羊分",
+            "3": "半分",
+            "4": "半分"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 5,
+          "sourcePageImage": "assets/images/n5-paket2/vocabulary-n5-p2-source-page-5.png",
+          "verificationNote": "Beberapa karakter pilihan sangat mirip dalam hasil pindai. Gambar halaman sumber disertakan agar bentuk pilihan asli tetap dapat dilihat; jangan mengganti gambar sumber dengan tebakan teks."
+        },
+        {
+          "id": 16,
+          "category": "orthography",
+          "question": "わたしの うちに きませんか。",
+          "target": "きませんか",
+          "options": {
+            "1": "来ませんか",
+            "2": "来ませんか",
+            "3": "木ませんか",
+            "4": "未ませんか"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 5,
+          "sourcePageImage": "assets/images/n5-paket2/vocabulary-n5-p2-source-page-5.png",
+          "verificationNote": "Beberapa karakter pilihan sangat mirip dalam hasil pindai. Gambar halaman sumber disertakan agar bentuk pilihan asli tetap dapat dilihat; jangan mengganti gambar sumber dengan tebakan teks."
+        },
+        {
+          "id": 17,
+          "category": "orthography",
+          "question": "きのう たなかさんと あいました。",
+          "target": "あいました",
+          "options": {
+            "1": "見いました",
+            "2": "書いました",
+            "3": "会いました",
+            "4": "話いました"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 6,
+          "sourcePageImage": "assets/images/n5-paket2/vocabulary-n5-p2-source-page-6.png"
+        },
+        {
+          "id": 18,
+          "category": "orthography",
+          "question": "いもうとと おなじ ふくを かいました。",
+          "target": "おなじ",
+          "options": {
+            "1": "同じ",
+            "2": "回じ",
+            "3": "同じ",
+            "4": "同じ"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 6,
+          "sourcePageImage": "assets/images/n5-paket2/vocabulary-n5-p2-source-page-6.png",
+          "verificationNote": "Beberapa karakter pilihan sangat mirip dalam hasil pindai. Gambar halaman sumber disertakan agar bentuk pilihan asli tetap dapat dilihat; jangan mengganti gambar sumber dengan tebakan teks."
+        },
+        {
+          "id": 19,
+          "category": "word-usage",
+          "question": "わたしの へやは この（　）の 2かいです。",
+          "target": "（　）",
+          "options": {
+            "1": "エレベーター",
+            "2": "プール",
+            "3": "エアコン",
+            "4": "アパート"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 7
+        },
+        {
+          "id": 20,
+          "category": "word-usage",
+          "question": "さとうさんは ギターを じょうずに（　）。",
+          "target": "（　）",
+          "options": {
+            "1": "うたいます",
+            "2": "ききます",
+            "3": "ひきます",
+            "4": "あそびます"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": 21,
+          "category": "word-usage",
+          "question": "テーブルに おさらと はしを（　）ください。",
+          "target": "（　）",
+          "options": {
+            "1": "ならべて",
+            "2": "とって",
+            "3": "たべて",
+            "4": "あらって"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": 22,
+          "category": "word-usage",
+          "question": "けさ そうじを したから へやは（　）です。",
+          "target": "（　）",
+          "options": {
+            "1": "きれい",
+            "2": "きたない",
+            "3": "あかるい",
+            "4": "くらい"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": 23,
+          "category": "word-usage",
+          "question": "きょうは 500（　）およぎました。",
+          "target": "（　）",
+          "options": {
+            "1": "ど",
+            "2": "ばん",
+            "3": "メートル",
+            "4": "グラム"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": 24,
+          "category": "word-usage",
+          "question": "えきから たいしかんまでの（　）を かいて ください。",
+          "target": "（　）",
+          "options": {
+            "1": "しゃしん",
+            "2": "ちず",
+            "3": "てがみ",
+            "4": "きっぷ"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": 25,
+          "category": "word-usage",
+          "question": "うるさいから テレビを（　）ください。",
+          "target": "（　）",
+          "options": {
+            "1": "けして",
+            "2": "つけて",
+            "3": "しめて",
+            "4": "あけて"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": 26,
+          "category": "word-usage",
+          "question": "きょうは（　）が ふっています。",
+          "target": "（　）",
+          "options": {
+            "1": "くもり",
+            "2": "はれ",
+            "3": "かぜ",
+            "4": "ゆき"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 8
+        },
+        {
+          "id": 27,
+          "category": "word-usage",
+          "question": "はこに りんごが（　）あります。",
+          "target": "（　）",
+          "options": {
+            "1": "よっつ",
+            "2": "いつつ",
+            "3": "むっつ",
+            "4": "ななつ"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 8,
+          "visualAsset": "assets/images/n5-paket2/vocabulary-n5-p2-q27.png"
+        },
+        {
+          "id": 28,
+          "category": "word-usage",
+          "question": "めがねは つくえの（　）に あります。",
+          "target": "（　）",
+          "options": {
+            "1": "そば",
+            "2": "よこ",
+            "3": "した",
+            "4": "うえ"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 8,
+          "visualAsset": "assets/images/n5-paket2/vocabulary-n5-p2-q28.png"
+        },
+        {
+          "id": 29,
+          "category": "sentence-meaning",
+          "question": "まいばん くにの かぞくに でんわします。",
+          "target": "まいばん くにの かぞくに でんわします。",
+          "options": {
+            "1": "よるは ときどき くにの かぞくに でんわします。",
+            "2": "あさは ときどき くにの かぞくに でんわします。",
+            "3": "よるは いつも くにの かぞくに でんわします。",
+            "4": "あさは いつも くにの かぞくに でんわします。"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 9
+        },
+        {
+          "id": 30,
+          "category": "sentence-meaning",
+          "question": "この まちには ゆうめいな たてものが あります。",
+          "target": "ゆうめいな たてもの",
+          "options": {
+            "1": "この まちには ゆうめいな ビルが あります。",
+            "2": "この まちには ゆうめいな おちゃが あります。",
+            "3": "この まちには ゆうめいな ケーキが あります。",
+            "4": "この まちには ゆうめいな こうえんが あります。"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": 31,
+          "category": "sentence-meaning",
+          "question": "その えいがは おもしろくなかったです。",
+          "target": "おもしろくなかった",
+          "options": {
+            "1": "その えいがは たのしかったです。",
+            "2": "その えいがは つまらなかったです。",
+            "3": "その えいがは みじかかったです。",
+            "4": "その えいがは ながかったです。"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": 32,
+          "category": "sentence-meaning",
+          "question": "たんじょうびは 6がつ15にちです。",
+          "target": "たんじょうび",
+          "options": {
+            "1": "6がつ15にちに けっこんしました。",
+            "2": "6がつ15にちに テストが はじまりました。",
+            "3": "6がつ15にちに うまれました。",
+            "4": "6がつ15にちに くにへ かえりました。"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 10
+        },
+        {
+          "id": 33,
+          "category": "sentence-meaning",
+          "question": "にねんまえに きょうとへ いきました。",
+          "target": "にねんまえ",
+          "options": {
+            "1": "きのう きょうとへ いきました。",
+            "2": "おととい きょうとへ いきました。",
+            "3": "きょねん きょうとへ いきました。",
+            "4": "おととし きょうとへ いきました。"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 10
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "source": {
+        "pdf": "Salinan jlpt-n5-2013-07.pdf",
+        "questionPages": [
+          3,
+          4,
+          5
+        ],
+        "printedQuestionPages": [
+          1,
+          2,
+          3
+        ],
+        "answerKeyPage": 15,
+        "printedAnswerKeyPage": 13,
+        "notes": "Nomor sourcePage memakai nomor halaman PDF fisik, bukan nomor halaman yang tercetak di footer."
+      },
+      "questionCount": 35,
+      "questions": [
+        {
+          "id": 1,
+          "category": "kanji-reading",
+          "question": "いすの 上に ねこが います。",
+          "target": "上",
+          "options": {
+            "1": "した",
+            "2": "うえ",
+            "3": "まえ",
+            "4": "よこ"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 3
+        },
+        {
+          "id": 2,
+          "category": "kanji-reading",
+          "question": "きのうから 目が いたいです。",
+          "target": "目",
+          "options": {
+            "1": "め",
+            "2": "みみ",
+            "3": "あたま",
+            "4": "おなか"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 3
+        },
+        {
+          "id": 3,
+          "category": "kanji-reading",
+          "question": "父の しゅみは テニスです。",
+          "target": "父",
+          "options": {
+            "1": "あに",
+            "2": "はは",
+            "3": "ちち",
+            "4": "あね"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 3
+        },
+        {
+          "id": 4,
+          "category": "kanji-reading",
+          "question": "きょうは いい 天気ですね。",
+          "target": "天気",
+          "options": {
+            "1": "てんき",
+            "2": "でんき",
+            "3": "でんぎ",
+            "4": "てんぎ"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 3
+        },
+        {
+          "id": 5,
+          "category": "kanji-reading",
+          "question": "きのう たなかさんに 話しました。",
+          "target": "話しました",
+          "options": {
+            "1": "はなしました",
+            "2": "かしました",
+            "3": "かえしました",
+            "4": "わたしました"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 3
+        },
+        {
+          "id": 6,
+          "category": "kanji-reading",
+          "question": "アパートの 南がわに こうえんが あります。",
+          "target": "南がわ",
+          "options": {
+            "1": "ひがしがわ",
+            "2": "みなみがわ",
+            "3": "きたがわ",
+            "4": "にしがわ"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 3
+        },
+        {
+          "id": 7,
+          "category": "kanji-reading",
+          "question": "そとに 出て ください。",
+          "target": "出て",
+          "options": {
+            "1": "だて",
+            "2": "でて",
+            "3": "でして",
+            "4": "だして"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 3
+        },
+        {
+          "id": 8,
+          "category": "kanji-reading",
+          "question": "あの 女の子は 5さいです。",
+          "target": "女の子",
+          "options": {
+            "1": "おんなのこう",
+            "2": "おんなのこ",
+            "3": "おなのこ",
+            "4": "おなのこう"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 3
+        },
+        {
+          "id": 9,
+          "category": "kanji-reading",
+          "question": "にほんごの せんせいは 何人 いますか。",
+          "target": "何人",
+          "options": {
+            "1": "なんひと",
+            "2": "なににん",
+            "3": "なんにん",
+            "4": "なにひと"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 3
+        },
+        {
+          "id": 10,
+          "category": "kanji-reading",
+          "question": "この とけいは 八百円です。",
+          "target": "八百円",
+          "options": {
+            "1": "はちぴゃくえん",
+            "2": "はっひゃくえん",
+            "3": "はっぴゃくえん",
+            "4": "はちひゃくえん"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 3
+        },
+        {
+          "id": 11,
+          "category": "kanji-reading",
+          "question": "土よう日に テストが あります。",
+          "target": "土よう日",
+          "options": {
+            "1": "かようび",
+            "2": "きんようび",
+            "3": "もくようび",
+            "4": "どようび"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 3
+        },
+        {
+          "id": 12,
+          "category": "kanji-reading",
+          "question": "けさは 四時に おきました。",
+          "target": "四時",
+          "options": {
+            "1": "よんじ",
+            "2": "よじ",
+            "3": "くじ",
+            "4": "きゅうじ"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 3
+        },
+        {
+          "id": 13,
+          "category": "kanji-spelling",
+          "question": "たくしーで どのくらい かかりますか。",
+          "target": "たくしー",
+          "options": {
+            "1": "タクシー",
+            "2": "クタシー",
+            "3": "タクツー",
+            "4": "クタツー"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 3
+        },
+        {
+          "id": 14,
+          "category": "kanji-spelling",
+          "question": "ぎんこうは あの おおきい ビルの 1かいです。",
+          "target": "おおきい",
+          "options": {
+            "1": "太い",
+            "2": "大い",
+            "3": "太きい",
+            "4": "大きい"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 3
+        },
+        {
+          "id": 15,
+          "category": "kanji-spelling",
+          "question": "きのう ともだちと うみへ いきました。",
+          "target": "ともだち",
+          "options": {
+            "1": "支だち",
+            "2": "反だち",
+            "3": "友だち",
+            "4": "皮だち"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": 16,
+          "category": "kanji-spelling",
+          "question": "わたしは まいにち パンを たべます。",
+          "target": "たべます",
+          "options": {
+            "1": "飲べます",
+            "2": "倉べます",
+            "3": "食べます",
+            "4": "飽べます"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": 17,
+          "category": "kanji-spelling",
+          "question": "りんごが みっつ あります。",
+          "target": "みっつ",
+          "options": {
+            "1": "五つ",
+            "2": "七つ",
+            "3": "三つ",
+            "4": "六つ"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": 18,
+          "category": "kanji-spelling",
+          "question": "らいねん、にほんへ いきます。",
+          "target": "らいねん",
+          "options": {
+            "1": "来年",
+            "2": "今年",
+            "3": "来月",
+            "4": "今月"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 4
+        },
+        {
+          "id": 19,
+          "category": "kanji-spelling",
+          "question": "この みせは 10じに あきます。",
+          "target": "みせ",
+          "options": {
+            "1": "庄",
+            "2": "店",
+            "3": "居",
+            "4": "屋"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": 20,
+          "category": "kanji-spelling",
+          "question": "おがわさんは いま しんぶんを よんで います。",
+          "target": "しんぶん",
+          "options": {
+            "1": "親聞",
+            "2": "新間",
+            "3": "新聞",
+            "4": "親間"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": 21,
+          "category": "vocabulary-usage",
+          "question": "へやが（　）ですから、ストーブを つけましょう。",
+          "target": "（　）",
+          "options": {
+            "1": "つめたい",
+            "2": "ぬるい",
+            "3": "あつい",
+            "4": "さむい"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 4
+        },
+        {
+          "id": 22,
+          "category": "vocabulary-usage",
+          "question": "つぎの（　）で でんしゃを おります。",
+          "target": "（　）",
+          "options": {
+            "1": "かいだん",
+            "2": "しんごう",
+            "3": "かど",
+            "4": "えき"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 4
+        },
+        {
+          "id": 23,
+          "category": "vocabulary-usage",
+          "question": "なつやすみは かぞくと やまに（　）。",
+          "target": "（　）",
+          "options": {
+            "1": "のぼります",
+            "2": "あるきます",
+            "3": "あがります",
+            "4": "のります"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 4
+        },
+        {
+          "id": 24,
+          "category": "vocabulary-usage",
+          "question": "きのうは（　）が たくさん ふりました。",
+          "target": "（　）",
+          "options": {
+            "1": "そら",
+            "2": "くもり",
+            "3": "みず",
+            "4": "ゆき"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 4
+        },
+        {
+          "id": 25,
+          "category": "vocabulary-usage",
+          "question": "えんぴつを 4（　）かいました。",
+          "target": "（　）",
+          "options": {
+            "1": "ほん",
+            "2": "まい",
+            "3": "さつ",
+            "4": "だい"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 4
+        },
+        {
+          "id": 26,
+          "category": "vocabulary-usage",
+          "question": "さとうさんは めがねを（　）います。",
+          "target": "（　）",
+          "options": {
+            "1": "かけて",
+            "2": "はいて",
+            "3": "きて",
+            "4": "かぶって"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 4
+        },
+        {
+          "id": 27,
+          "category": "vocabulary-usage",
+          "question": "かぜが（　）ですから、まどを しめましょう。",
+          "target": "（　）",
+          "options": {
+            "1": "たかい",
+            "2": "つよい",
+            "3": "ながい",
+            "4": "ひろい"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": 28,
+          "category": "vocabulary-usage",
+          "question": "わたしは うたが（　）じゃ ありませんから、うたいたくないです。",
+          "target": "（　）",
+          "options": {
+            "1": "にぎやか",
+            "2": "たいせつ",
+            "3": "じょうず",
+            "4": "べんり"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": 29,
+          "category": "vocabulary-usage",
+          "question": "いもうとは いま（　）を みがいて います。",
+          "target": "（　）",
+          "options": {
+            "1": "はな",
+            "2": "かお",
+            "3": "くち",
+            "4": "は"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 4
+        },
+        {
+          "id": 30,
+          "category": "vocabulary-usage",
+          "question": "みちが わかりませんから、（　）を かいて ください。",
+          "target": "（　）",
+          "options": {
+            "1": "てがみ",
+            "2": "ちず",
+            "3": "レポート",
+            "4": "コピー"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": 31,
+          "category": "sentence-meaning",
+          "question": "あそこは としょかんです。",
+          "target": "としょかん",
+          "options": {
+            "1": "あそこは ごはんや おかしを つくる ところです。",
+            "2": "あそこは ほんや ざっしを かりる ところです。",
+            "3": "あそこは かみや からだを あらう ところです。",
+            "4": "あそこは はがきや きってを かう ところです。"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": 32,
+          "category": "sentence-meaning",
+          "question": "まいばん テレビで ニュースを みます。",
+          "target": "まいばん",
+          "options": {
+            "1": "まいにち ゆうがた テレビで ニュースを みます。",
+            "2": "まいにち あさ テレビで ニュースを みます。",
+            "3": "まいにち ひる テレビで ニュースを みます。",
+            "4": "まいにち よる テレビで ニュースを みます。"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 5
+        },
+        {
+          "id": 33,
+          "category": "sentence-meaning",
+          "question": "おとうとは あの レストランで はたらいて います。",
+          "target": "はたらいて います",
+          "options": {
+            "1": "おとうとは あの レストランで やすんで います。",
+            "2": "おとうとは あの レストランで しょくじを して います。",
+            "3": "おとうとは あの レストランで しごとを して います。",
+            "4": "おとうとは あの レストランで まって います。"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": 34,
+          "category": "sentence-meaning",
+          "question": "あの みせは しずかじゃ ありませんでした。",
+          "target": "しずかじゃ ありませんでした",
+          "options": {
+            "1": "あの みせは せまかったです。",
+            "2": "あの みせは くらかったです。",
+            "3": "あの みせは きたなかったです。",
+            "4": "あの みせは うるさかったです。"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 5
+        },
+        {
+          "id": 35,
+          "category": "sentence-meaning",
+          "question": "じゅぎょうで むずかしい かんじを ならいました。",
+          "target": "じゅぎょうで むずかしい かんじを ならいました",
+          "options": {
+            "1": "じゅぎょうで むずかしい かんじを みせました。",
+            "2": "じゅぎょうで むずかしい かんじを おしえました。",
+            "3": "じゅぎょうで むずかしい かんじを まちがえました。",
+            "4": "じゅぎょうで むずかしい かんじを べんきょうしました。"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "source": {
+        "pdf": "Salinan jlpt-n5-2024-07.pdf",
+        "questionPages": [
+          1,
+          2,
+          3
+        ],
+        "printedQuestionPages": [
+          1,
+          2,
+          3
+        ],
+        "answerKeyPdf": "Salinan jlpt-n5-2024-07 (1).pdf",
+        "answerKeyPage": 1,
+        "notes": "Kunci Vocabulary diambil dari file jawaban terpisah 'Salinan jlpt-n5-2024-07 (1).pdf', halaman 1. Nomor sourcePage mengikuti nomor halaman fisik PDF soal."
+      },
+      "questionCount": 21,
+      "questions": [
+        {
+          "id": 1,
+          "category": "kanji-reading",
+          "question": "いま 店の まえにいます。",
+          "target": "店",
+          "options": {
+            "1": "いえ",
+            "2": "えき",
+            "3": "みせ",
+            "4": "へや"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 1
+        },
+        {
+          "id": 2,
+          "category": "kanji-reading",
+          "question": "たなかさんは いま 外国に います。",
+          "target": "外国",
+          "options": {
+            "1": "がいしゃ",
+            "2": "かいしゃ",
+            "3": "かいこく",
+            "4": "がいこく"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 1
+        },
+        {
+          "id": 3,
+          "category": "kanji-reading",
+          "question": "さとうさんは 話が じょうずです。",
+          "target": "話",
+          "options": {
+            "1": "うた",
+            "2": "はなし",
+            "3": "え",
+            "4": "じ"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 1
+        },
+        {
+          "id": 4,
+          "category": "kanji-reading",
+          "question": "はやしさんも 読んで ください。",
+          "target": "読んで",
+          "options": {
+            "1": "あそんで",
+            "2": "ならんで",
+            "3": "よんで",
+            "4": "えらんで"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 1
+        },
+        {
+          "id": 5,
+          "category": "kanji-reading",
+          "question": "あたらしい こうえんは まちの 北がわに あります。",
+          "target": "北がわ",
+          "options": {
+            "1": "ひがしがわ",
+            "2": "みなみがわ",
+            "3": "にしがわ",
+            "4": "きたがわ"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 1
+        },
+        {
+          "id": 6,
+          "category": "kanji-reading",
+          "question": "わたしは 九月に けっこんします。",
+          "target": "九月",
+          "options": {
+            "1": "くがつ",
+            "2": "きゅうがつ",
+            "3": "くげつ",
+            "4": "きゅうげつ"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 1
+        },
+        {
+          "id": 7,
+          "category": "kanji-reading",
+          "question": "きのう 来なかった ひとは だれですか。",
+          "target": "来なかった",
+          "options": {
+            "1": "きなかった",
+            "2": "こなかった",
+            "3": "いなかった",
+            "4": "ねなかった"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 1
+        },
+        {
+          "id": 8,
+          "category": "kanji-spelling",
+          "question": "てんきが わるいですから、うちに いましょう。",
+          "target": "てんき",
+          "options": {
+            "1": "天汽",
+            "2": "矢気",
+            "3": "天気",
+            "4": "矢汽"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 1
+        },
+        {
+          "id": 9,
+          "category": "kanji-spelling",
+          "question": "あちらの そらを みてください。",
+          "target": "そら",
+          "options": {
+            "1": "犬",
+            "2": "花",
+            "3": "山",
+            "4": "空"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 1
+        },
+        {
+          "id": 10,
+          "category": "kanji-spelling",
+          "question": "さとうさんも たってください。",
+          "target": "たって",
+          "options": {
+            "1": "立って",
+            "2": "食って",
+            "3": "位って",
+            "4": "喰って"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 2
+        },
+        {
+          "id": 11,
+          "category": "kanji-spelling",
+          "question": "がくせいは なんにん いますか。",
+          "target": "がくせい",
+          "options": {
+            "1": "先生",
+            "2": "学生",
+            "3": "学主",
+            "4": "先主"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 2
+        },
+        {
+          "id": 12,
+          "category": "kanji-spelling",
+          "question": "かいだんを おりてください。",
+          "target": "おりて",
+          "options": {
+            "1": "上りて",
+            "2": "止りて",
+            "3": "不りて",
+            "4": "下りて"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 2
+        },
+        {
+          "id": 13,
+          "category": "vocabulary-usage",
+          "question": "えいがの（　）を 2まい かいました。",
+          "target": "（　）",
+          "options": {
+            "1": "ケーキ",
+            "2": "チケット",
+            "3": "ギター",
+            "4": "タクシー"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 2
+        },
+        {
+          "id": 14,
+          "category": "vocabulary-usage",
+          "question": "びょういんは うちから（　）ですから、バスで いきます。",
+          "target": "（　）",
+          "options": {
+            "1": "ながい",
+            "2": "おおい",
+            "3": "おそい",
+            "4": "とおい"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 2
+        },
+        {
+          "id": 15,
+          "category": "vocabulary-usage",
+          "question": "きょうは いもうとの 12（　）の たんじょうびです。",
+          "target": "12（　）",
+          "options": {
+            "1": "ねん",
+            "2": "さい",
+            "3": "だい",
+            "4": "えん"
+          },
+          "correctAnswer": 2,
+          "sourcePage": 2
+        },
+        {
+          "id": 16,
+          "category": "vocabulary-usage",
+          "question": "（　）を わすれましたから、おかねを もっていません。",
+          "target": "（　）",
+          "options": {
+            "1": "かぎ",
+            "2": "とけい",
+            "3": "さいふ",
+            "4": "かさ"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 2
+        },
+        {
+          "id": 17,
+          "category": "vocabulary-usage",
+          "question": "りょこうの ときは くろい くつを（　）。",
+          "target": "（　）",
+          "options": {
+            "1": "はきます",
+            "2": "つけます",
+            "3": "かけます",
+            "4": "かぶります"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 2
+        },
+        {
+          "id": 18,
+          "category": "vocabulary-usage",
+          "question": "きょうは じゅぎょうの あと、すぐ いえに（　）。",
+          "target": "（　）",
+          "options": {
+            "1": "かえります",
+            "2": "すみます",
+            "3": "あるきます",
+            "4": "でかけます"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 2
+        },
+        {
+          "id": 19,
+          "category": "sentence-meaning",
+          "question": "けさ、はやしさんに あいました。",
+          "target": "けさ",
+          "options": {
+            "1": "きのうの あさ、はやしさんに あいました。",
+            "2": "きょうの ひる、はやしさんに あいました。",
+            "3": "きょうの あさ、はやしさんに あいました。",
+            "4": "きのうの ひる、はやしさんに あいました。"
+          },
+          "correctAnswer": 3,
+          "sourcePage": 3
+        },
+        {
+          "id": 20,
+          "category": "sentence-meaning",
+          "question": "この かんじは かんたんです。",
+          "target": "かんたん",
+          "options": {
+            "1": "この かんじは やさしいです。",
+            "2": "この かんじは むずかしいです。",
+            "3": "この かんじは おもしろいです。",
+            "4": "この かんじは つまらないです。"
+          },
+          "correctAnswer": 1,
+          "sourcePage": 3
+        },
+        {
+          "id": 21,
+          "category": "sentence-meaning",
+          "question": "たなかさんは リーさんに さくぶんを おしえました。",
+          "target": "おしえました",
+          "options": {
+            "1": "リーさんは たなかさんに さくぶんを わたしました。",
+            "2": "たなかさんは リーさんに さくぶんを ならいました。",
+            "3": "たなかさんは リーさんに さくぶんを わたしました。",
+            "4": "リーさんは たなかさんに さくぶんを ならいました。"
+          },
+          "correctAnswer": 4,
+          "sourcePage": 3
+        }
+      ],
+      "answerKeyVerified": true
+    }
+  ]
+}

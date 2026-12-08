@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,108 +14,85 @@
 
 <body>
 
-    
-<!-- HEADER -->
-<header class="header" id="beranda">
 
-    <!-- TOMBOL HAMBURGER -->
-    <button
-        class="menu-toggle"
-        id="menuToggle"
-        type="button"
-        aria-label="Buka menu navigasi"
-        aria-controls="navigasi-utama"
-        aria-expanded="false"
-        onclick="toggleNavigasiUtama()">
+    <!-- HEADER -->
+    <header class="header" id="beranda">
 
-        <span></span>
-        <span></span>
-        <span></span>
+        <!-- TOMBOL HAMBURGER -->
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi"
+            aria-controls="navigasi-utama" aria-expanded="false" onclick="toggleNavigasiUtama()">
 
-    </button>
+            <span></span>
+            <span></span>
+            <span></span>
 
-    <!-- LOGO -->
-    <div class="logo">
-        <div class="logo-icon">⛩️</div>
-        <div class="logo-text">
-            <h1>Nihongo Study</h1>
-            <p>日本語を学ぼう</p>
+        </button>
+
+        <!-- LOGO -->
+        <div class="logo">
+            <div class="logo-icon">⛩️</div>
+            <div class="logo-text">
+                <h1>Nihongo Study</h1>
+                <p>日本語を学ぼう</p>
+            </div>
         </div>
-    </div>
 
-    <!-- NAVIGASI -->
-<nav id="navigasi-utama"
-     aria-label="Menu navigasi"
-     onclick="tutupNavigasiUtama()">
+        <!-- NAVIGASI -->
+        <nav id="navigasi-utama" aria-label="Menu navigasi" onclick="tutupNavigasiUtama()">
 
-    <a href="index.html">
-        ⌂ Beranda
-    </a>
+            <a href="index.html">
+                ⌂ Beranda
+            </a>
 
-    <a href="hiragana-katakana.html">
-        あ Hiragana & Katakana
-    </a>
+            <a href="hiragana-katakana.html">
+                あ Hiragana & Katakana
+            </a>
 
-    <a href="kanji.html">
-        漢 Kanji
-    </a>
+            <a href="kanji.html">
+                漢 Kanji
+            </a>
 
-    <a href="flashcard.html">
-        🗂️ Flashcard
-    </a>
+            <a href="kosakata.html">
+                📚 Kosakata
+            </a>
 
-    <a href="kosakata.html">
-        📚 Kosakata
-    </a>
+            <a href="bunpou.html">
+                文 Bunpou
+            </a>
 
-    <a href="bunpou.html">
-        文 Bunpou
-    </a>
+            <a href="quiz.html">
+                📝 Quiz
+            </a>
 
-    <a href="quiz.html">
-        📝 Quiz
-    </a>
+            <a href="dokkai.html">
+                📖 Dokkai
+            </a>
 
-    <a href="dokkai.html">
-        📖 Dokkai
-    </a>
+            <a href="kaiwa.html">
+                💬 Kaiwa
+            </a>
 
-    <a href="kaiwa.html">
-        💬 Kaiwa
-    </a>
+            <a href="jlpt.html">
+                🎓 Latihan JLPT
+            </a>
 
-    <a href="jlpt.html">
-        🎓 Latihan JLPT
-    </a>
+        </nav>
 
-</nav>
+        <!-- PROFIL -->
+        <button class="profile-button" type="button" aria-label="Profil pengguna" onclick="bukaProfil()">
+            👤
+        </button>
 
-    <!-- PROFIL -->
-    <button class="profile-button"
-            type="button"
-            aria-label="Profil pengguna"
-            onclick="bukaProfil()">
-        👤
-    </button>
-
-</header>
+    </header>
 
 
     <!-- PANEL PROFIL -->
-    <div class="profile-overlay"
-         id="profile-overlay"
-         onclick="tutupProfil()">
+    <div class="profile-overlay" id="profile-overlay" onclick="tutupProfil()">
 
-        <div class="profile-panel"
-             role="dialog"
-             aria-modal="true"
-             aria-labelledby="profile-title"
-             onclick="event.stopPropagation()">
+        <div class="profile-panel" role="dialog" aria-modal="true" aria-labelledby="profile-title"
+            onclick="event.stopPropagation()">
 
-            <button class="profile-close"
-                    type="button"
-                    aria-label="Tutup profil"
-                    onclick="tutupProfil()">
+            <button class="profile-close" type="button" aria-label="Tutup profil" onclick="tutupProfil()">
                 ✕
             </button>
 
@@ -153,147 +130,149 @@
 
 
 
-       <main>
-<a href="index.html" class="tombol-kembali-beranda">
-    ← Kembali ke Beranda
-</a>
-   <!-- HALAMAN KANJI -->
-<section class="content-section halaman-kanji aktif" id="halaman-kanji">
+    <main>
+        <!-- TOMBOL KEMBALI KE BERANDA -->
+        <a href="index.html" class="tombol-kembali-beranda">
+            ← Kembali ke Beranda
+        </a>
 
-    <!-- HEADER KANJI -->
-    <div class="kanji-header">
-        <p class="kanji-subtitle">🌸 NIHONGO STUDY</p>
-        <h2>漢字 - Daftar Kanji</h2>
-        <p>Pelajari Kanji secara bertahap dan menyenangkan.</p>
-    </div>
+<!-- HALAMAN KANJI -->
+        <section class="content-section halaman-kanji aktif" id="halaman-kanji">
 
-    <!-- PILIH LEVEL JLPT -->
-    <div class="kanji-level level-container">
-        <h3>Pilih Level JLPT</h3>
-
-        <div class="kanji-level-buttons level-menu">
-            <button type="button" onclick="tampilkanKanji('N5')">
-                N5
-            </button>
-
-            <button type="button" onclick="tampilkanKanji('N4')">
-                N4
-            </button>
-
-            <button type="button" onclick="tampilkanKanji('N3')">
-                N3
-            </button>
-        </div>
-    </div>
-
-    <!-- PENCARIAN KANJI -->
-    <div class="kanji-search" hidden>
-        <span>🔍</span>
-
-        <input
-            type="text"
-            id="cari-kanji"
-            placeholder="Cari Kanji atau artinya..."
-        >
-    </div>
-
-    <!-- JUDUL DAN JUMLAH KANJI -->
-    <div class="kanji-list-heading" hidden>
-
-        <div>
-            <h3>Daftar Kanji N5</h3>
-            <p>Pilih salah satu Kanji untuk melihat detail.</p>
-        </div>
-
-        <span class="kanji-total">100 Kanji</span>
-
-    </div>
-
-    <!-- TEMPAT DAFTAR KANJI -->
-    <div
-        class="kanji-grid"
-        id="materi-kanji"
-        hidden>
-    </div>
-
-    <!-- DETAIL KANJI -->
-    <div class="kanji-detail" id="detail-kanji" hidden>
-
-        <button
-            class="kanji-back"
-            type="button"
-            onclick="tutupDetailKanji()">
-            ← Kembali ke daftar
-        </button>
-
-        <!-- INFORMASI UTAMA -->
-        <div class="kanji-detail-main">
-
-            <div
-                class="kanji-detail-character"
-                id="detail-karakter">
-                日
+            <!-- HEADER KANJI -->
+            <div class="kanji-header">
+                <p class="kanji-subtitle">🌸 NIHONGO STUDY</p>
+                <h2>📚 Belajar Kanji</h2>
+                <p>Pelajari Kanji bahasa Jepang berdasarkan level JLPT.</p>
             </div>
 
-            <div>
-                <p class="kanji-detail-label">DETAIL KANJI</p>
-                <h3 id="detail-judul">Informasi Kanji</h3>
-                <p id="detail-level">JLPT N5</p>
+            
+
+            <!-- PILIH LEVEL JLPT -->
+            <div class="kanji-level level-container">
+                <h3>Pilih Level JLPT</h3>
+
+                <div class="kanji-level-buttons level-menu">
+                    <button type="button" onclick="tampilkanKanji('N5')">
+                        N5
+                    </button>
+
+                    <button type="button" onclick="tampilkanKanji('N4')">
+                        N4
+                    </button>
+
+                    <button type="button" onclick="tampilkanKanji('N3')">
+                        N3
+                    </button>
+                </div>
             </div>
 
-        </div>
 
-        <!-- INFORMASI KANJI -->
-        <div class="kanji-info-grid">
+            <!-- JENDELA MATERI KANJI -->
+            <div id="kanji-level-window" class="kanji-level-window" hidden>
 
-            <div class="kanji-info-card">
-                <span>📖</span>
-                <h4>Arti</h4>
-                <p id="detail-arti">-</p>
+                <div class="kanji-window-topbar">
+                    <button type="button" class="kanji-window-back"
+                        onclick="kembaliKePilihanLevelKanji()">
+                        ← Pilih Level Lain
+                    </button>
+
+                    <span id="kanji-window-title">MATERI KANJI</span>
+                </div>
+
+            
+
+            <!-- JUDUL DAN JUMLAH KANJI -->
+            <div class="kanji-list-heading" hidden>
+
+                <div>
+                    <h3>Daftar Kanji N5</h3>
+                    <p>Pilih salah satu Kanji untuk melihat detail.</p>
+                </div>
+
+                <span class="kanji-total">100 Kanji</span>
+
             </div>
 
-            <div class="kanji-info-card">
-                <span>音</span>
-                <h4>Onyomi</h4>
-                <p id="detail-onyomi">-</p>
+            <!-- TEMPAT DAFTAR KANJI -->
+            <div class="kanji-grid" id="materi-kanji" hidden>
             </div>
 
-            <div class="kanji-info-card">
-                <span>訓</span>
-                <h4>Kunyomi</h4>
-                <p id="detail-kunyomi">-</p>
+            <!-- DETAIL KANJI -->
+            <div class="kanji-detail" id="detail-kanji" hidden>
+
+                <button class="kanji-back" type="button" onclick="tutupDetailKanji()">
+                    ← Kembali ke daftar
+                </button>
+
+                <!-- INFORMASI UTAMA -->
+                <div class="kanji-detail-main">
+
+                    <div class="kanji-detail-character" id="detail-karakter">
+                        日
+                    </div>
+
+                    <div>
+                        <p class="kanji-detail-label">DETAIL KANJI</p>
+                        <h3 id="detail-judul">Informasi Kanji</h3>
+                        <p id="detail-level">JLPT N5</p>
+                    </div>
+
+                </div>
+
+                <!-- INFORMASI KANJI -->
+                <div class="kanji-info-grid">
+
+                    <div class="kanji-info-card">
+                        <span>📖</span>
+                        <h4>Arti</h4>
+                        <p id="detail-arti">-</p>
+                    </div>
+
+                    <div class="kanji-info-card">
+                        <span>音</span>
+                        <h4>Onyomi</h4>
+                        <p id="detail-onyomi">-</p>
+                    </div>
+
+                    <div class="kanji-info-card">
+                        <span>訓</span>
+                        <h4>Kunyomi</h4>
+                        <p id="detail-kunyomi">-</p>
+                    </div>
+
+                    <div class="kanji-info-card">
+                        <span>🔤</span>
+                        <h4>Romaji</h4>
+                        <p id="detail-romaji">-</p>
+                    </div>
+
+                </div>
+
+                <!-- CONTOH KOSAKATA -->
+                <div class="kanji-example-section">
+                    <h3>📚 Contoh Kosakata</h3>
+                    <div id="detail-kosakata"></div>
+                </div>
+
+                <!-- ANIMASI PENULISAN -->
+                <div class="kanji-example-section">
+                    <h3>✍️ Urutan Penulisan</h3>
+
+                    <div id="detail-animasi">
+                        Animasi penulisan Kanji akan ditampilkan di sini.
+                    </div>
+                </div>
+
             </div>
 
-            <div class="kanji-info-card">
-                <span>🔤</span>
-                <h4>Romaji</h4>
-                <p id="detail-romaji">-</p>
+
             </div>
+            <!-- AKHIR JENDELA MATERI KANJI -->
 
-        </div>
+        </section>
 
-        <!-- CONTOH KOSAKATA -->
-        <div class="kanji-example-section">
-            <h3>📚 Contoh Kosakata</h3>
-            <div id="detail-kosakata"></div>
-        </div>
-
-        <!-- ANIMASI PENULISAN -->
-        <div class="kanji-example-section">
-            <h3>✍️ Urutan Penulisan</h3>
-
-            <div id="detail-animasi">
-                Animasi penulisan Kanji akan ditampilkan di sini.
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
-</main>
-
-
+    </main>
     <!-- FOOTER -->
     <footer class="footer">
 
@@ -310,8 +289,13 @@
     </footer>
 
 
+
+    
+
+
     <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
+
 </html>

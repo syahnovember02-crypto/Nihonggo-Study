@@ -1,0 +1,164 @@
+﻿.kaiwa-hub {
+    width: min(1000px, 100%);
+    margin: 0 auto;
+    padding: 32px 20px 48px;
+}
+
+.kaiwa-hub__heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.kaiwa-hub__eyebrow {
+    color: #3982ad;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    margin: 0 0 9px;
+}
+
+.kaiwa-hub__title {
+    color: #173b5c;
+    font-size: clamp(27px, 4vw, 36px);
+    font-weight: 800;
+    margin: 0 0 10px;
+}
+
+.kaiwa-hub__intro {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 540px;
+    margin: 0 auto;
+}
+
+.kaiwa-hub__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.kaiwa-mode-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 275px;
+    padding: 25px;
+    border: 1px solid #e5edf4;
+    border-radius: 20px;
+    background: #fff;
+    color: #173b5c;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(30, 64, 90, 0.055);
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.kaiwa-mode-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(30, 64, 90, 0.11);
+}
+
+.kaiwa-mode-card--ai:hover {
+    border-color: #a5c8ed;
+}
+
+.kaiwa-mode-card--people:hover {
+    border-color: #a7ddca;
+}
+
+.kaiwa-mode-card:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 4px;
+}
+
+.kaiwa-mode-card__icon {
+    display: grid;
+    place-items: center;
+    width: 62px;
+    height: 62px;
+    margin-bottom: 19px;
+    border-radius: 18px;
+    font-size: 30px;
+}
+
+.kaiwa-mode-card--ai .kaiwa-mode-card__icon {
+    color: #3568b5;
+    background: #eaf2ff;
+}
+
+.kaiwa-mode-card--people .kaiwa-mode-card__icon {
+    color: #16866a;
+    background: #e7f7f0;
+}
+
+.kaiwa-mode-card__label {
+    display: inline-block;
+    align-self: flex-start;
+    margin-bottom: 9px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #f1f5f9;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .8px;
+}
+
+.kaiwa-mode-card__title {
+    margin: 0 0 9px;
+    color: #173b5c;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.kaiwa-mode-card__description {
+    margin: 0;
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.kaiwa-mode-card__action {
+    margin-top: auto;
+    padding-top: 20px;
+    color: #3478bd;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.kaiwa-mode-card--people .kaiwa-mode-card__action {
+    color: #16866a;
+}
+
+@media (max-width: 700px) {
+    .kaiwa-hub {
+        padding: 24px 16px 36px;
+    }
+
+    .kaiwa-hub__heading {
+        margin-bottom: 24px;
+    }
+
+    .kaiwa-hub__grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        max-width: 430px;
+    }
+
+    .kaiwa-mode-card {
+        min-height: 245px;
+        padding: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .kaiwa-mode-card {
+        transition: none;
+    }
+
+    .kaiwa-mode-card:hover {
+        transform: none;
+    }
+}

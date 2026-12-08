@@ -1,0 +1,1888 @@
+﻿{
+    "level":  "N5",
+    "session":  "listening",
+    "title":  "聴解",
+    "schemaVersion":  2,
+    "packages":  [
+                     {
+                         "id":  1,
+                         "source":  {
+                                        "pdf":  "2026-11-29 10-56-14.pdf",
+                                        "questionPages":  [
+                                                              9,
+                                                              10,
+                                                              11,
+                                                              12
+                                                          ],
+                                        "answerKeyPage":  13,
+                                        "audioSource":  "Nghe N5-2018年.m4a",
+                                        "answerKeysCheckedAgainstPage":  13
+                                    },
+                         "audio":  {
+                                       "file":  "assets/audio/Nghe N5-2018年.m4a",
+                                       "durationSeconds":  1730.593,
+                                       "durationDisplay":  "28:50.6",
+                                       "playbackMode":  "continuous_track",
+                                       "timestampStatus":  "not_segmented",
+                                       "note":  "Rekaman asli dipertahankan utuh. Timestamp per nomor belum ditetapkan karena pemisahan waktu tiap soal belum diverifikasi; audio diputar sebagai satu track berurutan.",
+                                       "status":  "available"
+                                   },
+                         "questionCount":  24,
+                         "questionGroups":  [
+                                                {
+                                                    "id":  "mondai-1",
+                                                    "name":  "問題1",
+                                                    "instruction":  "では、はじめに しつもんを きいてください。それから はなしを きいて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "choiceCount":  4,
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3",
+                                                                                          "4":  "4"
+                                                                                      },
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  9,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai1-q1.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3",
+                                                                                          "4":  "4"
+                                                                                      },
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  9,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai1-q2.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3",
+                                                                                          "4":  "4"
+                                                                                      },
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  9,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai1-q3.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3",
+                                                                                          "4":  "4"
+                                                                                      },
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  9,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai1-q4.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "げつようび",
+                                                                                          "2":  "かようび",
+                                                                                          "3":  "もくようび",
+                                                                                          "4":  "きんようび"
+                                                                                      },
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  10
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "1かいの 3ばん",
+                                                                                          "2":  "2かいの 3ばん",
+                                                                                          "3":  "1かいの 4ばん",
+                                                                                          "4":  "2かいの 4ばん"
+                                                                                      },
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  10
+                                                                      },
+                                                                      {
+                                                                          "number":  7,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3",
+                                                                                          "4":  "4"
+                                                                                      },
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  10,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai1-q7.png"
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai-2",
+                                                    "name":  "問題2",
+                                                    "instruction":  "では、はじめに しつもんを きいてください。それから はなしを きいて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "choiceCount":  4,
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3",
+                                                                                          "4":  "4"
+                                                                                      },
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  10,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai2-q1.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "ひとり",
+                                                                                          "2":  "ふたり",
+                                                                                          "3":  "さんにん",
+                                                                                          "4":  "よにん"
+                                                                                      },
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  10
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3",
+                                                                                          "4":  "4"
+                                                                                      },
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  10,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai2-q3.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3",
+                                                                                          "4":  "4"
+                                                                                      },
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  11,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai2-q4.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "1じかんはん",
+                                                                                          "2":  "3じかんはん",
+                                                                                          "3":  "5じかん",
+                                                                                          "4":  "6じかん"
+                                                                                      },
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  11
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  4,
+                                                                          "choices":  {
+                                                                                          "1":  "カレー",
+                                                                                          "2":  "ピザ",
+                                                                                          "3":  "すし",
+                                                                                          "4":  "そば"
+                                                                                      },
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  11
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai-3",
+                                                    "name":  "問題3",
+                                                    "instruction":  "では、えを みながら しつもんを きいてください。（やじるし）の ひとは なんと いいますか。1から3の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "choiceCount":  3,
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  11,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai3-q1.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  11,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai3-q2.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  11,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai3-q3.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  12,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai3-q4.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  12,
+                                                                          "image":  "assets/images/n5-paket1/listening/p1-listening-mondai3-q5.png"
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai-4",
+                                                    "name":  "問題4",
+                                                    "instruction":  "もんだい4 は、えなどが ありません。ぶんを きいて、1から3の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "choiceCount":  3,
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "audio_only_numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  12,
+                                                                          "note":  "Pilihan diucapkan dalam audio dan tidak dicetak sebagai teks pada PDF."
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "audio_only_numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  12,
+                                                                          "note":  "Pilihan diucapkan dalam audio dan tidak dicetak sebagai teks pada PDF."
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "audio_only_numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  12,
+                                                                          "note":  "Pilihan diucapkan dalam audio dan tidak dicetak sebagai teks pada PDF."
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "audio_only_numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  12,
+                                                                          "note":  "Pilihan diucapkan dalam audio dan tidak dicetak sebagai teks pada PDF."
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "audio_only_numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  12,
+                                                                          "note":  "Pilihan diucapkan dalam audio dan tidak dicetak sebagai teks pada PDF."
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "type":  "listening_comprehension",
+                                                                          "answerMode":  "audio_only_numbered",
+                                                                          "choiceCount":  3,
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  12,
+                                                                          "note":  "Pilihan diucapkan dalam audio dan tidak dicetak sebagai teks pada PDF."
+                                                                      }
+                                                                  ],
+                                                    "note":  "PDF tidak mencetak teks pertanyaan atau pilihan; peserta memilih nomor berdasarkan kalimat yang didengar."
+                                                }
+                                            ],
+                         "validation":  {
+                                            "questionCount":  24,
+                                            "groupQuestionCounts":  {
+                                                                        "mondai-1":  7,
+                                                                        "mondai-2":  6,
+                                                                        "mondai-3":  5,
+                                                                        "mondai-4":  6
+                                                                    },
+                                            "answerKey":  {
+                                                              "mondai1":  [
+                                                                              3,
+                                                                              1,
+                                                                              4,
+                                                                              2,
+                                                                              1,
+                                                                              4,
+                                                                              3
+                                                                          ],
+                                                              "mondai2":  [
+                                                                              4,
+                                                                              1,
+                                                                              3,
+                                                                              1,
+                                                                              2,
+                                                                              2
+                                                                          ],
+                                                              "mondai3":  [
+                                                                              3,
+                                                                              3,
+                                                                              1,
+                                                                              2,
+                                                                              2
+                                                                          ],
+                                                              "mondai4":  [
+                                                                              1,
+                                                                              3,
+                                                                              3,
+                                                                              2,
+                                                                              1,
+                                                                              2
+                                                                          ]
+                                                          },
+                                            "note":  "Nomor dan kunci jawaban mengikuti halaman 9-13 PDF. Isi percakapan lisan tidak ditranskripsikan atau direka ulang."
+                                        },
+                         "answerKeyVerified":  true
+                     },
+                     {
+                         "id":  2,
+                         "source":  {
+                                        "pdf":  "Salinan jlpt-n5-2017-07.pdf",
+                                        "questionPages":  [
+                                                              30,
+                                                              31,
+                                                              32,
+                                                              33,
+                                                              34,
+                                                              35,
+                                                              36,
+                                                              37,
+                                                              38,
+                                                              39,
+                                                              40,
+                                                              41,
+                                                              42,
+                                                              43
+                                                          ],
+                                        "printedQuestionPages":  [
+                                                                     33,
+                                                                     34,
+                                                                     35,
+                                                                     36,
+                                                                     37,
+                                                                     38,
+                                                                     39,
+                                                                     40,
+                                                                     41,
+                                                                     42,
+                                                                     43,
+                                                                     44,
+                                                                     45,
+                                                                     46
+                                                                 ],
+                                        "answerKeyPage":  45,
+                                        "printedAnswerKeyPage":  53,
+                                        "notes":  "Audio Paket 2 sudah diterima dan ditautkan sebagai rekaman utuh. PDF tidak memuat transkrip; prompt/dialog dan pilihan yang hanya diucapkan belum ditranskripsikan. Timestamp per soal belum diverifikasi.",
+                                        "audioSource":  "N5-Paket2-2017-07.mp4",
+                                        "audioReceived":  true
+                                    },
+                         "audio":  {
+                                       "file":  "assets/audio/N5-Paket2-2017-07.mp4",
+                                       "status":  "available",
+                                       "durationSeconds":  1709.95,
+                                       "durationDisplay":  "28:29.95",
+                                       "playbackMode":  "continuous_track",
+                                       "timestampStatus":  "not_segmented",
+                                       "note":  "Rekaman Paket 2 tersedia sebagai satu track utuh. Belum ada pemetaan timestamp per nomor dan transkrip audio belum diverifikasi. Jangan membuat timestamp berdasarkan perkiraan."
+                                   },
+                         "questionCount":  24,
+                         "questionGroups":  [
+                                                {
+                                                    "id":  "mondai1",
+                                                    "name":  "問題1",
+                                                    "type":  "audio_with_visual_or_text_choices",
+                                                    "instruction":  "はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  31,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket2/listening/p2-listening-mondai1-q1.png",
+                                                                          "image":  "assets/images/n5-paket2/listening/p2-listening-mondai1-q1.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  31,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "1かい",
+                                                                                          "2":  "2かい",
+                                                                                          "3":  "3かい",
+                                                                                          "4":  "4かい"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  32,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket2/listening/p2-listening-mondai1-q3.png",
+                                                                          "image":  "assets/images/n5-paket2/listening/p2-listening-mondai1-q3.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  32,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket2/listening/p2-listening-mondai1-q4.png",
+                                                                          "image":  "assets/images/n5-paket2/listening/p2-listening-mondai1-q4.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  33,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket2/listening/p2-listening-mondai1-q5.png",
+                                                                          "image":  "assets/images/n5-paket2/listening/p2-listening-mondai1-q5.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  33,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket2/listening/p2-listening-mondai1-q6.png",
+                                                                          "image":  "assets/images/n5-paket2/listening/p2-listening-mondai1-q6.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  7,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  34,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "1ばん",
+                                                                                          "2":  "3ばん",
+                                                                                          "3":  "5ばん",
+                                                                                          "4":  "7ばん"
+                                                                                      }
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai2",
+                                                    "name":  "問題2",
+                                                    "type":  "audio_with_text_choices",
+                                                    "instruction":  "はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  36,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "1じかん",
+                                                                                          "2":  "2じかん",
+                                                                                          "3":  "3じかん",
+                                                                                          "4":  "4じかん"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  36,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "512-7733",
+                                                                                          "2":  "512-7734",
+                                                                                          "3":  "512-7743",
+                                                                                          "4":  "512-7744"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  37,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "りょうしん",
+                                                                                          "2":  "あね",
+                                                                                          "3":  "いもうと",
+                                                                                          "4":  "おとうと"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  37,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "しょくどう",
+                                                                                          "2":  "きっさてん",
+                                                                                          "3":  "パンや",
+                                                                                          "4":  "きょうしつ"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  38,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "くろい ボールペン",
+                                                                                          "2":  "あかい ボールペン",
+                                                                                          "3":  "くろい えんぴつ",
+                                                                                          "4":  "あかい えんぴつ"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  38,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "こうえん",
+                                                                                          "2":  "えき",
+                                                                                          "3":  "きっさてん",
+                                                                                          "4":  "レストラン"
+                                                                                      }
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai3",
+                                                    "name":  "問題3",
+                                                    "type":  "audio_with_single_visual_prompt",
+                                                    "instruction":  "えを みながら しつもんを きいて ください。やじるしの ひとは なんと いいますか。1から3の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  40,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket2/listening/p2-listening-mondai3-q1.png",
+                                                                          "image":  "assets/images/n5-paket2/listening/p2-listening-mondai3-q1.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  40,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket2/listening/p2-listening-mondai3-q2.png",
+                                                                          "image":  "assets/images/n5-paket2/listening/p2-listening-mondai3-q2.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  41,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket2/listening/p2-listening-mondai3-q3.png",
+                                                                          "image":  "assets/images/n5-paket2/listening/p2-listening-mondai3-q3.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  41,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket2/listening/p2-listening-mondai3-q4.png",
+                                                                          "image":  "assets/images/n5-paket2/listening/p2-listening-mondai3-q4.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  42,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket2/listening/p2-listening-mondai3-q5.png",
+                                                                          "image":  "assets/images/n5-paket2/listening/p2-listening-mondai3-q5.png"
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai4",
+                                                    "name":  "問題4",
+                                                    "type":  "audio_only",
+                                                    "instruction":  "えなどが ありません。ぶんを きいて、1から3の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  43,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented"
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  43,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented"
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  43,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented"
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  43,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented"
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  43,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented"
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  43,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented"
+                                                                      }
+                                                                  ]
+                                                }
+                                            ],
+                         "incompleteReason":  "Semua prompt/dialog audio harus didengar dari rekaman. PDF tidak menyertakan audio maupun transkrip. Kunci jawaban dan pilihan yang tercetak dimasukkan; isi audio, timestamp, dan pilihan yang hanya diucapkan tidak dibuat.",
+                         "answerKeyVerified":  true
+                     },
+                     {
+                         "id":  3,
+                         "source":  {
+                                        "pdf":  "Salinan jlpt-n5-2013-07.pdf",
+                                        "questionPages":  [
+                                                              11,
+                                                              12,
+                                                              13,
+                                                              14
+                                                          ],
+                                        "printedQuestionPages":  [
+                                                                     9,
+                                                                     10,
+                                                                     11,
+                                                                     12
+                                                                 ],
+                                        "answerKeyPage":  15,
+                                        "printedAnswerKeyPage":  13,
+                                        "transcriptPages":  [
+                                                                22,
+                                                                23,
+                                                                24
+                                                            ],
+                                        "printedTranscriptPages":  [
+                                                                       20,
+                                                                       21,
+                                                                       22
+                                                                   ],
+                                        "notes":  "Nomor halaman fisik PDF berbeda dari nomor halaman cetak. Lembar Listening berada pada halaman fisik 11-14; kunci jawaban pada halaman fisik 15; 聴解原文 (transkrip) pada halaman fisik 22-24."
+                                    },
+                         "audio":  {
+                                       "file":  "assets/audio/N5-Paket3-2013-07.mp3",
+                                       "status":  "available",
+                                       "durationSeconds":  1779.409,
+                                       "durationDisplay":  "29:39.4",
+                                       "playbackMode":  "continuous_track",
+                                       "timestampStatus":  "not_segmented",
+                                       "note":  "Audio Paket 3 (N5 Juli 2013) sudah disediakan dan file dapat dibaca. Rekaman dipertahankan utuh; timestamp per nomor dan pencocokan dialog per segmen belum diverifikasi."
+                                   },
+                         "questionCount":  24,
+                         "questionGroups":  [
+                                                {
+                                                    "id":  "mondai1",
+                                                    "name":  "問題1",
+                                                    "type":  "audio_with_visual_or_text_choices",
+                                                    "instruction":  "はじめに しつもんを きいてください。それから はなしを きいて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "choiceCount":  4,
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  "学生は あしたの朝、どこで先生に会いますか。",
+                                                                          "transcript":  "教室で先生が話しています。学生はあしたの朝、どこで先生に会いますか。\n男：みなさん、あしたは古い町を見に行きます。9時の電車に乗りますよ。町には日本で一番古いホテルがあります。きれいな公園もあります。\n女：あしたは学校に来てから行きますか。\n男：いいえ、駅に来てください。8時半に待っています。\n学生はあしたの朝、どこで先生に会いますか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  11,
+                                                                          "transcriptPage":  22,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "ホテル",
+                                                                                          "2":  "こうえん",
+                                                                                          "3":  "がっこう",
+                                                                                          "4":  "えき"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  "男の学生はいすをどこに置きますか。",
+                                                                          "transcript":  "学校で男の学生と女の先生が話しています。男の学生はいすをどこに置きますか。\n男：先生、このいすはどこに置きますか。\n女：机の左側に置いてください。\n男：はい、窓のそばですね。\n女：そうです。どうもありがとう。\n男の学生はいすをどこに置きますか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  11,
+                                                                          "transcriptPage":  22,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai1-q2.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai1-q2.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  "男の学生はどの本を持ってきますか。",
+                                                                          "transcript":  "教室で女の先生と男の学生が話しています。男の学生はどの本を持ってきますか。\n女：すみません。あそこの机の上の本を持ってきてください。\n男：はい。先生、どの本ですか。黒い本ですか。\n女：いいえ、白い本です。\n男：厚い本ですか。\n女：いいえ、薄い本です。\n男：わかりました。\n男の学生はどの本を持ってきますか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  11,
+                                                                          "transcriptPage":  22,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai1-q3.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai1-q3.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  "さくらビルはどこですか。",
+                                                                          "transcript":  "女の人が男の人に道を聞いています。さくらビルはどこですか。\n女：すみません、あのう、さくらビルへ行きたいです。さくらビルはどこですか。\n男：さくらビルですね。この道をまっすぐ行ってください。あそこに大きいデパートがありますね。その向こうです。\n女：この道の右側ですね。ありがとうございます。\nさくらビルはどこですか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  11,
+                                                                          "transcriptPage":  22,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai1-q4.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai1-q4.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  "店の人は花をどうしますか。",
+                                                                          "transcript":  "花屋で店の人と男の人が話しています。店の人は花をどうしますか。\n女：いらっしゃいませ。\n男：すみません、この花を二本ください。\n女：はい、これですね。プレゼントですか。\n男：はい。あっ、すみません。もう一本お願いします。\n女：はい、リボンはどうしますか。\n男：リボンですか。要りません。\n女：わかりました。\n店の人は花をどうしますか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  12,
+                                                                          "transcriptPage":  22,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai1-q5.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai1-q5.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "prompt":  "女の人は何を持っていきますか。",
+                                                                          "transcript":  "男の人と女の人が話しています。女の人は何を持っていきますか。\n男：山田さん、来週の日曜日、みどり公園の掃除をします。近くに住んでいる人がたくさん来ますよ。山田さんも来てください。\n女：わかりました。何を持っていきますか。\n男：暑いですから、帽子をわすれないでください。それからみなさんのお茶はわたしが持っていきますから、カップを持ってきてください。よろしくお願いします。\n女：はい。\n女の人は何を持っていきますか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  12,
+                                                                          "transcriptPage":  22,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai1-q6.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai1-q6.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  7,
+                                                                          "prompt":  "女の人はどのバスに乗りますか。",
+                                                                          "transcript":  "女の人がバス会社の人と話しています。女の人はどのバスに乗りますか。\n女：すみません、1番のバスは山川駅へ行きますか。\n男：いいえ、山川駅は2番と3番と4番のバスですよ。でも、4番は土曜日と日曜日のバスですから、今日はありません。\n女：あっ、3番のバスが来ました。あれに乗ります。\n男：あ、すぐ2番のバスが来ますよ。3番はバス停がたくさんありますから、2番のほうが早いですよ。\n女：わかりました。じゃ、少し待ちます。ありがとうございます。\n女の人はどのバスに乗りますか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  12,
+                                                                          "transcriptPage":  23,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "1ばん",
+                                                                                          "2":  "2ばん",
+                                                                                          "3":  "3ばん",
+                                                                                          "4":  "4ばん"
+                                                                                      }
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai2",
+                                                    "name":  "問題2",
+                                                    "type":  "audio_with_text_or_visual_choices",
+                                                    "instruction":  "はじめに しつもんを きいてください。それから はなしを きいて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "choiceCount":  4,
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  "男の学生は帽子を誰にもらいましたか。",
+                                                                          "transcript":  "男の学生と女の学生が話しています。男の学生は帽子を誰にもらいましたか。帽子です。\n男：おはよう。\n女：おはよう、リンさん。きれいな色のセーターですね。\n男：誕生日に兄と姉にもらいました。この帽子もプレゼントです。父がくれました。\n女：いいですね。\n男の学生は帽子を誰にもらいましたか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  12,
+                                                                          "transcriptPage":  23,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "おにいさん",
+                                                                                          "2":  "おねえさん",
+                                                                                          "3":  "おとうさん",
+                                                                                          "4":  "おかあさん"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  "山田先生のクラスは何曜日ですか。",
+                                                                          "transcript":  "ダンス教室で山田先生が話しています。山田先生のクラスは何曜日ですか。\n女：みなさん、はじめまして。山田です。どうぞよろしくお願いします。今日からダンスのクラスが始まります。わたしは月曜日に教えます。木曜と金曜はほかの先生が教えます。火曜と水曜はクラスはありません。\n山田先生のクラスは何曜日ですか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  12,
+                                                                          "transcriptPage":  23,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "げつようび",
+                                                                                          "2":  "かようび",
+                                                                                          "3":  "すいようび",
+                                                                                          "4":  "もくようび"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  "男の人はどこを掃除しますか。",
+                                                                          "transcript":  "家で女の人と男の人が話しています。男の人はどこを掃除しますか。男の人です。\n女：あしたは家でパーティーだね。\n男：うん。\n女：わたしは玄関を掃除してから、台所を掃除するね。トイレの掃除をお願い。\n男：トイレはもう掃除をしたよ。じゃ、庭の掃除をしてから、買い物に行くね。\n男の人はどこを掃除しますか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  12,
+                                                                          "transcriptPage":  23,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "げんかん",
+                                                                                          "2":  "だいどころ",
+                                                                                          "3":  "トイレ",
+                                                                                          "4":  "にわ"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  "学生の部屋は何階ですか。",
+                                                                          "transcript":  "ホテルで先生が学生に話しています。学生の部屋は何階ですか。\n女：ええ、みなさん、このホテルは1階と2階にレストランがあります。お風呂は一番上の10階にあります。みなさんの部屋は8階です。ええ、今から部屋に行って、自分の荷物を置いてください。それから、2階のレストランに来てください。\n学生の部屋は何階ですか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  12,
+                                                                          "transcriptPage":  23,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "1かい",
+                                                                                          "2":  "2かい",
+                                                                                          "3":  "8かい",
+                                                                                          "4":  "10かい"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  "男の人は昨日何をしましたか。",
+                                                                          "transcript":  "女の人と男の人が話しています。男の人は昨日何をしましたか。男の人です。\n女：昨日の日曜日、風が強くて、寒かったですね。\n男：ええ、毎週日曜日は友達とテニスをしていますが、昨日は家で本を読みました。買い物も行きませんでした。\n女：わたしも昨日は家でテレビを見たり本を読んだりしました。\n男の人は昨日何をしましたか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  13,
+                                                                          "transcriptPage":  23,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai2-q5.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai2-q5.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "prompt":  "二人は何時に出口の前で会いますか。",
+                                                                          "transcript":  "デパートで女の人と男の人が話しています。二人は何時に出口の前で会いますか。\n女：田中さん、この後、私はスカートを見たいです。\n男：そうですか。じゃ、私は本を見に行きます。\n女：今から1時間ぐらい自分が好きなものを見て、それからデパートの出口の前で会いましょう。今7時20分ですから、8時20分に出口の前で会いませんか。\n男：でも、このデパートは8時に閉まりますよ。\n女：あっ、そうですか。それじゃ、8時5分前に会いましょう。\n二人は何時に出口の前で会いますか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  13,
+                                                                          "transcriptPage":  23,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "7:20",
+                                                                                          "2":  "7:55",
+                                                                                          "3":  "8:05",
+                                                                                          "4":  "8:20"
+                                                                                      }
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai3",
+                                                    "name":  "問題3",
+                                                    "type":  "audio_with_visual_prompt_and_spoken_choices",
+                                                    "instruction":  "えを みながら しつもんを きいて ください。やじるしの ひとは なんと いいますか。1から3の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "choiceCount":  3,
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  "今から寝ます。家族に何と言いますか。",
+                                                                          "transcript":  "今から寝ます。家族に何と言いますか。\n1. お休みなさい。\n2. こんばんは。\n3. さようなら。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  13,
+                                                                          "transcriptPage":  [
+                                                                                                 23,
+                                                                                                 24
+                                                                                             ],
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "お休みなさい。",
+                                                                                          "2":  "こんばんは。",
+                                                                                          "3":  "さようなら。"
+                                                                                      },
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai3-q1.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai3-q1.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  "時計がありません。時間が知りたいです。何と言いますか。",
+                                                                          "transcript":  "時計がありません。時間が知りたいです。何と言いますか。\n1. あのう、いくらですか。\n2. あのう、どのぐらいですか。\n3. あのう、今何時ですか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  13,
+                                                                          "transcriptPage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "あのう、いくらですか。",
+                                                                                          "2":  "あのう、どのぐらいですか。",
+                                                                                          "3":  "あのう、今何時ですか。"
+                                                                                      },
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai3-q2.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai3-q2.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  "昼ごはんを食べます。座りたいです。何と言いますか。",
+                                                                          "transcript":  "昼ごはんを食べます。座りたいです。何と言いますか。\n1. 座りませんでしたか。\n2. どのいすですか。\n3. ここ、いいですか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  14,
+                                                                          "transcriptPage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "座りませんでしたか。",
+                                                                                          "2":  "どのいすですか。",
+                                                                                          "3":  "ここ、いいですか。"
+                                                                                      },
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai3-q3.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai3-q3.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  "お菓子をあげたいです。何と言いますか。",
+                                                                          "transcript":  "お菓子をあげたいです。何と言いますか。\n1. これ、なんですか。\n2. これ、いかがですか。\n3. これ、どうしてですか。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  14,
+                                                                          "transcriptPage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "これ、なんですか。",
+                                                                                          "2":  "これ、いかがですか。",
+                                                                                          "3":  "これ、どうしてですか。"
+                                                                                      },
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai3-q4.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai3-q4.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  "カメラを見たいです。店の人に何と言いますか。",
+                                                                          "transcript":  "カメラを見たいです。店の人に何と言いますか。\n1. このカメラを見せたいです。\n2. このカメラを見せますか。\n3. このカメラを見せてください。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  14,
+                                                                          "transcriptPage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "このカメラを見せたいです。",
+                                                                                          "2":  "このカメラを見せますか。",
+                                                                                          "3":  "このカメラを見せてください。"
+                                                                                      },
+                                                                          "visualAsset":  "assets/images/n5-paket3/listening/p3-listening-mondai3-q5.png",
+                                                                          "image":  "assets/images/n5-paket3/listening/p3-listening-mondai3-q5.png"
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai4",
+                                                    "name":  "問題4",
+                                                    "type":  "audio_only_with_spoken_choices",
+                                                    "instruction":  "えなどが ありません。ぶんを きいて、1から3の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "choiceCount":  3,
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  "学校まで何で来ますか。",
+                                                                          "transcript":  "学校まで何で来ますか。\n1. 一人で来ます。\n2. 9時に来ます。\n3. 自転車で来ます。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  14,
+                                                                          "transcriptPage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "一人で来ます。",
+                                                                                          "2":  "9時に来ます。",
+                                                                                          "3":  "自転車で来ます。"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  "この雑誌、誰のですか。",
+                                                                          "transcript":  "この雑誌、誰のですか。\n1. 日本語のです。\n2. 五冊です。\n3. わたしのです。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  14,
+                                                                          "transcriptPage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "日本語のです。",
+                                                                                          "2":  "五冊です。",
+                                                                                          "3":  "わたしのです。"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  "鈴木先生、机はいくつ並べますか。",
+                                                                          "transcript":  "鈴木先生、机はいくつ並べますか。\n1. 三つです。\n2. ええ、並べましょう。\n3. 教室です。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  14,
+                                                                          "transcriptPage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "三つです。",
+                                                                                          "2":  "ええ、並べましょう。",
+                                                                                          "3":  "教室です。"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  "あそこにいる髪が長い人はだれですか。",
+                                                                          "transcript":  "あそこにいる髪が長い人はだれですか。\n1. とても長いです。\n2. ドアの近くにいます。\n3. わたしの妹です。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  14,
+                                                                          "transcriptPage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "とても長いです。",
+                                                                                          "2":  "ドアの近くにいます。",
+                                                                                          "3":  "わたしの妹です。"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  "来週の日曜日、どこかへ行きますか。",
+                                                                          "transcript":  "来週の日曜日、どこかへ行きますか。\n1. そうですか。\n2. 山に登ります。\n3. 電車で行きます。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  14,
+                                                                          "transcriptPage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "そうですか。",
+                                                                                          "2":  "山に登ります。",
+                                                                                          "3":  "電車で行きます。"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "prompt":  "田中さんは子供のとき、よく本を読みましたか。",
+                                                                          "transcript":  "田中さんは子供のとき、よく本を読みましたか。\n1. 毎週図書館に行きます。\n2. あまり読みませんでした。\n3. ときどき本を読みます。",
+                                                                          "promptStatus":  "transcript_available_in_pdf",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  14,
+                                                                          "transcriptPage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "awaiting_audio",
+                                                                          "choices":  {
+                                                                                          "1":  "毎週図書館に行きます。",
+                                                                                          "2":  "あまり読みませんでした。",
+                                                                                          "3":  "ときどき本を読みます。"
+                                                                                      }
+                                                                      }
+                                                                  ]
+                                                }
+                                            ],
+                         "validation":  {
+                                            "questionCount":  24,
+                                            "groupQuestionCounts":  {
+                                                                        "mondai1":  7,
+                                                                        "mondai2":  6,
+                                                                        "mondai3":  5,
+                                                                        "mondai4":  6
+                                                                    },
+                                            "answerKey":  {
+                                                              "mondai1":  [
+                                                                              4,
+                                                                              1,
+                                                                              1,
+                                                                              2,
+                                                                              3,
+                                                                              4,
+                                                                              2
+                                                                          ],
+                                                              "mondai2":  [
+                                                                              3,
+                                                                              1,
+                                                                              4,
+                                                                              3,
+                                                                              2,
+                                                                              2
+                                                                          ],
+                                                              "mondai3":  [
+                                                                              1,
+                                                                              3,
+                                                                              3,
+                                                                              2,
+                                                                              3
+                                                                          ],
+                                                              "mondai4":  [
+                                                                              3,
+                                                                              3,
+                                                                              1,
+                                                                              3,
+                                                                              2,
+                                                                              2
+                                                                          ]
+                                                          },
+                                            "answerKeySourcePage":  15,
+                                            "transcriptSourcePages":  [
+                                                                          22,
+                                                                          23,
+                                                                          24
+                                                                      ],
+                                            "note":  "Kunci jawaban dicocokkan dengan tabel 聴解 pada halaman fisik 15. Dialog dan pilihan yang dibacakan ditranskripsikan dari 聴解原文 pada halaman fisik 22-24."
+                                        },
+                         "answerKeyVerified":  true,
+                         "transcriptVerifiedAgainstPdf":  true,
+                         "incompleteReason":  "Naskah/dialog dan pilihan audio tersedia dari PDF. File audio Paket 3 belum diberikan; pemutaran audio dan timestamp per soal masih menunggu rekaman asli."
+                     },
+                     {
+                         "id":  4,
+                         "source":  {
+                                        "pdf":  "Salinan jlpt-n5-2024-07.pdf",
+                                        "questionPages":  [
+                                                              14,
+                                                              15,
+                                                              16,
+                                                              17,
+                                                              18,
+                                                              19,
+                                                              20,
+                                                              21,
+                                                              22,
+                                                              23,
+                                                              24,
+                                                              25
+                                                          ],
+                                        "printedQuestionPages":  [
+                                                                     14,
+                                                                     15,
+                                                                     16,
+                                                                     17,
+                                                                     18,
+                                                                     19,
+                                                                     20,
+                                                                     21,
+                                                                     22,
+                                                                     23,
+                                                                     24,
+                                                                     25
+                                                                 ],
+                                        "answerKeySource":  "Salinan jlpt-n5-2024-07 (1).pdf",
+                                        "answerKeyPage":  3,
+                                        "audioSource":  "N5-Paket4-2024-07.mp3",
+                                        "notes":  "Soal Listening Paket 4 berasal dari halaman fisik 14-25 PDF Juli 2024. Kunci jawaban berasal dari tabel 聴解正解表 pada halaman 3 file kunci. PDF soal tidak menyediakan transkrip dialog."
+                                    },
+                         "audio":  {
+                                       "file":  "assets/audio/N5-Paket4-2024-07.mp3",
+                                       "status":  "available",
+                                       "durationSeconds":  1712.74449,
+                                       "durationDisplay":  "28:32.74",
+                                       "playbackMode":  "continuous_track",
+                                       "timestampStatus":  "not_segmented",
+                                       "note":  "Audio Paket 4 sudah tersedia sebagai satu track utuh. Timestamp per soal dan kecocokan dialog/ucapan dengan isi rekaman belum diverifikasi."
+                                   },
+                         "questionCount":  24,
+                         "questionGroups":  [
+                                                {
+                                                    "id":  "mondai1",
+                                                    "name":  "問題1",
+                                                    "type":  "audio_with_visual_or_text_choices",
+                                                    "instruction":  "もんだい1では、まず しつもんを きいてください。それから はなしを きいて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  14,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai1-q1.png",
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai1-q1.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  15,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "みどり",
+                                                                                          "2":  "あお",
+                                                                                          "3":  "きいろ",
+                                                                                          "4":  "ちゃいろ"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  15,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "かようび",
+                                                                                          "2":  "すいようび",
+                                                                                          "3":  "もくようび",
+                                                                                          "4":  "きんようび"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  15,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "300えん",
+                                                                                          "2":  "500えん",
+                                                                                          "3":  "600えん",
+                                                                                          "4":  "800えん"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  16,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai1-q5.png",
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai1-q5.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  16,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "ノートとペン",
+                                                                                          "2":  "ノートとひるごはん",
+                                                                                          "3":  "ペンとのみもの",
+                                                                                          "4":  "のみものとひるごはん"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  7,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  17,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai1-q7.png",
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai1-q7.png"
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai2",
+                                                    "name":  "問題2",
+                                                    "type":  "audio_with_text_or_visual_choices",
+                                                    "instruction":  "もんだい2では、まず しつもんを きいてください。そのあと、もんだいようしを 見てください。読む 時間が あります。それから 話を 聞いて、もんだいようしの 1から4の 中から、いちばん いい ものを 一つ えらんで ください。",
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  18,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai2-q1.png",
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai2-q1.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  19,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai2-q2.png",
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai2-q2.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  19,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai2-q3.png",
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai2-q3.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  20,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "かいしゃのしょくどう",
+                                                                                          "2":  "ラーメンや",
+                                                                                          "3":  "うどんや",
+                                                                                          "4":  "カレーや"
+                                                                                      }
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  20,
+                                                                          "choiceMode":  "image",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai2-q5.png",
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai2-q5.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  4,
+                                                                          "sourcePage":  21,
+                                                                          "choiceMode":  "text",
+                                                                          "choiceCount":  4,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "だい4かい",
+                                                                                          "2":  "だい5かい",
+                                                                                          "3":  "だい6かい",
+                                                                                          "4":  "だい7かい"
+                                                                                      }
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai3",
+                                                    "name":  "問題3",
+                                                    "type":  "audio_with_visual_prompt_and_spoken_choices",
+                                                    "instruction":  "もんだい3では、えを みながら しつもんを きいてください。やじるし（→）の ひとは なんと いいますか。1から3の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  22,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai3-q1.png",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai3-q1.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  23,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai3-q2.png",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai3-q2.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  23,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai3-q3.png",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai3-q3.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai3-q4.png",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai3-q4.png"
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  24,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "visualAsset":  "assets/images/n5-paket4/listening/p4-listening-mondai3-q5.png",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "image":  "assets/images/n5-paket4/listening/p4-listening-mondai3-q5.png"
+                                                                      }
+                                                                  ]
+                                                },
+                                                {
+                                                    "id":  "mondai4",
+                                                    "name":  "問題4",
+                                                    "type":  "audio_only_with_spoken_choices",
+                                                    "instruction":  "もんだい4では、えなどが ありません。まず ぶんを きいてください。それから、その へんじを きいて、1から3の なかから、いちばん いい ものを ひとつ えらんで ください。",
+                                                    "questions":  [
+                                                                      {
+                                                                          "number":  1,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  25,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "note":  "Pertanyaan dan tiga pilihan dibacakan dalam audio; teksnya tidak dicetak pada PDF."
+                                                                      },
+                                                                      {
+                                                                          "number":  2,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  25,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "note":  "Pertanyaan dan tiga pilihan dibacakan dalam audio; teksnya tidak dicetak pada PDF."
+                                                                      },
+                                                                      {
+                                                                          "number":  3,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  25,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "note":  "Pertanyaan dan tiga pilihan dibacakan dalam audio; teksnya tidak dicetak pada PDF."
+                                                                      },
+                                                                      {
+                                                                          "number":  4,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  2,
+                                                                          "sourcePage":  25,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "note":  "Pertanyaan dan tiga pilihan dibacakan dalam audio; teksnya tidak dicetak pada PDF."
+                                                                      },
+                                                                      {
+                                                                          "number":  5,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  1,
+                                                                          "sourcePage":  25,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "note":  "Pertanyaan dan tiga pilihan dibacakan dalam audio; teksnya tidak dicetak pada PDF."
+                                                                      },
+                                                                      {
+                                                                          "number":  6,
+                                                                          "prompt":  null,
+                                                                          "promptStatus":  "not_transcribed_audio_available",
+                                                                          "correctAnswer":  3,
+                                                                          "sourcePage":  25,
+                                                                          "choiceMode":  "audio",
+                                                                          "choiceCount":  3,
+                                                                          "status":  "audio_available_unsegmented",
+                                                                          "choices":  {
+                                                                                          "1":  "1",
+                                                                                          "2":  "2",
+                                                                                          "3":  "3"
+                                                                                      },
+                                                                          "note":  "Pertanyaan dan tiga pilihan dibacakan dalam audio; teksnya tidak dicetak pada PDF."
+                                                                      }
+                                                                  ],
+                                                    "note":  "PDF tidak mencetak pertanyaan maupun pilihan; peserta memilih berdasarkan kalimat yang didengar."
+                                                }
+                                            ],
+                         "validation":  {
+                                            "questionCount":  24,
+                                            "groupQuestionCounts":  {
+                                                                        "mondai1":  7,
+                                                                        "mondai2":  6,
+                                                                        "mondai3":  5,
+                                                                        "mondai4":  6
+                                                                    },
+                                            "answerKey":  {
+                                                              "mondai1":  [
+                                                                              2,
+                                                                              1,
+                                                                              2,
+                                                                              2,
+                                                                              3,
+                                                                              3,
+                                                                              4
+                                                                          ],
+                                                              "mondai2":  [
+                                                                              1,
+                                                                              4,
+                                                                              4,
+                                                                              3,
+                                                                              2,
+                                                                              4
+                                                                          ],
+                                                              "mondai3":  [
+                                                                              1,
+                                                                              1,
+                                                                              2,
+                                                                              3,
+                                                                              1
+                                                                          ],
+                                                              "mondai4":  [
+                                                                              2,
+                                                                              3,
+                                                                              3,
+                                                                              2,
+                                                                              1,
+                                                                              3
+                                                                          ]
+                                                          },
+                                            "answerKeySourcePage":  3,
+                                            "note":  "Kunci jawaban dicocokkan dengan tabel 2024年7月 N5聴解正解表 pada halaman 3 file kunci. Pilihan gambar dan teks diperiksa pada halaman fisik 14-24 PDF soal; pilihan audio-only tidak tercetak."
+                                        },
+                         "answerKeyVerified":  true,
+                         "transcriptVerifiedAgainstPdf":  false,
+                         "incompleteReason":  "Audio Paket 4 tersedia dan telah ditautkan. PDF soal tidak menyertakan transkrip dialog/pertanyaan; prompt audio, pilihan yang hanya diucapkan, serta timestamp per soal belum ditranskripsikan atau diverifikasi terhadap rekaman."
+                     }
+                 ]
+}
